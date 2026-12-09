@@ -589,13 +589,62 @@ section.block{padding-top:76px}
   .sticky-buy .sb-meta{display:none}
   .sticky-buy .buy-btn{font-size:.9rem}
 }
+
+/* short cards: badge, photo, thumbnails, title, stars, price — nothing below */
+.card-price{flex-wrap:nowrap;white-space:nowrap;margin-top:auto}
+@media (max-width:640px){
+  .card-body{padding-bottom:14px}
+  .card-price{gap:7px}
+}
+
+/* phone hero: nothing clipped or overlapping, clean uniform heading */
+.hero h1 em{font-family:inherit;font-style:normal;font-weight:inherit;letter-spacing:inherit}
+@media (max-width:640px){
+  html,body{overflow-x:hidden;max-width:100%}
+  .site-in{gap:6px;min-width:0}
+  .brand{flex:1 1 auto;min-width:0;gap:9px;font-size:1.02rem}
+  .brand .mark{width:34px;height:34px;flex:none}
+  .brand>span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .icon-btn{flex:none}
+  .hero-in{grid-template-columns:minmax(0,1fr)}
+  .hero-in>div{min-width:0;max-width:100%}
+  .hero-eyebrow{max-width:100%;white-space:normal;line-height:1.35}
+  .hero h1{font-size:2.05rem;line-height:1.13;letter-spacing:-.02em;overflow-wrap:break-word}
+  .hero .sub{max-width:100%;font-size:1rem}
+  .hero-ctas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-ctas .btn{min-width:0;white-space:normal;text-align:center;line-height:1.25}
+  .hero-collage{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+  .hero-shot{min-width:0}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hero-stats>div{min-width:0}
+}
+
+/* premium store buttons: solid, quiet, no gradient or glow */
+.hero-ctas .btn{border-radius:10px;padding:14px 24px;min-height:52px;
+  font-size:1rem;font-weight:700;letter-spacing:0;box-shadow:none}
+.hero-ctas .btn-coral{background:#071e3a;color:#fff;
+  border:1px solid rgba(191,230,251,.45);box-shadow:0 2px 8px rgba(0,0,0,.28)}
+.hero-ctas .btn-coral:hover{background:#0b2c52}
+.hero-ctas .btn-ghost{background:transparent;color:#eaf4fc;
+  border:1px solid rgba(191,230,251,.5);box-shadow:none}
+.hero-ctas .btn-ghost:hover{background:rgba(255,255,255,.07);border-color:rgba(223,242,255,.8)}
+@media (max-width:640px){
+  .hero-ctas .btn{padding:13px 10px;font-size:.95rem}
+}
+
+/* logo: coral checkmark badge, no star tile */
+.brand .mark{background:transparent;box-shadow:none;border-radius:50%;
+  width:36px;height:36px;display:grid;place-items:center;flex:none}
+.brand .mark svg{display:block;width:36px;height:36px}
+@media (max-width:640px){
+  .brand .mark,.brand .mark svg{width:34px;height:34px}
+}
 </style>
 </head>
 <body>
-<div class="announce">Lab-tested picks · Real buyer ratings<span class="announce-extra"> · No sponsored rankings</span></div>
 <header class="site">
   <div class="wrap site-in">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true">★</span><span>Top Rated <em>Picks</em></span></a>
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="36" height="36" focusable="false"><circle cx="20" cy="20" r="19" fill="#f0442e"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="1.4"/><path d="M13.2 20.6l4.6 4.6L27 15.4" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Top Rated <em>Picks</em></span></a>
     <nav class="main" aria-label="Main">
       <a href="#picks">Best Picks</a>
       <a href="#dontbuy" class="warn">Don’t Buy These</a>
@@ -624,7 +673,7 @@ section.block{padding-top:76px}
       <div>
         <span class="hero-eyebrow"><span class="dot"></span>Researched Dec 2026 · Sources on every pick</span>
         <h1>Only the products that <em>earned</em> their stars.</h1>
-        <p class="sub">Amazon’s best sellers and lab-tested picks — checked against expert reviews, lab scores and hundreds of thousands of real buyer ratings before they make this list.</p>
+        <p class="sub">Lab-tested picks, checked against real buyer ratings.</p>
         <div class="hero-ctas">
           <a class="btn btn-coral" href="#picks">Shop Best Picks →</a>
           <a class="btn btn-ghost" href="#dontbuy">What NOT to buy</a>
@@ -1013,16 +1062,16 @@ PRODUCTS.forEach(function(p, idx){
   var thumbs = photos.map(function(src,i){
     return '<button type="button" class="thumb'+(i===0?' active':'')+'" data-photo="'+i+'" aria-label="Show photo '+(i+1)+' of '+esc(p.short)+'"><img src="'+src+'" alt="" loading="lazy"></button>';
   }).join("");
+  card.tabIndex = 0;
+  card.setAttribute("role","button");
+  card.setAttribute("aria-label","View details for "+p.short);
   card.innerHTML =
     '<div class="card-media"><span class="badge">'+esc(p.badge)+'</span><span class="rank">#'+(idx+1)+'</span>'+
     '<img class="card-photo'+(p.cover?' cover':'')+'" src="'+photos[0]+'" alt="'+esc(p.alt)+'" loading="lazy"></div>'+
     '<div class="thumbs">'+thumbs+'<span class="photo-count">'+photos.length+' photos</span></div>'+
     '<div class="card-body"><h3>'+esc(p.name)+'</h3>'+
     '<div class="rating-row">'+starsHTML(p.rating)+'<b>'+p.rating.toFixed(1)+'</b></div>'+
-    '<div class="card-price"><span class="price">'+p.price+'</span>'+(p.was?'<span class="was">'+p.was+'</span>':'')+discountOf(p)+'</div>'+
-    '<div class="rating-count">('+p.ratings+')</div>'+
-    '<p class="verdict">'+esc(p.verdict)+'</p>'+
-    '<button class="view-btn" type="button">View Details →</button></div>';
+    '<div class="card-price"><span class="price">'+p.price+'</span>'+(p.was?'<span class="was">'+p.was+'</span>':'')+'</div></div>';
   card.querySelectorAll(".thumb").forEach(function(t){
     t.addEventListener("click", function(e){
       e.stopPropagation();
@@ -1035,6 +1084,10 @@ PRODUCTS.forEach(function(p, idx){
     });
   });
   card.addEventListener("click", function(){ openProduct(p); });
+  card.addEventListener("keydown", function(e){
+    if(e.target !== card) return;
+    if(e.key === "Enter" || e.key === " "){ e.preventDefault(); openProduct(p); }
+  });
   grid.appendChild(card);
 });
 
