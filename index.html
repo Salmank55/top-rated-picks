@@ -460,6 +460,135 @@ section.block{padding-top:76px}
   .view-btn{font-size:.92rem;padding:12px 6px}
 }
 .thumb img{padding:0!important;position:static!important;max-height:none!important;mix-blend-mode:normal}
+
+/* ===== compact detail + floating buy bar + phone fixes ===== */
+.card h3{min-height:0}
+.detail-body{gap:15px;padding-bottom:110px}
+.detail-price-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.detail-price-row .price{font-size:2rem}
+.bestfor-chip{background:var(--trust-soft);color:var(--navy);font-weight:800;font-size:.88rem;padding:6px 13px;border-radius:999px}
+.test-compact{background:var(--trust-soft);border:1px solid var(--line);border-radius:14px;padding:15px 16px}
+.test-compact h4{margin:0 0 11px;font-size:1rem;color:var(--navy)}
+.test-compact h4 .src{color:var(--trust)}
+.test-compact .scores{margin:0}
+.detail-body h4.sec{font-size:1.3rem;margin-top:6px}
+.buyers{padding:13px 16px}
+.detail-fine{color:var(--ink-2);font-size:.88rem;line-height:1.55}
+.accordions{display:grid;gap:10px}
+.accordions details{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.accordions summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;
+  min-height:54px;padding:13px 17px;font-weight:800;color:var(--navy);font-size:1.02rem}
+.accordions summary::-webkit-details-marker{display:none}
+.accordions summary::after{content:"＋";margin-left:auto;color:var(--trust);font-size:1.15rem;font-weight:800;flex:none}
+.accordions details[open] summary::after{content:"－"}
+.accordions details[open] summary{border-bottom:1px solid var(--line);background:#f7fafc}
+.acc-body{padding:15px 17px 17px;color:var(--ink-2)}
+.acc-body p{margin:0 0 10px}
+.acc-body p:last-child{margin-bottom:0}
+.acc-body a{font-weight:700}
+.sticky-buy{position:fixed;left:50%;transform:translateX(-50%);z-index:120;
+  width:min(1024px,calc(100% - 36px));bottom:18px;
+  display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.97);
+  border:1px solid var(--line);border-radius:18px;padding:12px 14px 12px 20px;
+  box-shadow:0 22px 44px -16px rgba(4,18,36,.55)}
+.sticky-buy[hidden]{display:none}
+.sticky-buy .sb-price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;line-height:1.15}
+.sticky-buy .sb-price .price{font-size:1.65rem}
+.sticky-buy .sb-meta{font-size:.85rem;color:var(--ink-2);font-weight:700;white-space:nowrap}
+.sticky-buy .buy-btn{width:auto;flex:1;max-width:360px;margin-left:auto;min-height:54px;padding:13px 20px;white-space:nowrap}
+
+@media (max-width:640px){
+  .announce{font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand{font-size:1.05rem;gap:8px}
+  .icon-btn{width:42px;height:42px}
+  .hero-in{padding-top:28px;padding-bottom:34px;gap:24px}
+  .hero-eyebrow{font-size:.78rem;padding:6px 11px;margin-bottom:14px}
+  .hero h1{font-size:2.15rem;line-height:1.08}
+  .hero .sub{font-size:.99rem;line-height:1.55;margin-bottom:18px}
+  .hero-ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .hero-ctas .btn{padding:13px 6px;font-size:.92rem;min-height:52px;white-space:nowrap}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px;padding-top:18px}
+  .hero-stats div b{font-size:1.28rem}
+  .hero-stats div span{font-size:.76rem;line-height:1.35;display:block;margin-top:3px}
+  .hero-collage{gap:10px}
+  .hero-shot{border-radius:16px}
+  .hero-shot.main{min-height:212px}
+  .hero-shot.small{min-height:101px}
+  .hero-shot.small img{padding:10px}
+  .shot-chip{font-size:.7rem;left:8px;bottom:8px;padding:4px 9px}
+  .trust-line p{font-size:.85rem;line-height:1.55}
+  .sources-in{gap:5px 14px}
+  .sources-in .lbl{width:100%;text-align:center}
+  .sources-in .src{font-size:.98rem}
+  .sources-in .note{width:100%;text-align:center;font-size:.85rem}
+  section.block{padding-top:40px}
+  .sec-head{gap:9px}
+  .sec-head h2,.dontbuy h2,.how h2{font-size:1.85rem}
+  .count-pill{font-size:.76rem;padding:5px 11px}
+  .sec-sub{font-size:.95rem;margin-bottom:18px}
+  .chips{gap:7px;margin-bottom:18px}
+  .chip{padding:8px 15px;min-height:42px;font-size:.92rem}
+  .grid{gap:12px}
+  .card{border-radius:16px}
+  .card-media img{padding:10px}
+  .badge{font-size:.58rem;padding:4px 8px;top:8px;left:8px;max-width:calc(100% - 50px)}
+  .rank{width:30px;height:30px;font-size:.78rem;top:8px;right:8px}
+  .thumbs{padding:8px 10px 0;gap:6px}
+  .thumb{width:36px;height:36px;border-radius:9px}
+  .card-body{padding:12px;gap:6px}
+  .card h3{font-size:.95rem;line-height:1.28;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .stars{font-size:.9rem;letter-spacing:0}
+  .rating-row{font-size:.9rem}
+  .rating-count{font-size:.8rem;margin-top:0}
+  .price{font-size:1.28rem}
+  .was{font-size:.86rem}
+  .off-pill{font-size:.72rem;padding:2px 7px}
+  .verdict{font-size:.88rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .view-btn{min-height:46px;padding:11px 6px;font-size:.9rem;border-radius:10px}
+  .dontbuy{margin-top:44px;padding:42px 0}
+  .how{padding:44px 0 52px}
+  .foot-trust-in{gap:7px 18px;font-size:.9rem}
+  .panel-top{padding:10px 12px}
+  .back-btn{min-height:44px;padding:8px 13px;font-size:.95rem}
+  .close-btn{width:44px;height:44px}
+  .gallery{padding:12px 12px 2px}
+  .gallery-main{aspect-ratio:auto;height:min(74vw,302px);border-radius:16px}
+  .gallery-main img{padding:14px}
+  .gal-btn{width:40px;height:40px}
+  .gallery-thumbs{gap:8px;margin-top:9px}
+  .gallery-thumbs .thumb{width:54px;height:54px;border-radius:11px}
+  .detail-body{padding:18px 16px 104px;gap:13px}
+  .detail-body h3{font-size:1.42rem;line-height:1.25}
+  .detail-body .verdict{font-size:.99rem;display:block}
+  .detail-price-row .price{font-size:1.7rem}
+  .bestfor-chip{font-size:.82rem}
+  .test-compact{padding:13px}
+  .scores{gap:8px}
+  .score{padding:9px 4px}
+  .score-num{font-size:1.22rem}
+  .score .lbl{font-size:.66rem}
+  .pros,.cons{padding:13px 15px}
+  .pros li,.cons li{font-size:.94rem;line-height:1.45}
+  .pros ul,.cons ul{gap:7px}
+  .specs li{font-size:.88rem;padding:5px 11px}
+  .expert-review{padding:12px 14px;gap:11px}
+  .expert-review .er-ic{width:36px;height:36px;border-radius:10px}
+  .accordions summary{min-height:52px;padding:12px 15px;font-size:.98rem}
+  .acc-body{padding:13px 15px 15px;font-size:.96rem}
+  .sticky-buy{width:calc(100% - 20px);bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    gap:11px;padding:10px 10px 10px 15px;border-radius:16px}
+  .sticky-buy .sb-price .price{font-size:1.38rem}
+  .sticky-buy .sb-price .was{font-size:.82rem}
+  .sticky-buy .sb-meta{font-size:.76rem}
+  .sticky-buy .buy-btn{min-height:52px;padding:12px 10px;font-size:.95rem}
+}
+@media (max-width:380px){
+  .hero h1{font-size:1.95rem}
+  .hero-ctas .btn{font-size:.86rem}
+  .brand{font-size:.98rem}
+  .sticky-buy .sb-meta{display:none}
+  .sticky-buy .buy-btn{font-size:.9rem}
+}
 </style>
 </head>
 <body>
@@ -614,6 +743,7 @@ section.block{padding-top:76px}
     </div>
     <div id="panelContent"></div>
   </div>
+  <div class="sticky-buy" id="stickyBuy" hidden></div>
 </div>
 
 <script>
@@ -892,7 +1022,7 @@ PRODUCTS.forEach(function(p, idx){
     '<div class="card-price"><span class="price">'+p.price+'</span>'+(p.was?'<span class="was">'+p.was+'</span>':'')+discountOf(p)+'</div>'+
     '<div class="rating-count">('+p.ratings+')</div>'+
     '<p class="verdict">'+esc(p.verdict)+'</p>'+
-    '<button class="view-btn" type="button">View Details &amp; Reviews</button></div>';
+    '<button class="view-btn" type="button">View Details →</button></div>';
   card.querySelectorAll(".thumb").forEach(function(t){
     t.addEventListener("click", function(e){
       e.stopPropagation();
@@ -911,7 +1041,10 @@ PRODUCTS.forEach(function(p, idx){
 var overlay = document.getElementById("overlay");
 var panel = document.getElementById("panel");
 var panelContent = document.getElementById("panelContent");
+var stickyBuy = document.getElementById("stickyBuy");
 function showPanel(html){
+  stickyBuy.hidden = true;
+  stickyBuy.innerHTML = "";
   panelContent.innerHTML = html;
   overlay.hidden = false;
   document.body.classList.add("no-scroll");
@@ -920,6 +1053,8 @@ function showPanel(html){
 }
 function closePanel(){
   overlay.hidden = true;
+  stickyBuy.hidden = true;
+  stickyBuy.innerHTML = "";
   panelContent.innerHTML = "";
   document.body.classList.remove("no-scroll");
 }
@@ -963,30 +1098,35 @@ function openProduct(p){
         '<div class="cat">'+esc(p.catLabel)+'</div>'+
         '<h3>'+esc(p.name)+'</h3>'+
         '<div class="rating-row">'+starsHTML(p.rating)+'<b>'+p.rating.toFixed(1)+'</b><span class="of">· '+p.ratings+' on Amazon</span></div>'+
+        '<div class="detail-price-row"><span class="price">'+p.price+'</span>'+
+        (p.was?'<span class="was">'+p.was+'</span>':'')+discountOf(p)+
+        '<span class="bestfor-chip">Best for: '+esc(p.bestFor)+'</span></div>'+
         '<p class="verdict">'+esc(p.verdict)+'</p>'+
-        '<div class="trust-box"><h4>Why trust this pick</h4><p>'+p.trust+'</p></div>'+
-        '<h4 class="sec">What the tests found</h4>'+
-        '<div class="test-box"><h4>'+p.testTitle+'</h4><div class="scores">'+scores+'</div><p>'+esc(p.summary)+'</p></div>'+
+        '<div class="test-compact"><h4>'+p.testTitle+'</h4><div class="scores">'+scores+'</div></div>'+
         '<div class="pros-cons"><div class="pros"><h4>Pros</h4><ul>'+pros+'</ul></div>'+
         '<div class="cons"><h4>Cons</h4><ul>'+cons+'</ul></div></div>'+
         '<ul class="specs">'+specs+'</ul>'+
         '<h4 class="sec">Reviews</h4>'+
-        '<div class="review-summary"><div class="review-big">'+p.rating.toFixed(1)+'</div>'+
-        '<div>'+starsHTML(p.rating)+'<p>'+p.ratings+' on Amazon</p></div>'+
-        '<div class="rs-meta">Best for<br><b>'+esc(p.bestFor)+'</b><br>Checked '+p.checked+'</div></div>'+
         '<div class="buyers"><p><b>What buyers say:</b> '+p.buyers+'</p></div>'+
         '<div class="expert-reviews">'+expertReviews+'</div>'+
-        '<h4 class="sec">Video Reviews — What YouTubers Say</h4>'+
-        '<p class="yt-note">Their videos, their opinions — embedded here so you can hear it from them, not from us.</p>'+
-        '<div class="yt">'+yt+(p.ytMore?'<p class="yt-cap">'+p.ytMore+'</p>':'')+'</div>'+
-        '<p class="sources"><b>Sources:</b><br>'+sources+'</p>'+
-        '<div class="buy-zone"><div class="buy-price"><span class="price">'+p.price+'</span>'+
-        (p.was?'<span class="was">'+p.was+'</span>':'')+'</div>'+
-        '<a class="buy-btn" href="https://www.amazon.com/dp/'+p.asin+'?tag=kmsalman-20" target="_blank" rel="noopener sponsored">Check Price on Amazon →</a>'+
-        '<p class="price-note">Price checked '+p.checked+' — check the current price on Amazon, prices change.</p>'+
-        '<p class="disclosure-line">As an Amazon Associate I earn from qualifying purchases — at no extra cost to you.</p></div>'+
+        '<div class="accordions">'+
+          '<details><summary>Why trust this pick</summary><div class="acc-body"><p>'+p.trust+'</p>'+
+          '<p>'+esc(p.summary)+'</p></div></details>'+
+          '<details><summary>Video reviews — what YouTubers say</summary><div class="acc-body">'+
+          '<p class="yt-note">Their videos, their opinions — hear it from them, not from us.</p>'+
+          '<div class="yt">'+yt+(p.ytMore?'<p class="yt-cap">'+p.ytMore+'</p>':'')+'</div></div></details>'+
+          '<details><summary>Sources</summary><div class="acc-body"><p>'+sources+'</p></div></details>'+
+        '</div>'+
+        '<p class="detail-fine">Price checked '+p.checked+' — check the current price on Amazon, prices change. '+
+        'As an Amazon Associate I earn from qualifying purchases — at no extra cost to you.</p>'+
       '</div></div>'
   );
+  stickyBuy.innerHTML =
+    '<div><div class="sb-price"><span class="price">'+p.price+'</span>'+
+    (p.was?'<span class="was">'+p.was+'</span>':'')+discountOf(p)+'</div>'+
+    '<div class="sb-meta">★ '+p.rating.toFixed(1)+' · '+p.ratings+'</div></div>'+
+    '<a class="buy-btn" href="https://www.amazon.com/dp/'+p.asin+'?tag=kmsalman-20" target="_blank" rel="noopener sponsored">Check Price on Amazon →</a>';
+  stickyBuy.hidden = false;
   var galIdx = 0;
   var galImg = document.getElementById("galImg");
   var galCount = document.getElementById("galCount");
