@@ -639,12 +639,147 @@ section.block{padding-top:76px}
 @media (max-width:640px){
   .brand .mark,.brand .mark svg{width:34px;height:34px}
 }
+
+/* ===== light professional palette: white + dark navy, coral on buttons & small badges only ===== */
+:root{
+  --navy:#0a2540;--navy-2:#12365c;--trust:#0a2540;--trust-soft:#f1f3f5;
+  --ice:#eef1f4;--ice-2:#d7dee6;--coral:#d63c26;--coral-dark:#b92f1d;
+  --ink:#16283c;--ink-2:#526273;--line:#e3e7eb;--ground:#f8f8f6;
+  --shadow:0 1px 3px rgba(10,37,64,.06),0 14px 30px -24px rgba(10,37,64,.28);
+}
+body{background:#fff;color:var(--ink)}
+a{color:var(--navy)}
+:focus-visible{outline-color:var(--coral)}
+.announce{background:var(--ground);color:var(--navy);border-bottom:1px solid var(--line)}
+header.site{background:rgba(255,255,255,.97);color:var(--navy);
+  border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(10,37,64,.02)}
+.brand{color:var(--navy)}
+.brand em{color:var(--navy)}
+.brand .mark{background:transparent;box-shadow:none}
+nav.main a{color:var(--ink)}
+nav.main a:hover{background:var(--ground);color:var(--navy)}
+nav.main a.warn,.mobile-menu a.warn{color:var(--navy)}
+.icon-btn{color:var(--navy)}
+.icon-btn:hover{background:var(--ground)}
+.search-bar,.mobile-menu{background:#fff;border-top:1px solid var(--line)}
+.search-bar input{background:var(--ground);border:1px solid var(--line);color:var(--ink)}
+.mobile-menu a{color:var(--navy);border-bottom:1px solid var(--line)}
+
+/* hero: light, dark navy text */
+.hero{background:var(--ground);color:var(--ink);border-bottom:1px solid var(--line)}
+.hero-eyebrow{background:#fff;border:1px solid var(--line);color:var(--navy)}
+.hero-eyebrow .dot{background:var(--coral)}
+.hero h1{color:var(--navy)}
+.hero h1 em{color:var(--navy)}
+.hero .sub{color:var(--ink-2)}
+.hero-ctas .btn-coral{background:var(--coral);color:#fff;border:1px solid var(--coral);box-shadow:none}
+.hero-ctas .btn-coral:hover{background:var(--coral-dark);border-color:var(--coral-dark)}
+.hero-ctas .btn-ghost{background:#fff;color:var(--navy);border:1px solid #c9d3dd;box-shadow:none}
+.hero-ctas .btn-ghost:hover{background:#fff;border-color:var(--navy)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:none}
+.btn-coral:hover{background:var(--coral-dark)}
+.hero-stats{border-top:1px solid var(--line)}
+.hero-stats div b{color:var(--navy)}
+.hero-stats div span{color:var(--ink-2)}
+.hero-shot{background:#fff;border:1px solid var(--line);
+  box-shadow:0 18px 36px -26px rgba(10,37,64,.35)}
+.hero-shot.small img{background:#fff}
+.hero-img{background:var(--ground);box-shadow:0 18px 36px -26px rgba(10,37,64,.35)}
+.shot-chip{background:rgba(255,255,255,.95);color:var(--navy);
+  border:1px solid var(--line);box-shadow:0 6px 16px -10px rgba(10,37,64,.4)}
+.shot-chip .st{color:#dd8a00}
+.trust-line{background:#fff;border-bottom:1px solid var(--line)}
+.trust-line p{color:var(--navy)}
+.sources-strip{background:#fff;border-bottom:1px solid var(--line)}
+.sources-in .src{color:var(--navy)}
+
+/* sections & cards */
+.sec-head h2 em,.how h2 em{color:var(--navy)}
+.count-pill{background:var(--coral);color:#fff}
+.chip{background:#fff;border-color:var(--line);color:var(--ink-2);box-shadow:none}
+.chip:hover{border-color:var(--navy);color:var(--navy)}
+.chip[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:none}
+.card{background:#fff;border-color:var(--line);
+  box-shadow:0 1px 3px rgba(10,37,64,.05),0 18px 34px -28px rgba(10,37,64,.3)}
+.card:hover{border-color:#c4d0db;
+  box-shadow:0 4px 10px rgba(10,37,64,.06),0 26px 42px -28px rgba(10,37,64,.35)}
+.card-media{background:var(--ground)}
+.badge{background:var(--coral);color:#fff;box-shadow:none}
+.rank{background:var(--navy);color:#fff}
+.off-pill{background:#fdecea;color:var(--coral-dark)}
+.thumb{border-color:var(--line);background:#fff}
+.thumb.active{border-color:var(--coral)}
+.price{color:var(--navy)}
+.stars{color:#dd8a00}
+.stars .empty{color:#d9dee3}
+.view-btn{background:var(--navy);color:#fff}
+.card:hover .view-btn,.view-btn:hover{background:var(--navy-2)}
+
+/* don't buy + how we choose */
+.dontbuy{background:var(--ground);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.dontbuy h2{color:var(--navy)}
+.dontbuy .sec-sub{color:var(--ink-2)}
+.avoid-card{background:#fff;border:1px solid var(--line);
+  box-shadow:0 18px 38px -28px rgba(10,37,64,.3)}
+.step{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+.step .n{background:var(--navy);color:#fff}
+
+/* footer */
+footer.site{background:var(--ground);color:var(--ink);border-top:1px solid var(--line)}
+.foot-trust{border-bottom:1px solid var(--line);color:var(--navy)}
+.foot-brand{color:var(--navy)}
+.foot-brand em{color:var(--navy)}
+footer .fine{color:var(--ink-2)}
+footer .fine a{color:var(--navy)}
+.foot-col h3{color:var(--navy)}
+.foot-col a{color:var(--ink-2)}
+.foot-col a:hover{color:var(--navy)}
+.brand-strip{background:#fff;border-top:1px solid var(--line)}
+
+/* detail panel */
+.overlay{background:rgba(10,37,64,.55)}
+.panel{background:#fff;box-shadow:0 30px 70px -24px rgba(10,37,64,.5)}
+.panel-top{background:#fff;border-bottom:1px solid var(--line)}
+.back-btn{background:#fff;color:var(--navy);border:1px solid #c9d3dd}
+.back-btn:hover{background:var(--ground);color:var(--navy)}
+.close-btn{background:var(--coral);color:#fff}
+.close-btn:hover{background:var(--coral-dark)}
+.detail-media{background:var(--ground)}
+.gallery-main{background:#fff;border:1px solid var(--line)}
+.gal-btn{background:var(--navy);color:#fff}
+.gal-btn:hover{background:var(--coral)}
+.gal-count{background:var(--navy);color:#fff}
+.cat{color:var(--ink-2)}
+.bestfor-chip{background:#eef1f4;color:var(--navy)}
+.trust-box,.test-box,.test-compact{background:var(--ground);border:1px solid var(--line)}
+.trust-box h4,.test-box h4,.test-compact h4{color:var(--navy)}
+.test-box h4 .src,.test-compact h4 .src{color:var(--navy)}
+.score{background:#fff;border-color:var(--line)}
+.specs li{background:#eef1f4;color:var(--navy)}
+.buyers{background:var(--ground);border-color:var(--line)}
+.yt-frame{background:var(--navy)}
+.review-summary{background:var(--ground);border:1px solid var(--line);color:var(--navy)}
+.review-summary p,.review-summary .rs-meta{color:var(--ink-2)}
+.review-summary .rs-meta b{color:var(--navy)}
+.expert-review{background:#fff;border-color:var(--line);color:var(--ink)}
+.expert-review:hover{border-color:#c4d0db;background:var(--ground)}
+.expert-review .er-ic{background:var(--navy);color:#f0a51f}
+.expert-review .er-arrow{color:var(--navy)}
+.accordions details{border-color:var(--line)}
+.accordions summary{color:var(--navy)}
+.accordions summary::after{color:var(--navy)}
+.accordions details[open] summary{background:var(--ground);border-bottom-color:var(--line)}
+.buy-btn{background:var(--coral);color:#fff;box-shadow:none}
+.buy-btn:hover{background:var(--coral-dark)}
+.sticky-buy{background:rgba(255,255,255,.98);border-color:var(--line);
+  box-shadow:0 18px 40px -18px rgba(10,37,64,.4)}
+.contact-form input,.contact-form textarea{border-color:var(--line);background:#fff;color:var(--ink)}
 </style>
 </head>
 <body>
 <header class="site">
   <div class="wrap site-in">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="36" height="36" focusable="false"><circle cx="20" cy="20" r="19" fill="#f0442e"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="1.4"/><path d="M13.2 20.6l4.6 4.6L27 15.4" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Top Rated <em>Picks</em></span></a>
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="36" height="36" focusable="false"><circle cx="20" cy="20" r="19" fill="#d63c26"/><circle cx="20" cy="20" r="15.5" fill="none" stroke="rgba(255,255,255,.45)" stroke-width="1.4"/><path d="M13.2 20.6l4.6 4.6L27 15.4" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Top Rated <em>Picks</em></span></a>
     <nav class="main" aria-label="Main">
       <a href="#picks">Best Picks</a>
       <a href="#dontbuy" class="warn">Don’t Buy These</a>
