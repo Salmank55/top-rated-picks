@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://topratedpicks.cc.cd/sitemap.xml
