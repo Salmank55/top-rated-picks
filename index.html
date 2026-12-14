@@ -378,118 +378,167 @@ footer .foot-brand em{color:#60A5FA;font-style:normal}
 .skip-link{position:absolute;left:-9999px;top:0;background:#2563EB;color:#fff;padding:10px 16px;border-radius:0 0 12px 0;z-index:999;font-weight:600}
 .skip-link:focus{left:0}
 a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #2563EB;outline-offset:2px;border-radius:6px}
+
+/* ===== DEEP DESIGN ROUND 15 Dec 2026 — visible premium transformation ===== */
+:root{--ink:#0B1220;--ink2:#111C30;--line:#E2E8F0;--radius:20px}
+body{background:#fff}
+.wrap{max-width:1240px}
+section.block,.cat-pages,.dontbuy,.how,.faq{padding:72px 0}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:12px;font-weight:700;color:#2563EB}
+h2{letter-spacing:-.02em}
+.sec-head-note{color:#64748B;max-width:380px;font-size:15px;line-height:1.55;margin:0}
+/* header: two-tier feel, category nav prominent */
+header.site{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line)}
+.site-in{min-height:68px}
+.brand{font-size:24px;letter-spacing:-.03em}
+nav.main{gap:2px}
+nav.main a{font-size:13.5px;font-weight:600;padding:8px 10px;border-radius:999px;color:#334155;white-space:nowrap}
+nav.main a:hover{background:#EFF6FF;color:#1D4ED8}
+nav.main a.warn{color:#C81E1E}
+.mm-label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#64748B;font-weight:700;margin:18px 0 10px}
+.mm-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mm-grid a{background:#F8FAFC;border:1px solid var(--line);border-radius:14px;padding:14px;font-weight:700;color:#172033;text-decoration:none}
+.mm-wide{display:block;padding:14px 2px;border-bottom:1px solid var(--line);font-weight:600;color:#172033;text-decoration:none}
+.mm-wide.warn{color:#C81E1E}
+/* HERO V3 dark editorial */
+.hero-v3{background:radial-gradient(900px 520px at 85% -10%,#1D4ED8 0%,transparent 55%),linear-gradient(160deg,#0B1220 0%,#111C30 58%,#0B1220 100%);color:#fff;padding:76px 0 84px;overflow:hidden}
+.hero-v3 .hero-in{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.hero-v3 .hero-eyebrow{display:flex;align-items:center;gap:9px;color:#93C5FD;font-size:12.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;margin:0 0 22px}
+.hero-dot{width:8px;height:8px;border-radius:50%;background:#38BDF8;box-shadow:0 0 0 5px rgba(56,189,248,.18)}
+.hero-v3 h1{color:#fff;font-size:clamp(42px,5.4vw,68px);line-height:1.02;letter-spacing:-.035em;margin:0 0 22px;max-width:11ch}
+.hero-v3 h1 em{color:#60A5FA;font-style:normal}
+.hero-v3 .sub{color:#CBD5E1;font-size:18px;line-height:1.65;max-width:52ch;margin:0 0 32px}
+.hero-v3 .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.hero-v3 .btn{border-radius:999px;padding:15px 28px;font-weight:700;font-size:15px}
+.hero-v3 .btn-coral{background:#2563EB;color:#fff;border:1px solid #2563EB}
+.hero-v3 .btn-coral:hover{background:#1D4ED8}
+.hero-v3 .btn-guide{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.hero-v3 .btn-guide:hover{border-color:#fff}
+.hero-cats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
+.hero-cats a{color:#E2E8F0;text-decoration:none;font-size:13.5px;font-weight:600;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 14px;transition:.2s}
+.hero-cats a:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}
+.hero-cats .hero-cat-all{color:#93C5FD;border-color:transparent}
+.hero-stats{display:grid;grid-template-columns:repeat(4,auto);gap:34px;margin:0 0 20px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14);justify-content:start}
+.hero-stats dt{font-family:Manrope,sans-serif;font-size:30px;font-weight:800;letter-spacing:-.02em;color:#fff}
+.hero-stats dd{margin:2px 0 0;color:#94A3B8;font-size:13px;line-height:1.4;max-width:15ch}
+.hero-stats dd a{color:#FCA5A5}
+.hero-v3 .top-disclosure{color:#7C8DA6;font-size:12.5px;max-width:56ch}
+.hero-v3 .hero-visual{position:relative}
+.hero-v3 .hero-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;max-height:620px;width:100%;box-shadow:0 40px 80px -32px rgba(0,0,0,.65)}
+.hero-v3 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block;filter:saturate(1.05)}
+.hero-v3 .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(11,18,32,.72) 100%)}
+.hero-photo-card{position:absolute;left:20px;right:20px;bottom:20px;z-index:2;color:#fff;display:flex;flex-direction:column;gap:2px}
+.hero-photo-card .st{color:#FBBF24;letter-spacing:3px}
+.hero-photo-card b{font-family:Manrope,sans-serif;font-size:19px}
+.hero-photo-card span:last-child{color:#CBD5E1;font-size:13.5px}
+/* category tiles */
+.cat-pages{background:#F8FAFC;border-bottom:1px solid var(--line)}
+.cat-page-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.cat-tile{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:5px;position:relative;overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}
+.cat-tile::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:#2563EB}
+.cat-christmas::before{background:#DC2626}
+.cat-tile:hover{transform:translateY(-3px);border-color:#BFDBFE;box-shadow:0 16px 32px -20px rgba(15,23,42,.35)}
+.cat-tile-top{display:flex;justify-content:space-between;align-items:center}
+.cat-tile-name{font-family:Manrope,sans-serif;font-size:18px;font-weight:800;color:#172033;letter-spacing:-.01em}
+.cat-tile-arrow{color:#2563EB;font-weight:800;transition:transform .2s}
+.cat-tile:hover .cat-tile-arrow{transform:translateX(4px)}
+.cat-tile-count{color:#475569;font-size:14px;font-weight:600}
+.cat-tile-sub{color:#94A3B8;font-size:13px}
+/* trust strip slimmer */
+.trust-strip{background:#fff;border-bottom:1px solid var(--line);padding:26px 0}
+/* picks + cards premium restraint */
+#picks{background:#fff}
+.chips{top:68px}
+.chip{border-radius:999px;font-weight:600}
+.card{border:1px solid var(--line)!important;border-radius:20px!important;box-shadow:none!important;overflow:hidden}
+.card:hover{transform:translateY(-3px);border-color:#BFDBFE!important;box-shadow:0 18px 36px -24px rgba(15,23,42,.4)!important}
+.card .badge{letter-spacing:.08em;text-transform:uppercase;font-size:11px}
+.full-cat-link{text-align:center;margin:26px 0 0;font-weight:700}
+.full-cat-link a{color:#2563EB;text-decoration:none}
+.top3{border-radius:20px;border-color:var(--line);box-shadow:none;background:#F8FAFC}
+/* dont buy preview */
+.dontbuy{background:#FFF7F7}
+.avoid-grid .avoid-card:nth-child(n+7){display:none}
+.avoid-grid.show-all .avoid-card{display:block}
+/* how + faq */
+.how{background:#F8FAFC}
+.faq{background:#fff}
+.faq-grid{display:block;max-width:820px}
+details.faq-item{border-bottom:1px solid var(--line);padding:0}
+details.faq-item summary{cursor:pointer;list-style:none;font-family:Manrope,sans-serif;font-weight:700;font-size:17px;color:#172033;padding:20px 36px 20px 0;position:relative}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:24px;color:#2563EB;font-weight:400}
+details.faq-item[open] summary::after{content:"–"}
+details.faq-item p{color:#475569;line-height:1.65;margin:0 0 20px;max-width:68ch}
+/* footer */
+footer.site{background:#0B1220}
+.foot-col a{line-height:2}
+@media(max-width:1220px){nav.main a{font-size:12.5px;padding:7px 7px}.brand{font-size:21px}}
+@media(max-width:980px){nav.main{display:none}.cat-page-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){
+ .hero-v3{padding:48px 0 56px}.hero-v3 .hero-in{grid-template-columns:1fr;gap:36px}
+ .hero-v3 h1{font-size:40px}.hero-v3 .sub{font-size:16.5px}
+ .hero-stats{grid-template-columns:repeat(2,auto);gap:22px 40px}
+ .hero-v3 .hero-photo{aspect-ratio:4/3;max-height:420px}
+ section.block,.cat-pages,.dontbuy,.how,.faq{padding:48px 0}
+ .sec-head-note{display:none}
+}
+@media(max-width:520px){.cat-page-grid{grid-template-columns:1fr 1fr;gap:10px}.cat-tile{padding:16px}.cat-tile-name{font-size:15.5px}.hero-stats dt{font-size:24px}}
+@media (prefers-reduced-motion:reduce){.cat-tile,.card{transition:none}.cat-tile:hover,.card:hover{transform:none}}
 </style>
 </head>
 <body><a class="skip-link" href="#picks">Skip to picks</a>
 <header class="site">
   <div class="wrap site-in">
     <a class="brand" href="#top"><span>Top Rated <em>Picks</em><span class="brand-dot" aria-hidden="true">.</span></span></a>
-    <nav class="main" aria-label="Main">
-      <a href="#picks">Best Picks</a>
-      <a href="#picks" data-filter-link="christmas">Christmas</a>
-      <a href="#picks" data-filter-link="tech">Tech</a>
-      <a href="#picks" data-filter-link="kitchen">Kitchen</a>
-      <a href="#picks" data-filter-link="beauty">Beauty</a>
-      <a href="#picks" data-filter-link="fitness">Fitness</a>
-      <a href="#picks" data-filter-link="smarthome">Smart Home</a>
-      <a href="#picks" data-filter-link="fragrance">Fragrance</a>
-      <a href="#picks" data-filter-link="home">Home &amp; Health</a>
-      <a href="#dontbuy" class="warn">Don’t Buy These</a>
-      <a href="#how">How We Curate</a>
-      <a href="#" data-page="contact">Contact</a>
-    </nav>
+    <nav class="main" aria-label="Main"><a href="#picks">Top Picks</a><a href="tech.html">Tech &amp; Gadgets</a><a href="kitchen.html">Home &amp; Kitchen</a><a href="beauty.html">Beauty</a><a href="fitness.html">Fitness</a><a href="smarthome.html">Smart Home</a><a href="fragrance.html">Fragrance</a><a href="home.html">Home &amp; Health</a><a href="christmas.html">Christmas Gifts</a><a href="#dontbuy" class="warn">Don’t Buy</a><a href="#how">How We Choose</a></nav>
     <button class="icon-btn" id="searchToggle" aria-label="Search products" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg></button>
     <button class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
   </div>
   <div class="search-bar" id="searchBar">
     <div class="wrap"><input type="search" id="searchInput" placeholder="Search picks — try “Christmas lights”, “perfume”, “waffle”…" aria-label="Search products"></div>
   </div>
-  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
-    <div class="wrap">
-      <a href="#picks">Best Picks</a>
-      <a href="#picks" data-filter-link="christmas">Christmas Gifts &amp; Decor</a>
-      <a href="#picks" data-filter-link="tech">Tech &amp; Gadgets</a>
-      <a href="#picks" data-filter-link="kitchen">Home &amp; Kitchen</a>
-      <a href="#picks" data-filter-link="beauty">Beauty</a>
-      <a href="#picks" data-filter-link="fitness">Fitness</a>
-      <a href="#picks" data-filter-link="smarthome">Smart Home</a>
-      <a href="#picks" data-filter-link="fragrance">Fragrance</a>
-      <a href="#picks" data-filter-link="home">Home &amp; Health</a>
-      <a href="#dontbuy" class="warn">Don’t Buy These</a>
-      <a href="#how">How We Curate</a>
-      <a href="#" data-page="contact">Contact</a>
-    </div>
-  </nav>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile"><div class="wrap"><p class="mm-label">Shop by category</p><div class="mm-grid"><a href="tech.html">Tech &amp; Gadgets</a><a href="kitchen.html">Home &amp; Kitchen</a><a href="beauty.html">Beauty</a><a href="fitness.html">Fitness</a><a href="smarthome.html">Smart Home</a><a href="fragrance.html">Fragrance</a><a href="home.html">Home &amp; Health</a><a href="christmas.html">Christmas Gifts</a></div><a class="mm-wide" href="#picks">Top Picks</a><a class="mm-wide warn" href="#dontbuy">Don’t Buy These</a><a class="mm-wide" href="#how">How We Choose</a><a class="mm-wide" href="#" data-page="contact">Contact</a></div></nav>
 </header>
 
 <main id="top">
-  <section class="hero">
+  <section class="hero hero-v3">
     <div class="wrap hero-in">
-      <div>
-        <p class="hero-eyebrow">Best Amazon Products 2026<span class="eyebrow-tail"> · Expert-Curated &amp; Buyer-Verified</span></p>
+      <div class="hero-copy">
+        <p class="hero-eyebrow"><span class="hero-dot" aria-hidden="true"></span>Expert-Curated &amp; Buyer-Verified · Updated December 2026</p>
         <h1>Only the products that <em>earned</em> their stars.</h1>
-        <p class="sub">Amazon’s best sellers, expert-curated and buyer-verified — checked against trusted expert reviews and over a million real buyer ratings before they make this list — now across tech &amp; gadgets, home &amp; kitchen, beauty, fitness, smart home, fragrance and Christmas gifts. We don’t test products ourselves; we aggregate the experts who do, and link every source.</p>
+        <p class="sub">120 products backed by expert reviews and 1.3M+ real buyer ratings. No paid rankings. Every source linked.</p>
         <div class="hero-ctas">
-          <a class="btn btn-coral" href="#picks">Shop Now <span aria-hidden="true">→</span></a>
-          <button type="button" class="btn btn-guide" data-page="guide">How This Site Works</button>
+          <a class="btn btn-coral" href="#categories">Explore Categories <span aria-hidden="true">→</span></a>
+          <a class="btn btn-guide" href="#picks">See Top Picks</a>
         </div>
-        <a class="hero-not" href="#dontbuy">What NOT to buy →</a>
-        <div class="hero-proof">
-          <span class="proof-avatars" aria-hidden="true">
-            <img src="assets/misc-003.webp" alt="Sony WH-1000XM6 best noise cancelling headphones" width="160" height="160" decoding="async" loading="eager" fetchpriority="high" decoding="async"><img src="assets/misc-004.webp" alt="Viktor &amp; Rolf Flowerbomb best perfume for women" width="160" height="160" decoding="async"><img src="assets/misc-005.webp" alt="ChomChom Roller best pet hair remover" width="160" height="160" decoding="async"><img src="assets/misc-006.webp" alt="DASH best mini waffle maker" width="160" height="160" decoding="async">
-          </span>
-          <p><span class="st" aria-hidden="true">★★★★★</span><br>1.3M+ buyer ratings checked · 0 sponsored rankings</p>
-          <p class="top-disclosure">Amazon Associate disclosure: we may earn a commission from qualifying purchases through links on this page, at no extra cost to you.</p>
-        </div>
+        
+        <dl class="hero-stats">
+          <div><dt>120</dt><dd>researched picks</dd></div>
+          <div><dt>1.3M+</dt><dd>buyer ratings checked</dd></div>
+          <div><dt>0</dt><dd>sponsored rankings</dd></div>
+          <div><dt>17</dt><dd><a href="#dontbuy">products we warn against</a></dd></div>
+        </dl>
+        <p class="top-disclosure">As an Amazon Associate we may earn from qualifying purchases — at no extra cost to you. It never affects our rankings.</p>
       </div>
       <div class="hero-visual">
-        <div class="hero-blob" aria-hidden="true"></div>
         <div class="hero-photo">
-          <picture><source type="image/webp" srcset="assets/misc-007.webp 446w, assets/misc-008.webp 690w" sizes="(max-width:860px) 100vw, 50vw"><img src="assets/banner-lifestyle.jpg" alt="Smiling woman in a white sweatshirt laughing — Top Rated Picks — expert-curated, buyer-verified Amazon best sellers" width="690" height="990" fetchpriority="high" decoding="async"></picture>
+          <picture><source type="image/webp" srcset="assets/misc-007.webp 446w, assets/misc-008.webp 690w" sizes="(max-width:860px) 100vw, 42vw"><img src="assets/banner-lifestyle.jpg" alt="A happy shopper enjoying products that earned their stars — Top Rated Picks" width="690" height="990" fetchpriority="high" decoding="async"></picture>
+          <div class="hero-photo-card"><span class="st" aria-hidden="true">★★★★★</span><b>Researched, not sponsored.</b><span>Expert verdicts first. Buyer ratings beside every score.</span></div>
         </div>
-        <button type="button" class="mini-card mc-1" data-open="sony">
-          <img src="assets/misc-009.webp" alt="Sony WH-1000XM6 noise cancelling headphones review pick" width="160" height="160" decoding="async">
-          <span><b>Sony WH-1000XM6</b><span class="mc-price">$341</span></span>
-        </button>
-        <button type="button" class="mini-card mc-2" data-open="flowerbomb">
-          <img src="assets/misc-010.webp" alt="Viktor &amp; Rolf Flowerbomb luxury perfume for women" width="160" height="160" decoding="async">
-          <span><b>Viktor &amp; Rolf Flowerbomb</b><span class="mc-price">$154.70</span></span>
-        </button>
-        <button type="button" class="mini-card mc-3" data-open="chomchom">
-          <img src="assets/misc-011.webp" alt="ChomChom Roller reusable pet hair remover for couch and furniture" width="160" height="160" decoding="async">
-          <span><b>ChomChom Roller</b><span class="mc-price">$24.99</span></span>
-        </button>
       </div>
     </div>
   </section>
 
-  <section class="trust-strip" aria-label="How this list works">
-    <div class="wrap trust-in">
-      <div class="trust-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M7.5 15h9"/></svg>
-        <div><b>Expert-Curated Picks</b><span>Named expert sources on every product</span></div>
-      </div>
-      <div class="trust-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.2 9.4l6.1-.8z"/></svg>
-        <div><b>Real Buyer Ratings</b><span>1.3M+ Amazon ratings checked</span></div>
-      </div>
-      <div class="trust-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7L12.5 19"/></svg>
-        <div><b>Sources Linked</b><span>Check every claim yourself</span></div>
-      </div>
-      <div class="trust-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
-        <div><b>No Sponsored Rankings</b><span>Nobody can pay to be listed</span></div>
-      </div>
-    </div>
-  </section>
+  <section class="cat-pages" id="categories" aria-labelledby="categories-heading"><div class="wrap"><div class="sec-head"><div><p class="eyebrow">Start here</p><h2 id="categories-heading">Shop by <em>Category</em></h2></div><p class="sec-head-note">Every category has its own page — a Top 3, a buying guide and the full shortlist.</p></div><div class="cat-page-grid"><a class="cat-tile cat-tech" href="tech.html"><span class="cat-tile-top"><span class="cat-tile-name">Tech &amp; Gadgets</span><span class="cat-tile-arrow" aria-hidden="true">→</span></span><span class="cat-tile-count">29 picks</span><span class="cat-tile-sub">Top 3 + buying guide</span></a><a class="cat-tile cat-kitchen" href="kitchen.html"><span class="cat-tile-top"><span class="cat-tile-name">Home &amp; Kitchen</span><span class="cat-tile-arrow" aria-hidden="true">→</span></span><span class="cat-tile-count">20 picks</span><span class="cat-tile-sub">Top 3 + buying guide</span></a><a class="cat-tile cat-beauty" href="beauty.html"><span class="cat-tile-top"><span class="cat-tile-name">Beauty</span><span class="cat-tile-arrow" aria-hidden="true">→</span></span><span class="cat-tile-count">11 picks</span><span class="cat-tile-sub">Top 3 + buying guide</span></a><a class="cat-tile cat-fitness" href="fitness.html"><span class="cat-tile-top"><span class="cat-tile-name">Fitness</span><span class="cat-tile-arrow" aria-hidden="true">→</span></span><span class="cat-tile-count">13 picks</span><span class="cat-tile-sub">Top 3 + buying guide</span></a><a class="cat-tile cat-smarthome" href="smarthome.html"><span class="cat-tile-top"><span class="cat-tile-name">Smart Home</span><span class="cat-tile-arrow" aria-hidden="true">→</span></span><span class="cat-tile-count">12 picks</span><span class="cat-tile-sub">Top 3 + buying guide</span></a><a class="cat-tile cat-fragrance" href="fragrance.html"><span class="cat-tile-top"><span class="cat-tile-name">Fragrance</span><span class="cat-tile-arrow" aria-hidden="true">→</span></span><span class="cat-tile-count">16 picks</span><span class="cat-tile-sub">Top 3 + buying guide</span></a><a class="cat-tile cat-home" href="home.html"><span class="cat-tile-top"><span class="cat-tile-name">Home &amp; Health</span><span class="cat-tile-arrow" aria-hidden="true">→</span></span><span class="cat-tile-count">9 picks</span><span class="cat-tile-sub">Top 3 + buying guide</span></a><a class="cat-tile cat-christmas" href="christmas.html"><span class="cat-tile-top"><span class="cat-tile-name">Christmas Gifts</span><span class="cat-tile-arrow" aria-hidden="true">→</span></span><span class="cat-tile-count">10 picks</span><span class="cat-tile-sub">Top 3 + buying guide</span></a></div></div></section>
+
+  
 
   <section class="block" id="picks" aria-labelledby="picks-heading">
     <div class="wrap">
-      <p class="eyebrow">Expert-Curated &amp; Buyer-Verified</p><div class="sec-head"><h2 id="picks-heading">Best Amazon Picks <em>Right Now</em></h2><span class="count-pill">120 researched picks</span></div>
-      <p class="sec-sub">Tap any product for the test results, the trade-offs, what YouTubers said, and the sources — before you spend anything. Tap a category — <b>Tech &amp; Gadgets</b>, <b>Home &amp; Kitchen</b>, <b>Beauty</b>, <b>Fitness</b>, <b>Smart Home</b> or <b>Christmas</b> — for the products people search for most.</p>
-      <p class="disclosure-line">As an Amazon Associate, we may earn a commission when you buy through our links — at no extra cost to you. It never affects what we list or how products rank.</p>
-      <p class="price-disclaimer">Prices can change — check Amazon for the latest. Ratings &amp; data verified: December 2026.</p>
+      <p class="eyebrow">The shortlist</p><div class="sec-head"><h2 id="picks-heading">Top Picks, <em>Backed by Buyers</em></h2><span class="count-pill">120 researched picks</span></div>
+      <p class="sec-sub">A preview of the shortlist. Open any pick for pros, cons, who should skip it — and the sources behind the score. For a full category, visit its page above.</p>
+      <p class="disclosure-line">Prices can change — check Amazon for the latest. Ratings &amp; data verified December 2026.</p>
       <div class="chips" role="group" aria-label="Filter by category">
         <button class="chip" data-filter="all" aria-pressed="true">All Picks (120)</button>
         <button class="chip" data-filter="christmas" aria-pressed="false">Christmas Gifts &amp; Decor (10)</button>
@@ -505,9 +554,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
       <p class="search-note" id="searchNote" hidden></p>
       <div class="top3" id="top3" hidden></div>
       <div class="grid" id="grid"></div>
-      <div class="show-more-wrap" id="showMoreWrap">
+      <p class="full-cat-link" id="fullCatLink" hidden></p><div class="show-more-wrap" id="showMoreWrap">
         <p class="showing-count" id="showingCount" role="status"></p>
-        <button type="button" class="show-more-btn" id="showMoreBtn">Show More Picks</button>
+        <button type="button" class="show-more-btn" id="showMoreBtn">Show More</button>
       </div>
       <noscript><section class="wrap"><h2>All 120 Top Rated Picks</h2><ul><li><a href="#product-layton">Parfums de Marly Layton Eau de Parfum, 2.5 fl oz</a> — Best luxury perfume for men pick: crisp apple, smooth lavender and warm vanilla, rated 4.44/5 by 20,000+ fragrance lovers on Fragrantica.</li><li><a href="#product-sony">Sony WH-1000XM6 Noise Cancelling Headphones, Black</a> — Best noise cancelling headphones pick: RTINGS scored the Sony WH-1000XM6&#x27;s noise isolation 9.9/10 in lab tests.</li><li><a href="#product-flowerbomb">Viktor &amp; Rolf Flowerbomb Eau de Parfum, 3.4 fl oz</a> — Best perfume for women pick: sweet and floral, with jasmine, rose and orchid over warm patchouli-vanilla.</li><li><a href="#product-dji">DJI Osmo Pocket 3 Vlogging Camera (Standard)</a> — Best vlogging camera pick: a small camera with a serious picture — 1-inch sensor, 3-axis gimbal and 4K/120fps.</li><li><a href="#product-waterpik">Waterpik Aquarius Water Flosser WP-660, White</a> — Best water flosser pick: the Waterpik Aquarius carries the ADA seal, with 10 pressure settings and 7 tips.</li><li><a href="#product-chomchom">ChomChom Roller Pet Hair Remover, Black</a> — Best pet hair remover pick: pet hair gone in one pass with no refills — 206,218 buyers rate the ChomChom Roller 4.5 stars.</li><li><a href="#product-dash">DASH Mini Waffle Maker, White</a> — Best mini waffle maker pick: the viral DASH Mini Waffle Maker, Business Insider&#x27;s best small pick, rated 4.6 stars.</li><li><a href="#product-scrubdaddy">Scrub Daddy Colors Kitchen Sponges, 3 Count</a> — Best kitchen sponge pick: Scrub Daddy Colors, lab-tested by TechGearLab and rated 4.8 stars by buyers.</li><li><a href="#product-oster">Oster Cordless Electric Wine Opener, Silver</a> — Best electric wine opener pick: Amazon&#x27;s #1 Best Seller in electric wine openers — corks out at a button press.</li><li><a href="#product-govee">Govee Christmas Lights 2, 99FT 300LEDs Holiday String Lights, Green Wire</a> — Best smart Christmas lights pick: 99 ft, 300 individually addressable RGBWIC LEDs, 130+ scenes, shape mapping and Matter, Alexa and Google control.</li><li><a href="#product-lego-poinsettia">LEGO Icons Poinsettia Building Set 10370, Christmas Table Centerpiece</a> — Best Christmas table centerpiece pick: 608-piece LEGO poinsettia in a woven-basket pot, a Wirecutter top pick rated 4.9 stars by Amazon buyers.</li><li><a href="#product-yankee">Yankee Candle Balsam &amp; Cedar Scented Candle, 22oz Large Jar</a> — Best Christmas candle pick: pine balsam, brisk cedarwood and warm amber in a 22 oz jar with up to 150 hours of burn time.</li><li><a href="#product-burts-bees">Burt&#x27;s Bees Classics Gift Set, 6 Products in Giftable Tin</a> — Best stocking stuffer pick: six Burt&#x27;s Bees classics — cuticle cream, hand salve, lip balm, Res-Q ointment, hand repair and foot cream — in a giftable tin.</li><li><a href="#product-owala">Owala FreeSip Insulated Stainless Steel Water Bottle, 24 oz, Denim</a> — Best water bottle gift pick: patented FreeSip spout to sip or swig, triple-layer insulation keeps water cold up to 24 hours, rated 4.6 stars from 145,758 Amazon ratings.</li><li><a href="#product-national-tree">National Tree Company 7.5ft Pre-Lit Downswept Douglas Fir Artificial Christmas Tree, Dual Color LED</a> — Best artificial Christmas tree pick: 7.5 ft, 1,867 Feel Real tips and 750 dual-color LEDs that flip between warm white and multicolor.</li><li><a href="#product-airpods-max">Apple AirPods Max Wireless Over-Ear Headphones, Pink</a> — Luxury over-ear sound with strong noise cancelling — RTINGS scored it 8.2/10 in lab tests.</li><li><a href="#product-meta-quest-3">Meta Quest 3 512GB Mixed Reality VR Headset</a> — The VR headset to beat — IGN scored it 9/10 and Tom&#x27;s Guide called it the best VR headset it had ever tested.</li><li><a href="#product-airpods-pro-2">Apple AirPods Pro (2nd Generation) with USB-C Charging Case</a> — Best-in-class noise cancelling in earbuds — RTINGS called the isolation remarkable.</li><li><a href="#product-kitchenaid-artisan">KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer KSM150PS</a> — The stand mixer every test kitchen keeps — Wirecutter&#x27;s top pick since 2013.</li><li><a href="#product-le-creuset">Le Creuset Signature Enameled Cast Iron Round Dutch Oven, 5.5 Qt, Cerise</a> — The Dutch oven test kitchens crown — America&#x27;s Test Kitchen winner in the 5–6 qt class.</li><li><a href="#product-breville-oven">Breville Smart Oven Air Fryer Pro BOV900BSS, Brushed Stainless Steel</a> — The countertop oven that replaces three appliances — TechGearLab&#x27;s Best High-End Toaster Oven.</li><li><a href="#product-medicube">Medicube Age-R Booster Pro 6-in-1 Skin Care Device, Black</a> — The viral Korean skin device editors actually tested — Harper&#x27;s Bazaar UK used it for four weeks.</li><li><a href="#product-shark-flexstyle">Shark FlexStyle Air Styling &amp; Drying System HD457CR, Black Cherry</a> — The Airwrap alternative the Beauty Lab crowned — Good Housekeeping&#x27;s best overall Dyson competitor.</li><li><a href="#product-concept2-rowerg">Concept2 RowErg Indoor Rowing Machine with PM5 Monitor, Model 2712</a> — The rowing machine gyms and Olympians trust — Garage Gym Reviews scored it 4.6/5.</li><li><a href="#product-garmin-965">Garmin Forerunner 965 GPS Running Watch, 47mm, Black / Powder Gray</a> — The runner&#x27;s flagship — TechRadar and Live Science rated it 4.5 stars in testing.</li><li><a href="#product-watch-ultra-2">Apple Watch Ultra 2 GPS + Cellular 49mm, Blue Alpine Loop, Medium</a> — The ultimate Apple Watch — Tom&#x27;s Guide&#x27;s verdict after testing, with a 49mm titanium case.</li><li><a href="#product-ring-floodlight">Ring Floodlight Cam Wired Pro, White, 1 Camera</a> — Security light and camera in one — scored 4.6/5 after 12 months of real-world testing.</li><li><a href="#product-lutron-caseta">Lutron Caseta Deluxe Smart Dimmer Starter Kit, 2 Dimmers + Smart Hub P-BDG-PKG2W-A</a> — The smart switch experts keep crowning — SafeWise and Popular Science both rate Caseta best overall.</li><li><a href="#product-levoit-400s">Levoit Core 400S-P Smart Air Purifier, White</a> — Lab-measured clean air — RTINGS measured 163 CFM at a quiet setting under 45 dBA.</li><li><a href="#product-lg-c4-oled">LG OLED evo C4 55&quot; 4K Smart TV (OLED55C4PUA)</a> — The OLED most people should actually buy — perfect blacks and 144Hz HDMI 2.1 gaming in one panel, now at roughly half its launch price.</li><li><a href="#product-macbook-air-m4">Apple MacBook Air 13&quot; (M4, 2025) — 16GB / 256GB, Midnight</a> — The silent laptop that made &quot;fanless&quot; a selling point instead of a compromise — M4 speed, all-day battery and a 4.8★ owner rating that is the highest of any current MacBook.</li><li><a href="#product-dji-mini-4-pro">DJI Mini 4 Pro Drone with DJI RC 2 Controller</a> — A pro-grade 4K camera that weighs under 249g — so it doesn't need FAA registration for recreational flying in the US.</li><li><a href="#product-gopro-hero13">GoPro HERO13 Black Action Camera</a> — The action camera that turned lenses into accessories — snap-on HB-Series mods (macro, ultra-wide, anamorphic, ND) auto-detect and re-tune the camera.</li><li><a href="#product-switch-oled">Nintendo Switch (OLED Model) with White Joy-Con</a> — The same Switch library on a screen that finally looks like the games deserve — the 7-inch OLED.</li><li><a href="#product-galaxy-watch-ultra">Samsung Galaxy Watch Ultra 47mm, Titanium White</a> — Samsung&#x27;s answer to the Apple Watch Ultra, now $249 under list — titanium, sapphire, a 3,000-nit screen readable in full sun and dual-frequency GPS.</li><li><a href="#product-apple-watch-series-10">Apple Watch Series 10 GPS 46mm, Jet Black Aluminium</a> — The thinnest, lightest Apple Watch ever — 9.7mm, with a bigger wide-angle OLED and FDA-cleared sleep-apnea detection.</li><li><a href="#product-ps5-pro">Sony PlayStation 5 Pro Console, 2TB Digital</a> — The most powerful PlayStation ever made — 67% more GPU compute, AI upscaling (PSSR) and a 2TB SSD.</li><li><a href="#product-dji-osmo-action-5-pro">DJI Osmo Action 5 Pro Essential Combo</a> — The GoPro rival that outlasts it — nearly two hours of 4K/60p on one charge, 20m waterproof with no case, and 47GB of built-in storage, for $50 less than the HERO13.</li><li><a href="#product-ipad-a16">Apple iPad 11-inch (A16, 2025), 128GB Wi-Fi</a> — The iPad most people should buy — the cheapest current iPad with a bigger 128GB base, all-day battery and the full App Store, without paying Air money for power most buyers never use.</li><li><a href="#product-all-clad-d5">All-Clad D5 Brushed 5-Ply Stainless Steel 10-Piece Cookware Set</a> — The buy-once set for sauce work — five plies bonded to the rim so heat climbs the pan walls evenly instead of scorching the centre, which is exactly where cheap clad sets fail on a simmer.</li><li><a href="#product-vitamix-a3500">Vitamix A3500 Ascent Series Blender</a> — The touchscreen flagship that remembers the recipe for you — five presets plus a container that tells the base what size it is, backed by a 10-year warranty Vitamix actually honours.</li><li><a href="#product-coway-airmega-400">Coway Airmega 400 Air Purifier, White</a> — One purifier instead of three — dual HEPA-plus-carbon filters on both sides clean a genuinely large open-plan living/kitchen space, and it does it at 22 dB on low.</li><li><a href="#product-traeger-ironwood-650">Traeger Ironwood 650 Wood Pellet Grill</a> — The set-and-forget smoker for cold climates — double-wall insulation, Super Smoke mode and a pellet sensor mean a 10-hour brisket holds temperature through wind and winter without babysitting.</li><li><a href="#product-anova-precision-cooker-pro">Anova Precision Cooker Pro Sous Vide, 1200W</a> — Restaurant precision for big cooks — 1,200 W and a 100-litre capacity mean it heats a cooler full of steaks or a 36-hour brisket and holds it within a twentieth of a degree.</li><li><a href="#product-gozney-roccbox">Gozney Roccbox Outdoor Pizza Oven, Black (Gas &amp; Wood)</a> — A pizzeria that folds flat — the only oven in this batch with a built-in thermometer and a silicone safe-touch jacket, so a 950°F, 60-second Neapolitan is possible on a patio.</li><li><a href="#product-solo-stove-pi-prime">Solo Stove Pi Prime Pizza Oven, Gas, Stainless Steel</a> — The easiest first pizza oven — a round stainless drum with a panoramic opening that heats in ~15 minutes and bakes a 12-inch pie in 90 seconds, with no wood, ash or learning curve to manage.</li><li><a href="#product-cuisinart-dfp14">Cuisinart Custom 14-Cup Food Processor (DFP-14BCNY)</a> — The test-kitchen workhorse that has outlasted every trend — a 14-cup bowl and a 720 W motor that knead double batches of pizza dough without stalling.</li><li><a href="#product-breville-barista-express">Breville Barista Express Espresso Machine (BES870XL)</a> — The machine that turns a café habit into a skill — grinder, PID temperature control and steam wand in one box.</li><li><a href="#product-estee-lauder-anr">Estée Lauder Advanced Night Repair Serum, 1.7 fl oz</a> — The overnight-repair icon: a Chronolux-powered serum that works while you sleep, so the pitch is &quot;wake up to repaired skin&quot; rather than another daytime glow product.</li><li><a href="#product-tatcha-dewy-cream">TATCHA The Dewy Skin Cream, Jumbo 75 ml</a> — A rich purple-rice and hyaluronic-acid cream that gives the &quot;glass skin&quot; dewy finish in one step — sell the ritual (gold spoon, Hadasei-3 botanicals) as much as the hydration.</li><li><a href="#product-lancome-genifique">Lancôme Advanced Génifique Radiance Serum, 1 fl oz</a> — The microbiome-era classic: a radiance serum with a decade-long award pedigree, pitched as the first step that makes everything layered on top of it work harder.</li><li><a href="#product-kiehls-ultra-facial">Kiehl&#x27;s Ultra Facial Cream with 4.5% Squalane, 4.2 oz</a> — The apothecary workhorse since the 1970s — 72-hour hydration from 4.5% squalane at a per-day cost lower than most prestige creams, the sensible luxury pick for dry and sensitive skin.</li><li><a href="#product-ulike-air-10">Ulike Air 10 IPL Hair Removal Device, Deluxe</a> — Salon-grade IPL without the salon: Sapphire ice-cooling makes at-home hair removal near-painless, and the Deluxe bundle is the giftable version with the case included.</li><li><a href="#product-oralb-io10">Oral-B iO Series 10 Electric Toothbrush, Stardust White</a> — The toothbrush that coaches you — a smart charger with a live display that walks you through six zones and flashes red when you press too hard.</li><li><a href="#product-powerblock-elite-exp">PowerBlock Elite EXP Adjustable Dumbbells, Stage 1 (5–50 lb Pair)</a> — One pair that replaces a whole dumbbell rack — a magnetic pin swaps 5–50 lb per hand in 2.5 lb steps, then expansion kits grow it to 90 lb, so you never outgrow the set you bought.</li><li><a href="#product-trx-suspension">TRX All-in-One Suspension Training System</a> — A full gym that weighs under 2 lb and hangs from any door — the original suspension trainer, safety-tested to 700 lb, with 500+ guided workouts in the app for travellers and small flats.</li><li><a href="#product-theragun-pro">Therabody Theragun Pro Massage Gun (5th Generation)</a> — The physio&#x27;s massage gun, not a gadget — a rotating arm that reaches your own back, 60 lb of stall force for big muscle groups, and a swappable battery so it never dies mid-session.</li><li><a href="#product-assaultbike-classic">ASSAULTFITNESS AssaultBike Classic Air Bike</a> — The original &quot;Devil&#x27;s Tricycle&quot; from every CrossFit box — a 25″ steel fan gives unlimited resistance that gets harder the harder you push, with no screen.</li><li><a href="#product-sonos-era-300">Sonos Era 300 Wireless Speaker, Black</a> — The one-box speaker that makes Dolby Atmos music feel like a real feature instead of a gimmick.</li><li><a href="#product-sonos-arc-ultra">Sonos Arc Ultra Soundbar, Black</a> — A single bar that replaces a whole surround system — Sonos&#x27;s Sound Motion woofers squeeze cinema-scale bass out of a slim cabinet.</li><li><a href="#product-echo-show-15">Amazon Echo Show 15 Smart Display (1st Generation)</a> — A family command centre that hangs on the kitchen wall like a picture frame — calendar, recipes, smart-home controls and Fire TV on one 15-inch screen.</li><li><a href="#product-philips-hue-starter">Philips Hue White and Color Ambiance Starter Kit — Bridge + 4 A19 Bulbs</a> — The starter kit that turns ordinary rooms into scenes — 16 million colours plus a Bridge that unlocks routines, away-from-home control and voice control.</li><li><a href="#product-ring-battery-doorbell-pro">Ring Battery Doorbell Pro (2024)</a> — The doorbell for homes with no wiring — radar-based 3D motion detection maps visitors on an overhead view and cuts false alerts.</li><li><a href="#product-samsung-hw-q990d">Samsung HW-Q990D 11.1.4ch Dolby Atmos Soundbar System</a> — A complete cinema in one box — 22 drivers across a bar, wireless subwoofer and two real rear speakers put Atmos effects physically behind you, which no single soundbar can fake.</li><li><a href="#product-good-girl">Carolina Herrera Good Girl Eau de Parfum, 2.7 oz, for Women</a> — The bottle is the story — a stiletto-heel flacon that turns a perfume into a dressing-table display piece.</li><li><a href="#product-black-orchid">Tom Ford Black Orchid Eau de Parfum, 3.4 oz, for Women</a> — Tom Ford&#x27;s dark, unisex-leaning icon — black truffle, orchid and patchouli in a ribbed black bottle.</li><li><a href="#product-le-male-le-parfum">Jean Paul Gaultier Le Male Le Parfum Eau de Parfum Intense, 4.2 oz, for Men</a> — The famous sailor torso bottle, now in matte black — a warmer, darker, more grown-up take on the original Le Male, with cardamom.</li><li><a href="#product-versace-eros">Versace Eros Eau de Toilette, 3.4 oz, for Men</a> — The crowd-pleaser of the batch — a bright blue, mint-and-vanilla party scent with the highest rating and by far the most reviews here.</li><li><a href="#product-stronger-with-you-intensely">Emporio Armani Stronger With You Intensely Eau de Parfum, 3.3 oz, for Men</a> — Armani&#x27;s amber-spice bomb — cinnamon, vanilla and suede in a heavy amber bottle — and the longevity is the selling point: wear-tested at 11–12 hours.</li><li><a href="#product-la-vie-est-belle">Lancôme La Vie Est Belle Eau de Parfum, 1 fl oz, for Women</a> — Lancôme&#x27;s &quot;smile&quot; bottle — iris and praline in a joyful floral-gourmand that became one of the best-selling women&#x27;s fragrances in the world.</li><li><a href="#product-dior-sauvage-edp">Christian Dior Sauvage Eau de Parfum, 3.4 oz, for Men</a> — Dior&#x27;s best-selling men&#x27;s scent and the safe signature of this batch — fresh bergamot over a warm vanilla-amberwood base.<li><a href="#product-apple-watch-se-3">Apple Watch SE 3 GPS Smartwatch, 40mm, Starlight Aluminum with Sand Sport Band</a> — The best-value Apple Watch — Macworld gave it 4.5 stars and an Editors&#x27; Choice.</li><li><a href="#product-apple-watch-series-12">Apple Watch Series 12 GPS Smartwatch, 46mm, Black Aluminum with Black Sport Band</a> — Apple&#x27;s 2026 flagship watch — Macworld reviewed it, The Verge scored it 8/10.</li><li><a href="#product-shure-mv7-plus">Shure MV7+ Podcast Microphone, USB-C + XLR, Dynamic, Black</a> — MusicRadar&#x27;s overall pick for podcast microphones in 2026 — the best hybrid USB/XLR mic.</li><li><a href="#product-theragun-prime">Theragun Prime (6th Gen) Massage Gun, Deep Tissue, Black</a> — Wirecutter&#x27;s 2026 top pick for a powerful, satisfying massage — the deepest 16 mm stroke of its picks.</li><li><a href="#product-insta360-x5">Insta360 X5 360 Action Camera, 8K, Midnight Black (Standalone)</a> — TechRadar gave it 5 stars and called it the best overall 360 camera on the market — bigger sensors, replaceable lenses, 8K video.</li><li><a href="#product-ipad-mini-a17">Apple iPad mini (A17 Pro) 128GB Wi-Fi, Blue</a> — Tom&#x27;s Guide lab-tested it: A17 Pro speed in a 0.6 lb body, vivid 8.3-inch display and over 10 hours of battery.</li><li><a href="#product-jbl-partybox-club-120">JBL PartyBox Club 120 Portable Party Speaker, Black</a> — RTINGS lab-tested it: impressively loud, bass-heavy sound with a lightshow — a party in one box at $150 off list.</li><li><a href="#product-sonos-sub-4">Sonos Sub 4 Wireless Subwoofer, Black</a> — Trusted Reviews: powerful, smooth and well-balanced bass down to 25Hz — the subwoofer that completes a Sonos system.</li><li><a href="#product-zojirushi-ns-zcc10">Zojirushi Neuro Fuzzy Rice Cooker &amp; Warmer NS-ZCC10, 5.5-Cup, White</a> — Wirecutter&#x27;s top rice-cooker pick for seven years and an America&#x27;s Test Kitchen winner — fuzzy logic that forgives your water ratio.</li><li><a href="#product-instant-pot-pro">Instant Pot Pro 6-Quart 10-in-1 Multi-Use Pressure Cooker, Black</a> — Serious Eats&#x27; best electric pressure cooker and a Wirecutter upgrade pick — fastest to pressurize in their tests.</li><li><a href="#product-staub-cocotte">Staub Cast Iron Round Cocotte 5.5-Qt, White Truffle</a> — America&#x27;s Test Kitchen recommends the 5.5-qt round Staub; Serious Eats and Food &amp; Wine named it the best Dutch oven they tested.</li><li><a href="#product-solo-stove-bonfire">Solo Stove Bonfire 2.0 Smokeless Fire Pit with Stand, 19.5&quot;, Stainless</a> — OutdoorGearLab scored it 83/100, #2 of 16 fire pits — genuinely low-smoke with the easiest cleanup in its class.</li><li><a href="#product-yeti-tundra-45">YETI Tundra 45 Hard Cooler, Navy</a> — CNN Underscored&#x27;s best hard cooler after testing 24 coolers; OutdoorGearLab measured 98 hours below 40°F.</li><li><a href="#product-acqua-di-gio">Giorgio Armani Acqua di Giò Eau de Toilette, 3.3 fl oz</a> — The defining fresh aquatic since 1996 — 4.13/5 from 26,391 Fragrantica votes and 26,517 Amazon ratings at 4.7 stars.</li><li><a href="#product-ysl-black-opium">Yves Saint Laurent Black Opium Eau de Parfum, 3.0 oz</a> — Coffee, vanilla and white flowers — one of the highest Amazon averages in designer fragrance at 4.7 stars from 6,270 ratings.</li><li><a href="#product-elemis-marine-cream">ELEMIS Pro-Collagen Marine Cream SPF 30, 50 ml</a> — Vogue&#x27;s beauty editor and dermatologists tested it: a silky, weightless gel-cream that moisturises and protects in one step.</li><li><a href="#product-core-dumbbells">Core Home Fitness Adjustable Dumbbell Set 5-50 lb, Pair</a> — Wirecutter&#x27;s top pick six years running and Consumer Reports recommended — twist the handle, change weight in seconds.</li><li><a href="#product-twinkly-strings">Twinkly Strings 600 LED RGB Smart Christmas Lights, 157.5 ft, Green Wire</a> — TechRadar hands-on tested: camera-based 3D mapping means effects play correctly however you wrap the tree.</li><li><a href="#product-ninja-slushi-fs301">Ninja SLUSHi Professional Frozen Drink Maker FS301, 88 oz, Black</a> — Mashable tested it for a week, scored it 4.6/5 and called it their favorite viral frozen drink maker — real slushies with no ice and no blender.</li><li><a href="#product-valentino-donna-born-in-roma">Valentino Donna Born in Roma Eau de Parfum, 3.4 oz</a> — A trending vanilla-jasmine perfume with a huge community record: 4.15/5 from 11,672 Fragrantica votes and 4.6 stars on Amazon.</li><li><a href="#product-playstation-portal">PlayStation Portal Remote Player, White</a> — IGN scored it 8/10 and called it the best PS5 Remote Play solution — a December best-seller and gift-guide regular for PS5 owners.</li><li><a href="#product-beats-studio-pro">Beats Studio Pro Wireless Headphones, Black</a> — RTINGS lab-tested and SoundGuys-measured: balanced sound, strong ANC and USB-C lossless audio at a steep discount from list price.</li><li><a href="#product-airpods-4-anc">Apple AirPods 4 with Active Noise Cancellation</a> — PCMag called its noise cancellation the best in an open-ear design — real ANC with no silicone tips plugging your ears, and a December best-seller gift pick at $49 off list.</li><li><a href="#product-bose-soundlink-flex-2">Bose SoundLink Flex Bluetooth Speaker (2nd Gen), Black</a> — TechGearLab scored it 73/100 and named it the best Bluetooth speaker for most people — refined Bose sound in a rugged, floats-in-the-pool body, under $100 on sale.</li><li><a href="#product-jackery-explorer-1000-v2">Jackery Explorer 1000 v2 Portable Power Station, 1070Wh</a> — An independent measured test (Nov 2026) drew 910Wh usable from it and recharged it in 56 minutes — honest 1kWh backup power for outages and camping.</li><li><a href="#product-govee-uplighter-floor-lamp">Govee Uplighter Floor Lamp H60B0 with Matter</a> — TechRadar&#x27;s hands-on called it one of the best smart lights they have tested — a ceiling ripple-projection lamp that paints moving colour across your room.</li><li><a href="#product-cosori-turboblaze">COSORI TurboBlaze 6-Quart Air Fryer, Dark Gray (CAF-DC601-KUS)</a> — RTINGS lab-scored its air frying 8.2 and Business Insider named it best overall — Amazon&#x27;s #1 air fryer, with 40,000+ bought in the past month.</li><li><a href="#product-coop-original-pillow">Coop Home Goods Original Adjustable Pillow, Queen</a> — Good Housekeeping&#x27;s Textiles Lab named it best overall after testing 200+ pillows, and Consumer Reports&#x27; lab gave it top marks — fill you add or remove to fit how you sleep.</li><li><a href="#product-magna-tiles-classic-100">MAGNA-TILES Classic 100-Piece Magnetic Building Set</a> — Wirecutter&#x27;s top pick in this exact 100-piece model and a Strategist favourite — the December gift kids keep building with long after Christmas.</li><li><a href="#product-garmin-forerunner-265">Garmin Forerunner 265 GPS Running Watch, 46mm, Black/Powder Gray</a> — TechGearLab/OutdoorGearLab tested it at 80 and called it a favourite training tracker — AMOLED, multiband GPS and Training Readiness at $150 off list.</li><li><a href="#product-micro-maxi-deluxe-foldable-led">Micro Kickboard Maxi Deluxe Foldable LED Scooter, Purple</a> — Wirecutter&#x27;s top pick for kids&#x27; scooters is the Micro Maxi line — this foldable LED version in Purple is the current Amazon variant, built to grow with a child from age 5 to 12.</li><li><a href="#product-valentino-uomo-born-in-roma">Valentino Uomo Born in Roma Eau de Toilette, 3.4 oz</a> — The original Born in Roma EDT for men: a mineral, woody scent in the black studded bottle, rated 4.27/5 by 8,359 Fragrantica voters and sold by Valentino Beauty on Amazon.</li><li><a href="#product-replica-jazz-club">Maison Margiela Replica Jazz Club Eau de Toilette, 1 oz / 30 ml</a> — Rum, tobacco leaf and vanilla — the warm winter gift scent, rated 4.2/5 by 20,659 Fragrantica voters, here in the 30 ml entry size sold by Maison Margiela.</li><li><a href="#product-theragun-mini-3">Theragun Mini (3rd Gen) Massage Gun, Black</a> — Good Housekeeping&#x27;s best compact massage gun: Theragun power in a roughly one-pound body that actually fits in a gym bag, now $142.99 against a $219.99 list price.</li><li><a href="#product-anker-prime-20k-220w">Anker Prime Power Bank, 20,100mAh 3-Port Portable Charger, 220W Max Output, Phantom Gray (Base Not Included)</a> — Popular Science tested it for weeks with a MacBook Pro, iPhone and camera gear: 140W from one USB-C port and 220W total, in a carry-on-safe 72.36Wh pack.</li><li><a href="#product-jbl-charge-6">JBL Charge 6 Portable Waterproof Bluetooth Speaker, Black</a> — TechRadar gave it five stars and an Editor&#x27;s Choice, What Hi-Fi? named it a Product of the Year, and SoundGuys scored it 8.4/10 in lab testing.</li><li><a href="#product-kindle-paperwhite-2024">Amazon Kindle Paperwhite 16 GB (2024 Model), 7-inch Glare-Free Display, Black</a> — Wirecutter&#x27;s upgrade pick and Tom&#x27;s Guide&#x27;s best Kindle overall — the proven 2024 Paperwhite at $70 off while the newer 2026 model costs far more.</li><li><a href="#product-breville-smart-grinder-pro">Breville Smart Grinder Pro BCG820BSS, Brushed Stainless Steel</a> — TechGearLab ranked it #1 of 16 grinders with the best grind consistency in its lab test, and Serious Eats used one as its office grinder for years.</li><li><a href="#product-ooni-koda-16">Ooni Koda 16 Gas Powered Pizza Oven, Propane, 16-inch</a> — Wirecutter called it the best overall home pizza oven and Tom&#x27;s Guide named it the best outdoor pizza oven it tested — now at clearance pricing.</li><li><a href="#product-oribe-gold-lust-hair-oil">Oribe Gold Lust Nourishing Hair Oil, 3.4 oz / 100 ml</a> — Allure&#x27;s Best Overall hair oil for 2026 — a weightless argan and jasmine oil that smooths frizz and adds shine without grease, in Oribe&#x27;s signature Côte d&#x27;Azur scent.</li><li><a href="#product-dr-dennis-gross-alpha-beta-peel">Dr. Dennis Gross Alpha Beta Universal Daily Peel, 30 Treatments</a> — Allure&#x27;s Best Overall exfoliating pad — the original two-step peel since 2000: five AHA/BHA acids in step one, a neutralising antioxidant pad in step two, instant glow in two minutes.</li><li><a href="#product-glossier-you-edp">Glossier You Eau de Parfum, 1.7 fl oz / 50 ml</a> — The cult &#x27;your skin but better&#x27; perfume: pink pepper, iris and ambroxan that sit close and smell different on everyone — 4.14/5 from 8,844 Fragrantica votes.</li><li><a href="#product-azzaro-most-wanted-parfum">Azzaro The Most Wanted Parfum, 3.4 fl oz / 100 ml</a> — One of the highest-rated designer masculines: 4.60/5 from 12,064 fragrance-community votes and 4.6 stars from over 12,000 Amazon ratings — fiery red ginger over bourbon vanilla, made for winter nights.</li><li><a href="#product-aura-carver-mat">Aura Carver Mat 10.1&quot; Digital Photo Frame, Black Mat</a> — Wirecutter&#x27;s top digital photo frame and the safest Christmas gift for parents: the whole family sends photos from their phones, storage is free and unlimited, and there is no subscription.</li><li><a href="#product-wahoo-kickr-core-2">Wahoo KICKR CORE 2 Smart Trainer with Zwift Cog and Click</a> — DC Rainmaker rode over 1,000 km on two units and found power within about 1.5% of reference meters — flagship-grade indoor training for far less than a flagship trainer.</li><li><a href="#product-garmin-varia-rtl515">Garmin Varia RTL515 Rearview Radar with Tail Light</a> — The radar tail light cyclists swear by: DC Rainmaker still called it more or less the gold standard in November 2026, and Amazon buyers rate it 4.8 stars.</li><li><a href="#product-govee-glide-hexa">Govee Glide Hexa Light Panels RGBIC, 10 Pack</a> — TechRadar scored the design and performance 4.5/5: ten hexagon panels, each showing up to six colours at once, for far less than Nanoleaf.</li><li><a href="#product-winix-5500-2">Winix 5500-2 Air Purifier with True HEPA and PlasmaWave</a> — RTINGS lab-measured a 244 CFM clean-air rate and AirPurifierFirst scored performance 9.2/10 — a proven purifier, but Winix has discontinued it, so stock is finite.</li><li><a href="#product-ninja-creami-nc301">Ninja CREAMi 7-in-1 Ice Cream Maker NC301, 2 Pints, Cloud Silver</a> — The viral pint-spinner: Food Network called its smoothie bowls the standout and HGTV&#x27;s tester loved the ice cream — but expert verdicts are mixed, so read the honest notes.</li></ul></section></noscript>
 
@@ -516,10 +565,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
   </section>
 
 
-  <section class="cat-pages"><div class="wrap"><h2>Browse by <em>Category</em></h2><p>Each category page has its own Top 3 and full shortlist.</p><div class="cat-page-grid"><a class="cat-page-link" href="tech.html">Tech & Gadgets →</a><a class="cat-page-link" href="kitchen.html">Home & Kitchen →</a><a class="cat-page-link" href="beauty.html">Beauty →</a><a class="cat-page-link" href="fitness.html">Fitness →</a><a class="cat-page-link" href="smarthome.html">Smart Home →</a><a class="cat-page-link" href="fragrance.html">Fragrance →</a><a class="cat-page-link" href="home.html">Home & Health →</a><a class="cat-page-link" href="christmas.html">Christmas Gifts & Decor →</a></div></div></section><section class="dontbuy" id="dontbuy" aria-labelledby="dontbuy-heading">
+  <section class="dontbuy" id="dontbuy" aria-labelledby="dontbuy-heading">
     <div class="wrap">
       <p class="eyebrow">Honest warnings</p><div class="sec-head"><h2 id="dontbuy-heading">Don’t Buy <em>These Products</em></h2><span class="count-pill">17 products to avoid</span></div>
-      <p class="sec-sub">A list you can trust has to include warnings. Recalled products get a red cross here, and no Buy button. Tap any card for the recall report, the bad sides with references, and an Amazon reference link so you can recognise the exact product. Each warning covers only the exact model named — not the whole brand.</p>
+      <p class="sec-sub">A list you can trust includes warnings. Recalled and risky products get a red cross — and no Buy button. Each warning covers only the exact model named.</p>
       <div class="avoid-grid">
       <article class="avoid-card" data-avoid="blendjet" tabindex="0" role="button" aria-label="View recall details for BlendJet 2 Portable Blender">
         <div class="avoid-media"><img src="assets/misc-012.webp" alt="BlendJet 2 Portable Blender recalled in December 2023 — do not buy" width="640" height="640" loading="lazy" decoding="async"><span class="avoid-x" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="3" y1="3" x2="97" y2="97" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".85"/><line x1="97" y1="3" x2="3" y2="97" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".85"/><line x1="3" y1="3" x2="97" y2="97" stroke="#d92d20" stroke-width="5.5" stroke-linecap="round"/><line x1="97" y1="3" x2="3" y2="97" stroke="#d92d20" stroke-width="5.5" stroke-linecap="round"/></svg></span><span class="avoid-flag">Do not buy</span></div>
@@ -676,20 +725,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
       </article>
       </div>
     </div>
+  <div class="wrap"><div class="show-more-wrap"><button type="button" class="show-more-btn" id="avoidMoreBtn">Show All 17 Warnings</button></div></div>
   </section>
 
   <section class="how" id="how" aria-labelledby="how-heading">
     <div class="wrap">
-      <p class="eyebrow">Our method · Read this before you buy</p><h2 id="how-heading">How We <em>Curate &amp; Rank</em></h2>
-      <p class="lede">Honest and simple: <strong>we don’t test products ourselves, and we never pretend we did.</strong>
-      Instead we research the people who do — lab tests like <span class="hl">RTINGS</span> and the Good Housekeeping Cleaning Lab,
-      fragrance communities like <span class="hl">Fragrantica</span>, and expert reviewers like <span class="hl">Wirecutter</span>, What Hi-Fi, SoundGuys and TechRadar,
-      and big YouTuber reviews — then we check real Amazon buyer ratings before anything is listed.
-      Every pick below shows its numbers, its trade-offs and its sources, so you can check our work yourself.
-      <strong>Our bar:</strong> 113 of our 120 picks hold <strong>4.5 stars or higher</strong> from real buyers; the few below that
-      stay only when a named expert source scored them exceptionally — and their buyer rating is printed, never hidden.
-      Rankings weigh expert verdicts first, then buyer rating and review count. Ratings and prices are re-checked regularly;
-      current data was verified in <strong>December 2026</strong>, and each product shows the date it was checked.</p>
+      <p class="eyebrow">Our method</p><h2 id="how-heading">How We <em>Curate &amp; Rank</em></h2>
+      <p class="lede"><strong>We don’t test products ourselves — and we never pretend we did.</strong> We research the people who do: labs like <span class="hl">RTINGS</span>, reviewers like <span class="hl">Wirecutter</span> and TechRadar, and communities like <span class="hl">Fragrantica</span>. Then we check real buyer ratings. <strong>113 of our 120 picks hold 4.5★ or higher</strong>; the few below stay only with exceptional expert scores — printed, never hidden. Data verified <strong>December 2026</strong>.</p>
       <div class="steps">
         <div class="step"><div class="n">1</div><h3>Check the tests first</h3>
           <p>Lab results, expert reviews and YouTuber reviews come before price or popularity.
@@ -732,16 +774,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 
   <section class="faq" id="faq" aria-labelledby="faq-heading">
     <div class="wrap">
-<p class="eyebrow">Questions, answered honestly</p><h2 id="faq-heading">Frequently Asked <em>Questions</em></h2>
-<div class="faq-grid"><div class="faq-item"><h3>How does Top Rated Picks choose products?</h3><p>Lab results, expert reviews and YouTuber reviews come first — sources like RTINGS, the Good Housekeeping Cleaning Lab, Fragrantica, What Hi-Fi and TechRadar. Then real Amazon buyer ratings and review counts are checked before anything is listed. Every pick names and links its sources.</p></div><div class="faq-item"><h3>Do you test products yourselves?</h3><p>No — and we never pretend we did. We research the people who do test: lab tests, expert reviewers and big YouTuber reviews, then check real Amazon buyer ratings.</p></div><div class="faq-item"><h3>Are any rankings sponsored?</h3><p>No. There are 0 sponsored rankings on Top Rated Picks — nobody can pay to be listed or to rank higher.</p></div><div class="faq-item"><h3>How does Top Rated Picks earn money?</h3><p>As an Amazon Associate we earn from qualifying purchases, at no extra cost to you. That commission never buys a place on the list — the tests and the buyers decide.</p></div><div class="faq-item"><h3>Which products should I avoid buying?</h3><p>Recalled and risky products are flagged in the Don&#x27;t Buy These section with a red cross and no Buy button: the BlendJet 2 Portable Blender (CPSC recall Dec 2023), Anker PowerCore 10000 model A1263 (12 Jun 2025), SharkNinja Foodi OP300 Series pressure cooker (1 May 2025), 21 Cosori air fryer models including CP158-AF and CP137-AF (23 Feb 2023), and Stanley Switchback and Trigger Action travel mugs (12 Dec 2024). Each warning covers only the exact model named.</p></div><div class="faq-item"><h3>What are the best Christmas gifts and decorations to buy?</h3><p>The Christmas picks people search for most in December, checked against expert reviews and buyer ratings: Govee Christmas Lights 2 smart string lights (99 ft, 300 LEDs), the National Tree Company 7.5 ft pre-lit Downswept Douglas Fir artificial Christmas tree, the LEGO Icons Poinsettia 10370 centerpiece, the Yankee Candle Balsam &amp; Cedar 22 oz Christmas candle, the Burt&#x27;s Bees Classics gift set stocking stuffer, and the Owala FreeSip 24 oz water bottle gift. Tap the Christmas Gifts &amp; Decor filter to see them all with prices, ratings and sources.</p></div><div class="faq-item"><h3>What are the best tech, kitchen, beauty, fitness and smart home products?</h3><p>Best-rated products that trusted experts actually reviewed and buyers rate highly: Apple AirPods Max and Meta Quest 3 in Tech &amp; Gadgets; the KitchenAid Artisan stand mixer, Le Creuset Dutch oven and Breville Smart Oven in Home &amp; Kitchen; the Medicube Age-R Booster Pro and Shark FlexStyle in Beauty; the Concept2 RowErg, Garmin Forerunner 965 and Apple Watch Ultra 2 in Fitness; and the Ring Floodlight Cam Wired Pro, Lutron Caseta kit and Levoit Core 400S-P in Smart Home. Tap a category filter to see each pick with its test source, rating and price.</p></div><div class="faq-item"><h3>How should I choose a product on this site?</h3><p>Start with a category — Tech &amp; Gadgets, Home &amp; Kitchen, Beauty, Fitness, Smart Home, Fragrance, Home &amp; Health or Christmas Gifts &amp; Decor — or search for what you need. Open the product to see photos, test scores, pros and cons, buyer ratings and linked sources, then check the current price on Amazon before you buy.</p></div></div>
+<p class="eyebrow">Questions, answered honestly</p><h2 id="faq-heading">Common <em>Questions</em></h2>
+<div class="faq-grid"><details class="faq-item"><summary>How does Top Rated Picks choose products?</summary><p>Lab results, expert reviews and YouTuber reviews come first — sources like RTINGS, the Good Housekeeping Cleaning Lab, Fragrantica, What Hi-Fi and TechRadar. Then real Amazon buyer ratings and review counts are checked before anything is listed. Every pick names and links its sources.</p></details><details class="faq-item"><summary>Do you test products yourselves?</summary><p>No — and we never pretend we did. We research the people who do test: lab tests, expert reviewers and big YouTuber reviews, then check real Amazon buyer ratings.</p></details><details class="faq-item"><summary>Are any rankings sponsored?</summary><p>No. There are 0 sponsored rankings on Top Rated Picks — nobody can pay to be listed or to rank higher.</p></details><details class="faq-item"><summary>How does Top Rated Picks earn money?</summary><p>As an Amazon Associate we earn from qualifying purchases, at no extra cost to you. That commission never buys a place on the list — the tests and the buyers decide.</p></details><details class="faq-item"><summary>Which products should I avoid buying?</summary><p>Recalled and risky products are flagged in the Don&#x27;t Buy These section with a red cross and no Buy button: the BlendJet 2 Portable Blender (CPSC recall Dec 2023), Anker PowerCore 10000 model A1263 (12 Jun 2025), SharkNinja Foodi OP300 Series pressure cooker (1 May 2025), 21 Cosori air fryer models including CP158-AF and CP137-AF (23 Feb 2023), and Stanley Switchback and Trigger Action travel mugs (12 Dec 2024). Each warning covers only the exact model named.</p></details><details class="faq-item"><summary>What are the best Christmas gifts and decorations to buy?</summary><p>The Christmas picks people search for most in December, checked against expert reviews and buyer ratings: Govee Christmas Lights 2 smart string lights (99 ft, 300 LEDs), the National Tree Company 7.5 ft pre-lit Downswept Douglas Fir artificial Christmas tree, the LEGO Icons Poinsettia 10370 centerpiece, the Yankee Candle Balsam &amp; Cedar 22 oz Christmas candle, the Burt&#x27;s Bees Classics gift set stocking stuffer, and the Owala FreeSip 24 oz water bottle gift. Tap the Christmas Gifts &amp; Decor filter to see them all with prices, ratings and sources.</p></details><details class="faq-item"><summary>What are the best tech, kitchen, beauty, fitness and smart home products?</summary><p>Best-rated products that trusted experts actually reviewed and buyers rate highly: Apple AirPods Max and Meta Quest 3 in Tech &amp; Gadgets; the KitchenAid Artisan stand mixer, Le Creuset Dutch oven and Breville Smart Oven in Home &amp; Kitchen; the Medicube Age-R Booster Pro and Shark FlexStyle in Beauty; the Concept2 RowErg, Garmin Forerunner 965 and Apple Watch Ultra 2 in Fitness; and the Ring Floodlight Cam Wired Pro, Lutron Caseta kit and Levoit Core 400S-P in Smart Home. Tap a category filter to see each pick with its test source, rating and price.</p></details><details class="faq-item"><summary>How should I choose a product on this site?</summary><p>Start with a category — Tech &amp; Gadgets, Home &amp; Kitchen, Beauty, Fitness, Smart Home, Fragrance, Home &amp; Health or Christmas Gifts &amp; Decor — or search for what you need. Open the product to see photos, test scores, pros and cons, buyer ratings and linked sources, then check the current price on Amazon before you buy.</p></details></div>
     </div>
   </section>
 </main>
 
 <footer class="site">
   <div class="foot-trust"><div class="wrap foot-trust-in">
-    <span>120 products researched</span><span>Sources linked on every pick</span>
-    <span>As an Amazon Associate I earn from qualifying purchases.</span><span>Last updated: 13 December 2026</span>
+    <span>120 researched picks</span><span>Sources linked on every pick</span><span>0 sponsored rankings</span>
+    <span>As an Amazon Associate I earn from qualifying purchases.</span><span>Last updated: 15 December 2026</span>
   </div></div>
   <div class="wrap foot-in">
     <div>
@@ -749,15 +791,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
       <p class="fine">As an Amazon Associate I earn from qualifying purchases. Prices checked Nov–Dec 2026 — always confirm the current price on Amazon, as prices can change.</p>
       <p class="fine">Questions or corrections: <a href="mailto:tasref.net@gmail.com">tasref.net@gmail.com</a></p>
     </div>
-    <nav class="foot-col" aria-label="Shop"><h2>Shop</h2>
-      <a href="#picks">Best Picks</a>
-      <a href="#picks" data-filter-link="christmas">Christmas Gifts &amp; Decor</a>
-      <a href="#picks" data-filter-link="tech">Tech &amp; Gadgets</a>
-      <a href="#picks" data-filter-link="kitchen">Home &amp; Kitchen</a>
-      <a href="#picks" data-filter-link="beauty">Beauty</a>
-      <a href="#picks" data-filter-link="fitness">Fitness</a>
-      <a href="#picks" data-filter-link="smarthome">Smart Home</a>
-      <a href="#dontbuy">Don’t Buy These</a><a href="#how">How We Curate</a></nav>
+    <nav class="foot-col" aria-label="Shop"><h2>Shop by Category</h2><a href="tech.html">Tech &amp; Gadgets</a><a href="kitchen.html">Home &amp; Kitchen</a><a href="beauty.html">Beauty</a><a href="fitness.html">Fitness</a><a href="smarthome.html">Smart Home</a><a href="fragrance.html">Fragrance</a><a href="home.html">Home &amp; Health</a><a href="christmas.html">Christmas Gifts</a><a href="#picks">Top Picks</a><a href="#dontbuy">Don’t Buy These</a></nav>
     <nav class="foot-col" aria-label="Company"><h2>Company</h2>
       <a href="#" data-page="about">About Us</a><a href="#" data-page="contact">Contact</a>
       <a href="#" data-page="disclosure">Affiliate Disclosure</a></nav>
@@ -1241,7 +1275,7 @@ var PAGES = {
     "</div>"+
     "<p class='guide-note'><b>Honest earning:</b> as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. That commission never buys a place on this list — the tests and the buyers decide.</p>"},
 
-  privacy:{title:"Privacy Policy", seoTitle:"Privacy Policy | Top Rated Picks", seoDescription:"Top Rated Picks privacy policy: what we collect, Amazon affiliate links and cookies, YouTube embeds and your choices.", keywords:"privacy policy, affiliate cookies, Amazon Associates privacy", updated:"Last updated: 13 December 2026", body:
+  privacy:{title:"Privacy Policy", seoTitle:"Privacy Policy | Top Rated Picks", seoDescription:"Top Rated Picks privacy policy: what we collect, Amazon affiliate links and cookies, YouTube embeds and your choices.", keywords:"privacy policy, affiliate cookies, Amazon Associates privacy", updated:"Last updated: 15 December 2026", body:
     "<h3>What we collect</h3><p>Nothing personal by default. Browsing this site does not require your name, email address or payment details. We never see or handle your payment information — all purchases happen on Amazon.</p>"+
     "<p>If you contact us, we receive only what you choose to send (for example, your email address and message) and we use it only to reply to you.</p>"+
     "<h3>Affiliate links and cookies</h3><p>Buy buttons on this site link to Amazon with our affiliate tag. When you click one, Amazon may place cookies on your device so it can tell that a purchase came through our link and pay us a commission. Those cookies are set and controlled by Amazon, not by us, and Amazon’s own privacy policy applies once you are on their site. The same applies to other external sites we link to, such as review sources.</p>"+
@@ -1249,19 +1283,19 @@ var PAGES = {
     "<h3>Analytics</h3><p>We use Google Analytics (GA4) to understand how visitors use the site — for example, which pages are visited, roughly where visitors are located, and what device and browser they use. It does not collect your name, email address or payment details. The data is collected and controlled by Google under Google’s privacy policy. You can opt out with Google’s browser add-on or by blocking analytics cookies in your browser settings.</p>"+
     "<h3>Your choices</h3><p>You can block or delete cookies in your browser settings at any time; the site will still work. If you have emailed us and want that email deleted, write to us and we will delete it.</p>"+
     "<h3>Contact</h3><p>Questions about privacy: <a href='mailto:tasref.net@gmail.com'>tasref.net@gmail.com</a></p>"},
-  about:{title:"About Top Rated Picks", seoTitle:"About Top Rated Picks — Honest Expert-Curated Product Reviews", seoDescription:"About Top Rated Picks: independent research of Amazon best sellers — expert-curated and buyer-verified against RTINGS, Fragrantica, TechRadar and real buyer ratings. No sponsored rankings.", keywords:"about Top Rated Picks, honest product reviews, lab tested product research, no sponsored rankings", updated:"Last updated: 13 December 2026", body:
+  about:{title:"About Top Rated Picks", seoTitle:"About Top Rated Picks — Honest Expert-Curated Product Reviews", seoDescription:"About Top Rated Picks: independent research of Amazon best sellers — expert-curated and buyer-verified against RTINGS, Fragrantica, TechRadar and real buyer ratings. No sponsored rankings.", keywords:"about Top Rated Picks, honest product reviews, lab tested product research, no sponsored rankings", updated:"Last updated: 15 December 2026", body:
     "<p>Top Rated Picks is a short, honest shopping list: Amazon best sellers and products that scored well in real lab tests — plus a clear warning section for products you should not buy.</p>"+
     "<h3>How picks are researched</h3><p>We don’t test products ourselves. We research the people who do: lab tests like RTINGS and the Good Housekeeping Cleaning Lab, fragrance communities like Fragrantica, expert reviewers like What Hi-Fi, SoundGuys and TechRadar, and YouTuber reviews. Then we check real Amazon buyer ratings and review counts before anything is listed. Every product’s details name and link the sources behind the pick, show the trade-offs, and include what YouTubers said.</p>"+
     "<h3>What we promise</h3><ul><li>No sponsored rankings — nobody can pay to be listed or to rank higher.</li>"+
     "<li>Real ratings and prices, shown with the date they were checked.</li>"+
     "<li>Recalled or risky products get a red cross in “Don’t Buy These”, with no Buy button.</li></ul>"+
     "<p>Questions or suggestions: <a href='mailto:tasref.net@gmail.com'>tasref.net@gmail.com</a></p>"},
-  disclosure:{title:"Affiliate Disclosure", seoTitle:"Affiliate Disclosure — Amazon Associate | Top Rated Picks", seoDescription:"Affiliate disclosure: as an Amazon Associate Top Rated Picks earns from qualifying purchases at no extra cost to you. Commissions never buy rankings.", keywords:"affiliate disclosure, Amazon Associate disclosure, how we earn", updated:"Last updated: 13 December 2026", body:
+  disclosure:{title:"Affiliate Disclosure", seoTitle:"Affiliate Disclosure — Amazon Associate | Top Rated Picks", seoDescription:"Affiliate disclosure: as an Amazon Associate Top Rated Picks earns from qualifying purchases at no extra cost to you. Commissions never buy rankings.", keywords:"affiliate disclosure, Amazon Associate disclosure, how we earn", updated:"Last updated: 15 December 2026", body:
     "<p><strong>As an Amazon Associate I earn from qualifying purchases.</strong></p>"+
     "<p>When you click a Buy button on Top Rated Picks and buy on Amazon, we may earn a commission on that purchase. It costs you nothing extra — the price you pay is the same whether you use our link or not.</p>"+
     "<h3>Commissions don’t buy rankings</h3><p>We do not accept payment for listings, rankings or positive coverage. Products are chosen from lab tests, expert reviews, YouTuber reviews and real buyer ratings, and the sources are linked in every product’s details so you can check them yourself. Recalled products are flagged in “Don’t Buy These” with no Buy button at all.</p>"+
     "<h3>Prices</h3><p>Prices shown were checked in Dec 2026 and can change at any time. Always confirm the current price and availability on Amazon before you buy.</p>"},
-  terms:{title:"Terms of Use", seoTitle:"Terms of Use | Top Rated Picks", seoDescription:"Top Rated Picks terms of use: product research and opinions, prices checked Dec 2026, purchases handled by Amazon.", keywords:"terms of use, Top Rated Picks terms", updated:"Last updated: 13 December 2026", body:
+  terms:{title:"Terms of Use", seoTitle:"Terms of Use | Top Rated Picks", seoDescription:"Top Rated Picks terms of use: product research and opinions, prices checked Dec 2026, purchases handled by Amazon.", keywords:"terms of use, Top Rated Picks terms", updated:"Last updated: 15 December 2026", body:
     "<p><strong>Information only.</strong> Top Rated Picks shares product research and opinions to help you shop. It is not professional, medical or safety advice.</p>"+
     "<p><strong>Prices change.</strong> Prices, ratings and availability shown here were checked in Dec 2026 and may have changed. The price on Amazon at checkout is the one that counts.</p>"+
     "<p><strong>We don’t sell products.</strong> All purchases, payments, delivery and returns are handled by Amazon (or the retailer you buy from) under their terms.</p>"+
@@ -1455,7 +1489,7 @@ function makeCard(p){
     '<p class="pc-skip"><b>Who should skip:</b> '+esc(p.cons[1]||p.cons[0])+'</p></div>'+
     '<div class="card-price">'+priceHTML(p)+(p.priceNote?'<span class="price-note">'+p.priceNote+'</span>':'')+'</div>'+
     '<span class="verified-badge">✓ Ratings &amp; Data Verified: December 2026</span>'+
-    '<a class="card-cta" href="https://www.amazon.com/dp/'+p.asin+'?tag=kmsalman-20" target="_blank" rel="noopener sponsored">Check Latest Price on Amazon →</a></div>';
+    '<a class="card-cta" href="https://www.amazon.com/dp/'+p.asin+'?tag=kmsalman-20" target="_blank" rel="noopener sponsored">Check Price on Amazon →</a></div>';
   return card;
 }
 var renderedCount = 0;
@@ -1617,7 +1651,7 @@ function openProduct(p){
   stickyBuy.innerHTML =
     '<div><div class="sb-price">'+priceHTML(p)+'</div>'+
     '<div class="sb-meta">★ '+p.rating.toFixed(1)+' · '+p.ratings+'</div></div>'+
-    '<a class="buy-btn" href="https://www.amazon.com/dp/'+p.asin+'?tag=kmsalman-20" target="_blank" rel="noopener sponsored">Check Latest Price on Amazon →</a>';
+    '<a class="buy-btn" href="https://www.amazon.com/dp/'+p.asin+'?tag=kmsalman-20" target="_blank" rel="noopener sponsored">Check Price on Amazon →</a>';
   stickyBuy.hidden = false;
   var galIdx = 0;
   var galImg = document.getElementById("galImg");
@@ -2105,7 +2139,7 @@ function renderTop3(){
       '<td><button type="button" class="top3-name" data-top3-open="'+p.id+'"><img src="'+p.img+'" alt="" width="44" height="44" loading="lazy" decoding="async"><span><b>'+esc(p.short)+'</b><small>Best for: '+esc(p.bestFor)+'</small></span></button></td>'+
       '<td class="top3-rating">★ '+p.rating.toFixed(1)+'<small>'+esc(p.ratings)+'</small></td>'+
       '<td class="top3-price">'+(p.price?esc(p.price):"Check price")+'</td>'+
-      '<td><a class="top3-cta" href="https://www.amazon.com/dp/'+p.asin+'?tag=kmsalman-20" target="_blank" rel="noopener sponsored">Check Latest Price on Amazon →</a></td></tr>';
+      '<td><a class="top3-cta" href="https://www.amazon.com/dp/'+p.asin+'?tag=kmsalman-20" target="_blank" rel="noopener sponsored">Check Price on Amazon →</a></td></tr>';
   });
   html+='</tbody></table></div><p class="top3-note">Picked from our listed products by expert verdicts, buyer rating, review count and price. Prices can change — check Amazon for the latest.</p>';
   box.innerHTML=html; box.hidden=false;
@@ -2316,6 +2350,17 @@ document.addEventListener('keydown',function(e){
   if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
   else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
 });
+</script>
+
+<script>
+(function(){
+  var map={tech:['tech.html','Tech & Gadgets'],kitchen:['kitchen.html','Home & Kitchen'],beauty:['beauty.html','Beauty'],fitness:['fitness.html','Fitness'],smarthome:['smarthome.html','Smart Home'],fragrance:['fragrance.html','Fragrance'],home:['home.html','Home & Health'],christmas:['christmas.html','Christmas Gifts']};
+  var link=document.getElementById('fullCatLink');
+  function update(f){ if(!link) return; if(map[f]){link.hidden=false;link.innerHTML='<a href="'+map[f][0]+'">View the full '+map[f][1]+' page — Top 3, buying guide &amp; every pick →</a>';} else {link.hidden=true;link.innerHTML='';} }
+  document.querySelectorAll('.chip[data-filter]').forEach(function(c){c.addEventListener('click',function(){update(c.getAttribute('data-filter'));});});
+  var btn=document.getElementById('avoidMoreBtn');
+  if(btn){btn.addEventListener('click',function(){var g=document.querySelector('.avoid-grid');var open=g.classList.toggle('show-all');btn.textContent=open?'Show Fewer':'Show All 17 Warnings';});}
+})();
 </script>
 </body>
 </html>
