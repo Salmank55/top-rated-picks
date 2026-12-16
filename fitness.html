@@ -243,14 +243,36 @@ details.review-box[open]{background:linear-gradient(180deg,color-mix(in srgb,var
  .review-body{padding:2px 12px 14px}
 }
 @media(prefers-reduced-motion:reduce){.review-body{animation:none}.video-card,.review-more i{transition:none}}
+
+/* ===== readable type & colour polish (16 Dec 2026) ===== */
+:root{--ink:#211a17;--muted:#514943;--paper:#fffaf4}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.01em;color:var(--ink);background:linear-gradient(180deg,var(--tint,#fff4e8),var(--paper) 560px);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,.logo,.section-head h2,.dont-strip h2{font-family:Fraunces,Georgia,"Times New Roman",serif;letter-spacing:-.02em;color:var(--ink)}
+.card h2,.avoid h2{font-size:21px;line-height:1.28;font-weight:640}
+.hand,.why,.whybuy span,.review-kicker,.section-head .hand,.foot-box .hand{font-family:Caveat,cursive;font-weight:700}
+.nav nav a{font-size:15px;font-weight:650;color:#37302b}
+.logo{font-size:23px}
+.sub,.hero p{font-size:17.5px;line-height:1.65;color:#443c36}
+.badge{font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--accent,#9a3412);background:var(--tint,#fff1e6)}
+.rate,.verdict,.best,.pros,.pros li,.review-text,.review-text p,.avoid p,.hazard{font-size:15.8px;line-height:1.68;color:#37302b}
+.best{color:#2f2823}
+small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust span,.stat,.tile-txt span{font-size:13.8px;line-height:1.55;color:var(--muted)}
+.stars{color:#b45309}
+.trust b{font-size:16.5px;color:var(--ink)}
+.review-sum-text b{font-size:16px}
+.review-text a,.sources a{color:var(--accent,#9a3412);text-underline-offset:3px}
+.price,.buy,.hero-cta a,.cta,.see-more{font-size:16px;font-weight:800}
+:focus-visible{outline:3px solid var(--accent,#9a3412);outline-offset:3px;border-radius:6px}
+::selection{background:#fde68a;color:#211a17}
+@media(max-width:700px){body{font-size:16.5px}.card h2,.avoid h2{font-size:20px}.rate,.verdict,.best,.pros li,.review-text,.avoid p{font-size:15.5px}.nav nav a{font-size:14.5px}}
 </style></head><body class="cat-fitness" style="--accent:#047857;--tint:#ecfdf3">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a class="" href="beauty.html">Beauty</a><a class="" href="tech.html">Tech</a><a class="" href="kitchen.html">Kitchen</a><a class="on" href="fitness.html">Fitness</a><a class="" href="smarthome.html">Smart Home</a><a class="" href="fragrance.html">Fragrance</a><a class="" href="home.html">Home & Health</a><a class="" href="christmas.html">Christmas</a></nav></div></header>
 <main class="wrap">
-<section class="hero" style="background-image:url('assets/banner-fitness-bg.webp')" aria-label="FITNESS banner"><div class="hero-text" style="color:#047857"><div class="hero-eyebrow">FITNESS · TOP RATED PICKS</div><h1>Home gym essentials<br>that work</h1><div class="whybuy"><span>why buy these?</span><ul><li>lab-tested, not just hyped</li><li>real buyer ratings checked</li><li>built to last, not gather dust</li></ul></div><div class="hero-cta"><a href="#picks">See the 14 picks ↓</a><span class="hero-chip">★ 14 checked picks</span></div></div></section>
-<p class="sub">14 fitness picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Lab-tested first</b><span>Independent tests before anything earns a place here.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Fitness picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
+<section class="hero" style="background-image:url('assets/banner-fitness-bg.webp')" aria-label="FITNESS banner"><div class="hero-text" style="color:#047857"><div class="hero-eyebrow">FITNESS · TOP RATED PICKS</div><h1>Home gym essentials<br>that work</h1><div class="whybuy"><span>why buy these?</span><ul><li>expert-curated, not just hyped</li><li>real buyer ratings checked</li><li>built to last, not gather dust</li></ul></div><div class="hero-cta"><a href="#picks">See the 14 picks ↓</a><span class="hero-chip">★ 14 checked picks</span></div></div></section>
+<p class="sub">14 fitness picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Expert-curated first</b><span>Curated from independent expert tests — we don’t test products ourselves.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Fitness picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
 <section class="grid"><article class="card" id="product-concept2-rowerg">
 <img src="https://topratedpicks.cc.cd/assets/concept2-rowerg.webp" alt="Concept2 RowErg indoor rowing machine PM5 monitor best rowing machine pick" loading="lazy">
-<div class="pad"><span class="badge">Expert Tested</span>
+<div class="pad"><span class="badge">Independently Tested</span>
 <h2>Concept2 RowErg Indoor Rowing Machine with PM5 Monitor, Model 2712</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.9</b> · 12,562 ratings</p>
 <p class="verdict">The rowing machine gyms and Olympians trust — Garage Gym Reviews scored it 4.6/5.</p>
@@ -263,12 +285,12 @@ details.review-box[open]{background:linear-gradient(180deg,color-mix(in srgb,var
 <a class="buy" href="https://www.amazon.com/dp/B00NH9WEUA?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-garmin-965">
 <img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-965.webp" alt="Garmin Forerunner 965 47mm best GPS running watch AMOLED display" loading="lazy">
-<div class="pad"><span class="badge">Expert Tested</span>
+<div class="pad"><span class="badge">Independently Tested</span>
 <h2>Garmin Forerunner 965 GPS Running Watch, 47mm, Black / Powder Gray</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,087 ratings</p>
 <p class="verdict">The runner&#x27;s flagship — TechRadar and Live Science rated it 4.5 stars in testing.</p>
 <p class="best">Best for: <b>Marathon and triathlon training</b></p>
-<ul class="pros"><li>Expert-tested at 4.5 stars</li><li>4.6 stars from 2,087 Amazon ratings</li><li>AMOLED display with full-color maps</li></ul>
+<ul class="pros"><li>Independently tested; rated 4.5 stars</li><li>4.6 stars from 2,087 Amazon ratings</li><li>AMOLED display with full-color maps</li></ul>
 <details class="review-box"><summary><span class="review-play">★</span><span class="review-sum-text"><b>Expert reviews</b><small>Read the verdict + sources</small></span><span class="review-more">See more reviews <i>⌄</i></span></summary><div class="review-body"><div class="review-kicker">watch · read · decide</div><div class="no-video"><span class="nv-icon">▶</span><span><b>No video review yet.</b> No exact video review is linked here yet — the expert tests above are the verdicts to trust.</span></div><div class="review-text"><div class="review-lead">TechRadar and Live Science tested the Forerunner 965 and rated it <b>4.5 stars</b> — <a href="https://www.livescience.com/products/health-fitness/this-garmin-watch-is-a-runners-dream-and-its-never-been-this-cheap-before" target="_blank" rel="noopener">read the Live Science verdict</a>. On Amazon it holds 4.6 stars from 2,087 ratings. We did not test it ourselves; the reviewers did.</div><p>TechRadar and Live Science: 4.5 stars for a bright AMOLED display, full-color maps, training readiness and weeks of battery in smartwatch mode. Honest cons: it is a big 47mm case, and the price is flagship-level even on sale.</p>
 <h3 class="review-h">Trade-offs</h3><ul class="cons"><li>Large 47mm case</li><li>Premium price</li></ul>
 <h3 class="review-h">Sources</h3><ul class="sources"><li><a href="https://www.livescience.com/products/health-fitness/this-garmin-watch-is-a-runners-dream-and-its-never-been-this-cheap-before" target="_blank" rel="noopener">Live Science — expert verdict</a></li></ul></div></div></details>
@@ -276,7 +298,7 @@ details.review-box[open]{background:linear-gradient(180deg,color-mix(in srgb,var
 <a class="buy" href="https://www.amazon.com/dp/B0BS1XZY7T?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-watch-ultra-2">
 <img src="https://topratedpicks.cc.cd/assets/apple-watch-ultra-2.webp" alt="Apple Watch Ultra 2 49mm blue Alpine loop best Apple Watch for fitness" loading="lazy">
-<div class="pad"><span class="badge">Expert Tested</span>
+<div class="pad"><span class="badge">Independently Tested</span>
 <h2>Apple Watch Ultra 2 GPS + Cellular 49mm, Blue Alpine Loop, Medium</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 1,277 ratings</p>
 <p class="verdict">The ultimate Apple Watch — Tom&#x27;s Guide&#x27;s verdict after testing, with a 49mm titanium case.</p>
@@ -294,8 +316,8 @@ details.review-box[open]{background:linear-gradient(180deg,color-mix(in srgb,var
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,675 ratings</p>
 <p class="verdict">One pair that replaces a whole dumbbell rack — a magnetic pin swaps 5–50 lb per hand in 2.5 lb steps, then expansion kits grow it to 90 lb, so you never outgrow the set you bought.</p>
 <p class="best">Best for: <b>Replacing a dumbbell rack</b></p>
-<ul class="pros"><li>80+ hours of lab testing: Best Overall, 9.3/10</li><li>Garage Gym Lab hands-on score 9.1/10</li><li>Expansion kits grow it to 90 lb</li></ul>
-<details class="review-box"><summary><span class="review-play">★</span><span class="review-sum-text"><b>Expert reviews</b><small>Read the verdict + sources</small></span><span class="review-more">See more reviews <i>⌄</i></span></summary><div class="review-body"><div class="review-kicker">watch · read · decide</div><div class="no-video"><span class="nv-icon">▶</span><span><b>No video review yet.</b> No exact video review is linked here yet — the Digital Gym test above is the verdict to trust.</span></div><div class="review-text"><div class="review-lead">Digital Gym lab-tested adjustable dumbbells for 80+ hours and named the Elite EXP Best Overall at 9.3/10. <a href="https://www.digital-gym.com/best/adjustable-dumbbells/" target="_blank" rel="noopener">Read the full Digital Gym review</a>. On Amazon it holds 4.6 stars from 2,675 ratings. We did not test it ourselves; the testers and the buyers did. Sale price verified live on Amazon in late Nov 2026 — check it still holds.</div><p>One pair that replaces a whole dumbbell rack — a magnetic pin swaps 5–50 lb per hand in 2.5 lb steps, then expansion kits grow it to 90 lb, so you never outgrow the set you bought. Digital Gym lab-tested adjustable dumbbells for 80+ hours and named the Elite EXP Best Overall at 9.3/10. Best for: replacing a dumbbell rack. Before you buy, weigh the trade-off we flag first: expansion kits cost extra. Sale price verified live on Amazon in late Nov 2026 — check it still holds.</p>
+<ul class="pros"><li>80+ hours of independent testing: Best Overall, 9.3/10</li><li>Garage Gym Lab hands-on score 9.1/10</li><li>Expansion kits grow it to 90 lb</li></ul>
+<details class="review-box"><summary><span class="review-play">★</span><span class="review-sum-text"><b>Expert reviews</b><small>Read the verdict + sources</small></span><span class="review-more">See more reviews <i>⌄</i></span></summary><div class="review-body"><div class="review-kicker">watch · read · decide</div><div class="no-video"><span class="nv-icon">▶</span><span><b>No video review yet.</b> No exact video review is linked here yet — the Digital Gym test above is the verdict to trust.</span></div><div class="review-text"><div class="review-lead">Digital Gym independently tested adjustable dumbbells for 80+ hours and named the Elite EXP Best Overall at 9.3/10. <a href="https://www.digital-gym.com/best/adjustable-dumbbells/" target="_blank" rel="noopener">Read the full Digital Gym review</a>. On Amazon it holds 4.6 stars from 2,675 ratings. We did not test it ourselves; the testers and the buyers did. Sale price verified live on Amazon in late Nov 2026 — check it still holds.</div><p>One pair that replaces a whole dumbbell rack — a magnetic pin swaps 5–50 lb per hand in 2.5 lb steps, then expansion kits grow it to 90 lb, so you never outgrow the set you bought. Digital Gym independently tested adjustable dumbbells for 80+ hours and named the Elite EXP Best Overall at 9.3/10. Best for: replacing a dumbbell rack. Before you buy, weigh the trade-off we flag first: expansion kits cost extra. Sale price verified live on Amazon in late Nov 2026 — check it still holds.</p>
 <h3 class="review-h">Trade-offs</h3><ul class="cons"><li>Expansion kits cost extra</li><li>Block shape feels different from round dumbbells</li></ul>
 <h3 class="review-h">Sources</h3><ul class="sources"><li><a href="https://www.digital-gym.com/best/adjustable-dumbbells/" target="_blank" rel="noopener">Digital Gym — full expert review</a></li></ul></div></div></details>
 <div class="buyrow"><div><span class="price">$339.15</span> <s>$399.99</s><small>Checked 10 Dec 2026</small></div>
@@ -333,7 +355,7 @@ details.review-box[open]{background:linear-gradient(180deg,color-mix(in srgb,var
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,462 ratings</p>
 <p class="verdict">The original &quot;Devil&#x27;s Tricycle&quot; from every CrossFit box — a 25″ steel fan gives unlimited resistance that gets harder the harder you push, with no screen.</p>
 <p class="best">Best for: <b>CrossFit-style conditioning</b></p>
-<ul class="pros"><li>Garage Gym Reviews hands-on score 4/5</li><li>Fortune Recommends expert-tested &quot;Best air bike&quot;</li><li>Resistance grows the harder you push</li></ul>
+<ul class="pros"><li>Garage Gym Reviews hands-on score 4/5</li><li>Fortune Recommends independently tested &quot;Best air bike&quot;</li><li>Resistance grows the harder you push</li></ul>
 <details class="review-box"><summary><span class="review-play">★</span><span class="review-sum-text"><b>Expert reviews</b><small>Read the verdict + sources</small></span><span class="review-more">See more reviews <i>⌄</i></span></summary><div class="review-body"><div class="review-kicker">watch · read · decide</div><div class="no-video"><span class="nv-icon">▶</span><span><b>No video review yet.</b> No exact video review is linked here yet — the Garage Gym Reviews test above is the verdict to trust.</span></div><div class="review-text"><div class="review-lead">Garage Gym Reviews hands-on tested it (GGR Score 4/5) and Fortune Recommends named it the best air bike. <a href="https://www.garagegymreviews.com/equipment/assault-airbike" target="_blank" rel="noopener">Read the full Garage Gym Reviews review</a>. On Amazon it holds 4.6 stars from 2,462 ratings. We did not test it ourselves; the testers and the buyers did. Price has held at $699 across major retailers for 12 months of records.</div><p>The original &quot;Devil&#x27;s Tricycle&quot; from every CrossFit box — a 25″ steel fan gives unlimited resistance that gets harder the harder you push, with no screen, no subscription and nothing to outgrow. Garage Gym Reviews hands-on tested it (GGR Score 4/5) and Fortune Recommends named it the best air bike. Best for: crossfit-style conditioning. Before you buy, weigh the trade-off we flag first: no fancy screen or classes. Price has held at $699 across major retailers for 12 months of records.</p>
 <h3 class="review-h">Trade-offs</h3><ul class="cons"><li>No fancy screen or classes</li><li>Loud fan at full effort</li></ul>
 <h3 class="review-h">Sources</h3><ul class="sources"><li><a href="https://www.garagegymreviews.com/equipment/assault-airbike" target="_blank" rel="noopener">Garage Gym Reviews — full expert review</a></li></ul></div></div></details>
@@ -366,7 +388,7 @@ details.review-box[open]{background:linear-gradient(180deg,color-mix(in srgb,var
 <div class="buyrow"><div><span class="price">$359.99</span> <s>$399.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01J8S38LW?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-garmin-forerunner-265">
-<img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-265.webp" alt="Garmin Forerunner 265 GPS running watch 46mm in Black/Powder Gray — OutdoorGearLab tested" loading="lazy">
+<img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-265.webp" alt="Garmin Forerunner 265 GPS running watch 46mm in Black/Powder Gray — tested by OutdoorGearLab" loading="lazy">
 <div class="pad"><span class="badge">Best Value Running Watch</span>
 <h2>Garmin Forerunner 265 GPS Running Watch, 46mm, Black/Powder Gray</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 3,273 ratings</p>

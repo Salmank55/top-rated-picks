@@ -243,11 +243,33 @@ details.review-box[open]{background:linear-gradient(180deg,color-mix(in srgb,var
  .review-body{padding:2px 12px 14px}
 }
 @media(prefers-reduced-motion:reduce){.review-body{animation:none}.video-card,.review-more i{transition:none}}
+
+/* ===== readable type & colour polish (16 Dec 2026) ===== */
+:root{--ink:#211a17;--muted:#514943;--paper:#fffaf4}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.01em;color:var(--ink);background:linear-gradient(180deg,var(--tint,#fff4e8),var(--paper) 560px);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,.logo,.section-head h2,.dont-strip h2{font-family:Fraunces,Georgia,"Times New Roman",serif;letter-spacing:-.02em;color:var(--ink)}
+.card h2,.avoid h2{font-size:21px;line-height:1.28;font-weight:640}
+.hand,.why,.whybuy span,.review-kicker,.section-head .hand,.foot-box .hand{font-family:Caveat,cursive;font-weight:700}
+.nav nav a{font-size:15px;font-weight:650;color:#37302b}
+.logo{font-size:23px}
+.sub,.hero p{font-size:17.5px;line-height:1.65;color:#443c36}
+.badge{font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--accent,#9a3412);background:var(--tint,#fff1e6)}
+.rate,.verdict,.best,.pros,.pros li,.review-text,.review-text p,.avoid p,.hazard{font-size:15.8px;line-height:1.68;color:#37302b}
+.best{color:#2f2823}
+small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust span,.stat,.tile-txt span{font-size:13.8px;line-height:1.55;color:var(--muted)}
+.stars{color:#b45309}
+.trust b{font-size:16.5px;color:var(--ink)}
+.review-sum-text b{font-size:16px}
+.review-text a,.sources a{color:var(--accent,#9a3412);text-underline-offset:3px}
+.price,.buy,.hero-cta a,.cta,.see-more{font-size:16px;font-weight:800}
+:focus-visible{outline:3px solid var(--accent,#9a3412);outline-offset:3px;border-radius:6px}
+::selection{background:#fde68a;color:#211a17}
+@media(max-width:700px){body{font-size:16.5px}.card h2,.avoid h2{font-size:20px}.rate,.verdict,.best,.pros li,.review-text,.avoid p{font-size:15.5px}.nav nav a{font-size:14.5px}}
 </style></head><body class="cat-christmas" style="--accent:#065f46;--tint:#ecfdf3">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a class="" href="beauty.html">Beauty</a><a class="" href="tech.html">Tech</a><a class="" href="kitchen.html">Kitchen</a><a class="" href="fitness.html">Fitness</a><a class="" href="smarthome.html">Smart Home</a><a class="" href="fragrance.html">Fragrance</a><a class="" href="home.html">Home & Health</a><a class="on" href="christmas.html">Christmas</a></nav></div></header>
 <main class="wrap">
-<section class="hero" style="background-image:url('assets/banner-christmas-bg.webp')" aria-label="CHRISTMAS banner"><div class="hero-text" style="color:#065f46"><div class="hero-eyebrow">CHRISTMAS · TOP RATED PICKS</div><h1>Christmas finds<br>everyone loves</h1><div class="whybuy"><span>why buy these?</span><ul><li>lab-tested, not just hyped</li><li>real buyer ratings checked</li><li>gifts people actually keep</li></ul></div><div class="hero-cta"><a href="#picks">See the 10 picks ↓</a><span class="hero-chip">★ 10 checked picks</span></div></div></section>
-<p class="sub">10 christmas picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Lab-tested first</b><span>Independent tests before anything earns a place here.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Christmas picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
+<section class="hero" style="background-image:url('assets/banner-christmas-bg.webp')" aria-label="CHRISTMAS banner"><div class="hero-text" style="color:#065f46"><div class="hero-eyebrow">CHRISTMAS · TOP RATED PICKS</div><h1>Christmas finds<br>everyone loves</h1><div class="whybuy"><span>why buy these?</span><ul><li>expert-curated, not just hyped</li><li>real buyer ratings checked</li><li>gifts people actually keep</li></ul></div><div class="hero-cta"><a href="#picks">See the 10 picks ↓</a><span class="hero-chip">★ 10 checked picks</span></div></div></section>
+<p class="sub">10 christmas picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Expert-curated first</b><span>Curated from independent expert tests — we don’t test products ourselves.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Christmas picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
 <section class="grid"><article class="card" id="product-govee">
 <img src="https://topratedpicks.cc.cd/assets/govee-christmas-lights.webp" alt="Govee Christmas Lights 2 best smart Christmas tree lights 99 ft 300 LEDs with app control" loading="lazy">
 <div class="pad"><span class="badge">Christmas Lights</span>

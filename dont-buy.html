@@ -27,7 +27,29 @@ details{background:#fff7ed;border-radius:16px;padding:12px 14px}summary{font-wei
 .note{color:#78716c;line-height:1.45}.hidden-card{display:none!important}
 .see-more{display:block;margin:34px auto;background:#b91c1c;color:#fff;border:0;padding:17px 34px;border-radius:999px;font-size:17px;font-weight:900;cursor:pointer}
 @media(max-width:850px){.grid{grid-template-columns:1fr}.avoid{grid-template-columns:1fr}.media img{max-width:280px}}
-</style></head><body>
+
+/* ===== readable type & colour polish (16 Dec 2026) ===== */
+:root{--ink:#211a17;--muted:#514943;--paper:#fffaf4}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.65;letter-spacing:-.01em;color:var(--ink);background:linear-gradient(180deg,var(--tint,#fff4e8),var(--paper) 560px);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,.logo,.section-head h2,.dont-strip h2{font-family:Fraunces,Georgia,"Times New Roman",serif;letter-spacing:-.02em;color:var(--ink)}
+.card h2,.avoid h2{font-size:21px;line-height:1.28;font-weight:640}
+.hand,.why,.whybuy span,.review-kicker,.section-head .hand,.foot-box .hand{font-family:Caveat,cursive;font-weight:700}
+.nav nav a{font-size:15px;font-weight:650;color:#37302b}
+.logo{font-size:23px}
+.sub,.hero p{font-size:17.5px;line-height:1.65;color:#443c36}
+.badge{font-size:12.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--accent,#9a3412);background:var(--tint,#fff1e6)}
+.rate,.verdict,.best,.pros,.pros li,.review-text,.review-text p,.avoid p,.hazard{font-size:15.8px;line-height:1.68;color:#37302b}
+.best{color:#2f2823}
+small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust span,.stat,.tile-txt span{font-size:13.8px;line-height:1.55;color:var(--muted)}
+.stars{color:#b45309}
+.trust b{font-size:16.5px;color:var(--ink)}
+.review-sum-text b{font-size:16px}
+.review-text a,.sources a{color:var(--accent,#9a3412);text-underline-offset:3px}
+.price,.buy,.hero-cta a,.cta,.see-more{font-size:16px;font-weight:800}
+:focus-visible{outline:3px solid var(--accent,#9a3412);outline-offset:3px;border-radius:6px}
+::selection{background:#fde68a;color:#211a17}
+@media(max-width:700px){body{font-size:16.5px}.card h2,.avoid h2{font-size:20px}.rate,.verdict,.best,.pros li,.review-text,.avoid p{font-size:15.5px}.nav nav a{font-size:14.5px}}
+</style></head><body style="--accent:#991b1b;--tint:#fff1f2">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a href="beauty.html">Beauty</a><a href="tech.html">Tech</a><a href="kitchen.html">Kitchen</a><a href="fitness.html">Fitness</a><a href="smarthome.html">Smart Home</a><a href="fragrance.html">Fragrance</a><a href="home.html">Home & Health</a><a href="christmas.html">Christmas</a><a class="on" href="dont-buy.html">✕ Don't Buy</a></nav></div></header>
 <main class="wrap"><section class="hero"><div class="hand">save your money — skip these!</div><h1>✕ Don't Buy</h1>
 <p>17 recalled or flagged products, with the hazard, official sources and an Amazon reference link so you can recognise them. No Buy buttons here on purpose.</p></section>
