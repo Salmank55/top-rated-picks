@@ -384,6 +384,106 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 .hero-home .eyebrow,.hero-home h1,.hero-home .hand{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero-home .stats b{color:#fbbf24!important}
 .hero-home .stats span{color:#fff!important}
+
+
+
+
+
+/* ===== playful tilted colourful cards + extra banners (16 Dec, Salman) ===== */
+body{background-image:radial-gradient(rgba(219,39,119,.07) 1.6px,transparent 1.7px),radial-gradient(rgba(14,165,233,.07) 1.6px,transparent 1.7px);background-size:34px 34px,46px 46px;background-position:0 0,17px 23px}
+.grid{gap:22px!important;padding:8px 2px 14px}
+.card,.avoid{--ca:#fff0f6;--cb:#ffe0ec;--deep:#db2777;--edge:#f9a8c9;
+ background:linear-gradient(160deg,var(--ca),var(--cb))!important;
+ border:2px solid var(--edge)!important;border-radius:22px!important;
+ box-shadow:0 16px 34px -12px color-mix(in srgb,var(--deep) 45%,transparent),0 4px 0 var(--edge)!important;
+ transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s ease!important;
+ animation:cardPop .6s cubic-bezier(.34,1.4,.64,1) backwards}
+.card:nth-child(6n+1),.avoid:nth-child(6n+1){--ca:#fff0f6;--cb:#ffd9e8;--deep:#db2777;--edge:#f472b6;transform:rotate(-1.15deg)}
+.card:nth-child(6n+2),.avoid:nth-child(6n+2){--ca:#fff4e5;--cb:#ffe0bd;--deep:#ea580c;--edge:#fb923c;transform:rotate(.85deg) translateY(7px);animation-delay:.05s}
+.card:nth-child(6n+3),.avoid:nth-child(6n+3){--ca:#ecfdf5;--cb:#c9f5df;--deep:#059669;--edge:#34d399;transform:rotate(-.65deg);animation-delay:.1s}
+.card:nth-child(6n+4),.avoid:nth-child(6n+4){--ca:#eff6ff;--cb:#d3e7ff;--deep:#0284c7;--edge:#38bdf8;transform:rotate(1.1deg) translateY(6px);animation-delay:.15s}
+.card:nth-child(6n+5),.avoid:nth-child(6n+5){--ca:#f5f3ff;--cb:#e4dcff;--deep:#7c3aed;--edge:#a78bfa;transform:rotate(-.9deg);animation-delay:.2s}
+.card:nth-child(6n+6),.avoid:nth-child(6n+6){--ca:#fefce8;--cb:#fdeec0;--deep:#d97706;--edge:#fbbf24;transform:rotate(.65deg) translateY(7px);animation-delay:.25s}
+@keyframes cardPop{from{opacity:0;transform:translateY(26px) rotate(0deg) scale(.96)}60%{opacity:1}}
+.card:hover,.card:focus-within,.avoid:hover,.avoid:focus-within{transform:rotate(0deg) translateY(-8px) scale(1.02)!important;z-index:6;position:relative;
+ box-shadow:0 30px 54px -16px color-mix(in srgb,var(--deep) 60%,transparent),0 6px 0 var(--edge)!important}
+.card::after{content:"";position:absolute;top:-2px;left:50%;width:74px;height:20px;z-index:5;pointer-events:none;
+ transform:translateX(-50%) rotate(-3deg);border-radius:3px;opacity:.75;
+ background:repeating-linear-gradient(45deg,color-mix(in srgb,var(--edge) 75%,white) 0 7px,color-mix(in srgb,var(--edge) 45%,white) 7px 14px);
+ box-shadow:0 2px 5px rgba(0,0,0,.10)}
+.card:first-child::after{content:"★ start here";top:52px;left:auto;right:14px;width:auto;height:auto;transform:rotate(2deg);
+ font-family:Caveat,cursive;font-size:23px;font-weight:700;color:var(--deep);background:rgba(255,255,255,.92);
+ padding:1px 12px 3px;border-radius:999px;opacity:1}
+.card .gallery,.avoid .media{background:radial-gradient(115% 100% at 50% 0,rgba(255,255,255,.95) 0,rgba(255,255,255,.35) 62%,transparent 100%)!important}
+.card .gallery .gmain{transform:rotate(-1.2deg) scale(.98);transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
+.card:hover .gallery .gmain{transform:rotate(0deg) scale(1.05)}
+.card .gallery .gmain.detail{transform:scale(1.35)}
+.card:hover .gallery .gmain.detail{transform:scale(1.42)}
+.gthumbs button{background:rgba(255,255,255,.85)!important;border-color:var(--edge)!important;transform:rotate(-1.5deg);transition:transform .25s}
+.gthumbs button:nth-child(2){transform:rotate(1.5deg)}
+.gthumbs button:hover,.gthumbs button.on{transform:rotate(0deg) scale(1.07);border-color:var(--deep)!important}
+.card .badge{background:var(--deep)!important;color:#fff!important;border:0!important;transform:rotate(-2.5deg);
+ box-shadow:0 6px 14px color-mix(in srgb,var(--deep) 45%,transparent)!important}
+.card::before{background:var(--deep)!important;transform:rotate(3deg)}
+.card h2{color:#292524}
+.card .rate,.card .best,.card details{background:rgba(255,255,255,.62)!important;border-color:color-mix(in srgb,var(--edge) 55%,white)!important}
+.card .best{border-left:4px solid var(--deep)!important}
+.card .buy{background:linear-gradient(135deg,var(--deep),color-mix(in srgb,var(--deep) 68%,#000))!important;
+ transform:rotate(-1deg);transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s}
+.card .buy:hover{transform:rotate(0deg) translateY(-2px) scale(1.03)}
+.card .price{color:var(--deep)}
+.avoid .x{transform:rotate(-8deg)}
+.avoid:hover .x{transform:rotate(0deg) scale(1.12)}
+/* tiles + info cards join the fun */
+.tile{transform:rotate(-.8deg);transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s;border:3px solid #fff}
+.tile:nth-child(even){transform:rotate(.8deg) translateY(6px)}
+.tile:hover,.tile:focus-visible{transform:rotate(0deg) translateY(-6px) scale(1.02);z-index:3;box-shadow:0 28px 50px -14px rgba(60,30,10,.45)}
+.why-card,.trust div,.trust-strip div,.step,.faq-item,.never-box{transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s!important}
+.why-card:nth-child(1){transform:rotate(-1deg);background:linear-gradient(160deg,#fff4e5,#ffe4c4)!important}
+.why-card:nth-child(2){transform:rotate(.8deg) translateY(6px);background:linear-gradient(160deg,#fff0f6,#ffd9e8)!important}
+.why-card:nth-child(3){transform:rotate(-.7deg);background:linear-gradient(160deg,#ecfdf5,#c9f5df)!important}
+.trust div:nth-child(1),.trust-strip div:nth-child(1){transform:rotate(-.8deg);background:linear-gradient(160deg,#eff6ff,#d3e7ff)!important}
+.trust div:nth-child(2),.trust-strip div:nth-child(2){transform:rotate(.7deg);background:linear-gradient(160deg,#fefce8,#fdeec0)!important}
+.trust div:nth-child(3),.trust-strip div:nth-child(3){transform:rotate(-.6deg);background:linear-gradient(160deg,#f5f3ff,#e4dcff)!important}
+.trust-strip div:nth-child(4){transform:rotate(.8deg);background:linear-gradient(160deg,#fff0f6,#ffd9e8)!important}
+.step:nth-child(1){transform:rotate(-.8deg);background:linear-gradient(160deg,#ecfdf5,#d7f7e8)!important}
+.step:nth-child(2){transform:rotate(.7deg);background:linear-gradient(160deg,#eff6ff,#dbeafe)!important}
+.step:nth-child(3){transform:rotate(-.6deg);background:linear-gradient(160deg,#fff4e5,#ffe9cf)!important}
+.faq-item:nth-child(odd){transform:rotate(-.45deg);background:linear-gradient(160deg,#fffaf0,#fff0d6)!important}
+.faq-item:nth-child(even){transform:rotate(.45deg);background:linear-gradient(160deg,#f0f9ff,#e0f2fe)!important}
+.why-card:hover,.trust div:hover,.trust-strip div:hover,.step:hover,.faq-item:hover{transform:rotate(0deg) translateY(-6px) scale(1.015)!important}
+/* extra beautiful banners, same style as the earlier ones */
+.extra-banner{position:relative;max-width:1240px;width:100%;margin-left:auto;margin-right:auto;border-radius:32px;overflow:hidden;margin-top:40px;margin-bottom:8px;transform:rotate(-.4deg);
+ box-shadow:0 28px 60px -18px rgba(90,40,10,.45);transition:transform .4s cubic-bezier(.34,1.4,.64,1);isolation:isolate}
+.extra-banner:hover{transform:rotate(0deg)}
+body>.extra-banner{width:calc(100% - 36px)}
+.extra-banner img{width:100%;height:auto;aspect-ratio:2000/1104;object-fit:cover;display:block}
+.extra-banner .eb-text{position:absolute;left:4%;top:50%;transform:translateY(-50%) rotate(-1deg);max-width:40%;z-index:2}
+.extra-banner .eb-hand{font-family:Caveat,cursive;font-size:clamp(26px,3.4vw,42px);line-height:1.05}
+.extra-banner h2{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:640;font-size:clamp(30px,4.6vw,58px);line-height:1.02;margin:.12em 0 .18em}
+.extra-banner p{font-size:clamp(14px,1.5vw,17px);line-height:1.55;margin:0;max-width:34ch}
+.extra-banner.picks .eb-text{color:#831843}.extra-banner.picks .eb-hand{color:#be185d}
+.extra-banner.trustb .eb-text{color:#fff7e6}.extra-banner.trustb .eb-hand{color:#fde68a}
+.extra-banner.dontb .eb-text{color:#7f1d1d}.extra-banner.dontb .eb-hand{color:#b91c1c}
+.extra-banner .eb-cta{display:inline-block;margin-top:16px;background:#b91c1c;color:#fff;text-decoration:none;font-weight:850;
+ padding:12px 20px;border-radius:999px;transform:rotate(-1deg);box-shadow:0 12px 26px rgba(185,28,28,.4)}
+@media(max-width:700px){
+ .grid{gap:14px!important}
+ .card:nth-child(n),.avoid:nth-child(n){transform:rotate(-.7deg)}
+ .card:nth-child(even),.avoid:nth-child(even){transform:rotate(.7deg) translateY(4px)}
+ .card:hover,.avoid:hover{transform:rotate(0deg) translateY(-4px) scale(1.015)!important}
+ .extra-banner{border-radius:24px;margin-top:30px;margin-bottom:4px}
+ .extra-banner img{aspect-ratio:4/3;object-position:74% center}
+ .extra-banner .eb-text{position:static;transform:none;max-width:none;padding:18px 20px 22px}
+ .extra-banner.picks .eb-text{background:linear-gradient(135deg,#fff0f6,#ffe0ec)}
+ .extra-banner.trustb .eb-text{background:linear-gradient(135deg,#07332b,#0a4a3a)}
+ .extra-banner.dontb .eb-text{background:linear-gradient(135deg,#fff1f2,#ffe4e6)}
+ .extra-banner h2{font-size:32px}
+}
+@media(prefers-reduced-motion:reduce){
+ .card,.avoid,.tile,.why-card,.trust div,.trust-strip div,.step,.faq-item,.extra-banner{animation:none!important;transition:none!important}
+}
+
 </style></head><body class="cat-home" style="--accent:#6d28d9;--tint:#f3efff">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a class="" href="beauty.html">Beauty</a><a class="" href="tech.html">Tech</a><a class="" href="kitchen.html">Kitchen</a><a class="" href="fitness.html">Fitness</a><a class="" href="smarthome.html">Smart Home</a><a class="" href="fragrance.html">Fragrance</a><a class="on" href="home.html">Home & Health</a><a class="" href="christmas.html">Christmas</a><a href="dont-buy.html" style="color:#b91c1c">✕ Don't Buy</a></nav></div></header>
 <main class="wrap">
@@ -520,7 +620,8 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$269.99</span> <small>Checked 15 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0GS7FF1D6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article></section>
-</main><footer class="site-footer">
+</main><section class="extra-banner trustb"><img src="assets/banner-trust-bg.webp" alt="Notebook checklist with gold stars, magnifying glass and coffee" loading="lazy"><div class="eb-text"><div class="eb-hand">sources linked, always</div><h2>Why you can trust this list</h2><p>Every pick shows its sources, real buyer ratings and honest cons. We don’t test products ourselves — and we never pretend we did.</p></div></section>
+<footer class="site-footer">
 <div class="foot-trust"><span>130 products researched</span><span>Expert-curated — we do not test products ourselves</span><span>As an Amazon Associate I earn from qualifying purchases.</span><span>Last updated: 16 December 2026</span></div>
 <div class="foot-in">
 <div><div class="foot-brand">Top Rated <em>Picks</em></div>
