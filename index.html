@@ -285,6 +285,92 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 :focus-visible{outline:3px solid var(--accent,#9a3412);outline-offset:3px;border-radius:6px}
 ::selection{background:#fde68a;color:#211a17}
 @media(max-width:700px){body{font-size:16.5px}.card h2,.avoid h2{font-size:20px}.rate,.verdict,.best,.pros li,.review-text,.avoid p{font-size:15.5px}.nav nav a{font-size:14.5px}}
+
+/* home-v3: banner-first hero + restored sections/footer */
+.hero{aspect-ratio:2000/1024;background-size:cover;background-position:center}
+.hero::before{background:linear-gradient(90deg,rgba(255,251,247,.34),rgba(255,251,247,.08) 42%,transparent 62%)!important}
+.hero-dark::before{background:linear-gradient(90deg,rgba(8,12,32,.34),rgba(8,12,32,.08) 45%,transparent 66%)!important}
+.hero::after{display:none}
+.hero-text{margin:3% 0 3% 3%;padding:clamp(18px,2.4vw,30px);max-width:min(36%,430px);background:linear-gradient(155deg,rgba(255,255,255,.58),rgba(255,255,255,.30));backdrop-filter:blur(7px) saturate(1.2);-webkit-backdrop-filter:blur(7px) saturate(1.2)}
+.cat-fragrance .hero-text{background:linear-gradient(155deg,rgba(10,14,42,.52),rgba(10,14,42,.30))}
+.hero-eyebrow{font-size:11px;padding:5px 10px}
+.hero h1{font-size:clamp(30px,3.8vw,50px);margin:.22em 0 .24em}
+.hero .whybuy{font-size:clamp(21px,2.3vw,30px);line-height:1.08}
+.hero-cta{margin-top:14px}.hero-cta a{padding:11px 18px;font-size:14px}.hero-chip{font-size:12px;padding:7px 10px}
+.hero-home .inner{padding:0 0 22px clamp(20px,4vw,48px)}
+.hero-home .cta{padding:12px 20px;font-size:15px}
+.hero-home .stats{margin-top:12px;gap:8px}.hero-home .stat{padding:9px 13px;border-radius:14px;font-size:13px}
+.trust-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:42px 0 8px}
+.trust-strip div{background:#fff;border:1px solid #f0e2d6;border-radius:20px;padding:18px;text-align:center;box-shadow:0 10px 28px rgba(60,30,10,.07)}
+.trust-strip b{display:block;font-family:Fraunces,Georgia,serif;font-size:32px;color:var(--accent,#9a3412)}
+.trust-strip span{font-size:13.5px;color:#57534e;line-height:1.45;display:block}
+.how-sec,.faq-sec,.legal-sec{max-width:980px;margin:34px auto}
+.how-sec .lede,.faq-sec .lede{text-align:center;color:#443c36;font-size:17px;line-height:1.65;max-width:820px;margin:8px auto 24px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step,.faq-item,.legal-sec details{background:#fff;border:1px solid #f0e2d6;border-radius:22px;padding:22px;box-shadow:0 10px 28px rgba(60,30,10,.06)}
+.step .n{width:34px;height:34px;border-radius:50%;background:var(--accent,#9a3412);color:#fff;font-weight:900;display:grid;place-items:center}
+.step h3,.faq-item h3{font-family:Fraunces,Georgia,serif;margin:12px 0 8px;font-size:21px}
+.step p,.faq-item p,.legal-sec p,.legal-sec li{color:#443c36;line-height:1.6;font-size:15px}
+.step .ex{background:#fff7ed;border-radius:14px;padding:12px;font-size:14px}
+.never{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.never-box{background:#fff;border:1px solid #f0e2d6;border-radius:22px;padding:22px}
+.never-box h3{font-family:Fraunces,Georgia,serif;margin:0 0 10px}
+.never-box li{margin:8px 0;line-height:1.55;color:#443c36;font-size:15px}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.faq-item:last-child{grid-column:1/-1}
+.legal-sec details{margin:10px 0;padding:16px 20px}.legal-sec summary{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:19px;cursor:pointer}
+.site-footer{max-width:none;margin:56px 0 0;padding:0;background:#1c1917;color:#e7e5e4;text-align:left}
+.foot-trust{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;padding:16px 18px;background:#292524;font-size:13.5px;font-weight:700}
+.foot-in{max-width:1240px;margin:auto;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:28px;padding:38px 18px 26px}
+.foot-brand{font-family:Fraunces,Georgia,serif;font-size:30px;color:#fff}.foot-brand em{color:#f59e0b;font-style:normal}
+.site-footer p{color:#d6d3d1;line-height:1.6;font-size:14px}
+.foot-col h2{font-family:Fraunces,Georgia,serif;color:#fff;font-size:19px;margin:4px 0 12px}
+.foot-col a{display:block;color:#e7e5e4;text-decoration:none;padding:4px 0;font-size:14.5px}.foot-col a:hover{color:#fbbf24}
+.brand-strip{border-top:1px solid #44403c;text-align:center;padding:22px 18px 34px}
+.brand-marks{display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:center;font-weight:900;font-size:19px;color:#fff;margin:12px 0}
+.brand-strip p{max-width:860px;margin:8px auto;font-size:13px;color:#a8a29e}
+@media(max-width:700px){
+ .hero{aspect-ratio:auto;min-height:0;display:block;padding-top:calc(55.2vw - 13px);background-size:100% auto;background-repeat:no-repeat;background-position:top center;background-color:#fff7ed;border-radius:24px}
+ .hero::before{display:none!important}
+ .hero-text{margin:0;width:100%;max-width:none;padding:16px 18px 18px;border:0;border-radius:0;background:linear-gradient(180deg,rgba(255,255,255,.96),#fff7ed);backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+ .cat-fragrance .hero-text{background:linear-gradient(180deg,#171238,#0b0826)}
+ .hero-eyebrow{font-size:10px;padding:4px 8px}
+ .hero h1{font-size:30px;line-height:1.02;margin:8px 0 6px}
+ .hero .whybuy{font-size:21px;line-height:1.05}.hero .whybuy ul{gap:1px}
+ .hero-cta{margin-top:12px;flex-wrap:nowrap}.hero-cta a{flex:0 1 auto;padding:10px 14px;font-size:13.5px}.hero-chip{font-size:11.5px;padding:7px 9px}
+ .hero-home img.bg{aspect-ratio:2000/1104;object-fit:contain;background:#06281f}
+ .hero-home .inner{padding:12px 14px 16px}
+ .hero-home .cta{padding:10px 14px;font-size:13.5px;margin:0 6px 0 0}
+ .hero-home .stats{margin-top:10px;flex-wrap:nowrap}.hero-home .stat{flex:1;padding:8px 6px;text-align:center;font-size:11.5px}
+ .tile{min-height:118px}.tile img{object-position:72% center}.trust{gap:8px}.trust div{padding:11px 14px}.sub{margin:18px auto 14px}.tile-txt{padding:26px 12px 10px}
+ .trust-strip{grid-template-columns:1fr 1fr}.steps,.never,.faq-grid{grid-template-columns:1fr}
+ .foot-in{grid-template-columns:1fr 1fr;padding:30px 16px 20px}
+}
+@media(max-width:420px){.hero h1{font-size:27px}.hero .whybuy{font-size:19px}.foot-in{grid-template-columns:1fr}}
+
+/* why-buy-trust-cards:start */
+.why-trust{position:relative;overflow:hidden;margin:54px auto 18px;padding:clamp(28px,4vw,48px);border:1px solid #f3ddc8;border-radius:34px;background:radial-gradient(circle at 8% 0,rgba(245,158,11,.20),transparent 34%),radial-gradient(circle at 96% 12%,rgba(190,24,93,.13),transparent 32%),linear-gradient(145deg,#fffaf3,#fff 55%,#fff4e8);box-shadow:0 24px 60px rgba(90,45,10,.10)}
+.why-trust:before{content:"";position:absolute;inset:10px;border:1px dashed rgba(154,52,18,.20);border-radius:26px;pointer-events:none}
+.why-trust-head{position:relative;text-align:center;max-width:800px;margin:0 auto 28px}
+.why-trust-kicker{display:inline-block;padding:7px 14px;border-radius:999px;background:#9a3412;color:#fff;font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;box-shadow:0 8px 20px rgba(154,52,18,.22)}
+.why-trust h2{font-family:Fraunces,Georgia,serif;font-size:clamp(34px,5vw,56px);line-height:1.02;margin:16px 0 12px;color:#211a17}
+.why-trust h2 em{color:#be185d;font-style:normal}
+.why-trust-head p{margin:0 auto;color:#514943;font-size:17px;line-height:1.65;max-width:700px}
+.why-trust-grid{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.why-card{--card:#9a3412;--soft:#fff1e6;background:rgba(255,255,255,.92);border:1px solid color-mix(in srgb,var(--card) 18%,#f0e2d6);border-top:6px solid var(--card);border-radius:26px;padding:26px 24px 24px;box-shadow:0 16px 38px rgba(60,30,10,.08);transition:transform .25s ease,box-shadow .25s ease}
+.why-card:hover{transform:translateY(-5px);box-shadow:0 24px 48px rgba(60,30,10,.13)}
+.why-card.good{--card:#be185d;--soft:#fdf2f8}.why-card.trust-card{--card:#047857;--soft:#ecfdf5}
+.why-icon{width:58px;height:58px;display:grid;place-items:center;border-radius:19px;background:var(--soft);color:var(--card);font-size:29px;font-weight:900;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--card) 16%,transparent)}
+.why-card h3{font-family:Fraunces,Georgia,serif;font-size:27px;line-height:1.12;margin:18px 0 10px;color:#211a17}
+.why-card>p{margin:0 0 18px;color:#514943;font-size:15.5px;line-height:1.62}
+.why-card ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.why-card li{position:relative;padding-left:32px;color:#3f3732;font-size:15px;line-height:1.52}
+.why-card li:before{content:"✓";position:absolute;left:0;top:0;width:22px;height:22px;display:grid;place-items:center;border-radius:50%;background:var(--card);color:#fff;font-size:13px;font-weight:900}
+.why-card li b{color:#211a17}
+.why-trust-note{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px;padding:16px 20px;border-radius:20px;background:#211a17;color:#fff;text-align:center;font-size:15px;line-height:1.55;box-shadow:0 16px 34px rgba(33,26,23,.18)}
+.why-trust-note b{color:#fbbf24}.why-trust-note a{color:#fff;font-weight:900;text-decoration-color:#f59e0b;text-underline-offset:4px}
+@media(max-width:900px){.why-trust-grid{grid-template-columns:1fr}.why-card{padding:23px 21px}.why-trust{padding:30px 18px 22px;border-radius:28px}.why-trust:before{inset:7px;border-radius:22px}}
+@media(prefers-reduced-motion:reduce){.why-card{transition:none}.why-card:hover{transform:none}}
+/* why-buy-trust-cards:end */
 </style></head><body style="--accent:#9a3412;--tint:#fff1e6">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a class="on" href="index.html">Home</a><a href="beauty.html">Beauty</a><a href="tech.html">Tech</a><a href="kitchen.html">Kitchen</a><a href="fitness.html">Fitness</a><a href="smarthome.html">Smart Home</a><a href="fragrance.html">Fragrance</a><a href="home.html">Home & Health</a><a href="christmas.html">Christmas</a><a href="dont-buy.html" style="color:#b91c1c">✕ Don't Buy</a></nav></div></header>
 <main class="wrap">
@@ -1992,11 +2078,111 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 </div></article></section>
 <button class="see-more" id="seeMore" type="button">See more picks ⌄ <span id="left"></span></button>
 
-<section class="dont-strip"><div><div class="hand" style="color:#fecaca">save your money!</div><h2>✕ Don't Buy — 17 flagged products</h2><p>Recalls and bad buys we warn you about, with reference links.</p></div><a class="cta" href="dont-buy.html">See the warnings →</a></section>
 
-<section><h2 class="why">how we choose</h2><p class="sub">Expensive isn't enough. A pick needs strong independent expert testing — we don’t test products ourselves — 4.5★-level buyer love (or an exceptional expert score, printed honestly), and sources you can check.</p></section>
+<!-- why-buy-trust-cards:start -->
+<section class="why-trust" id="why-trust" aria-labelledby="why-trust-heading">
+  <div class="why-trust-head">
+    <span class="why-trust-kicker">Simple. Honest. Checked.</span>
+    <h2 id="why-trust-heading">Why shop with <em>Top Rated Picks?</em></h2>
+    <p>Shopping online can feel confusing. We make the choice easier: fewer products, clear reasons, real numbers — and the downsides shown before you spend your money.</p>
+  </div>
+  <div class="why-trust-grid">
+    <article class="why-card">
+      <div class="why-icon" aria-hidden="true">🛒</div>
+      <h3>Why buy through our picks?</h3>
+      <p>You still buy safely on Amazon — we simply help you choose the right product first.</p>
+      <ul>
+        <li><b>Save time:</b> start with a short list instead of hundreds of similar products.</li>
+        <li><b>Avoid bad buys:</b> weak and recalled products are kept out or clearly flagged.</li>
+        <li><b>No extra cost:</b> the Amazon price is the same for you; we may earn a commission.</li>
+      </ul>
+    </article>
+    <article class="why-card good">
+      <div class="why-icon" aria-hidden="true">★</div>
+      <h3>Why are these picks good?</h3>
+      <p>A product must earn its place. Popularity alone is never enough.</p>
+      <ul>
+        <li><b>Expert evidence:</b> independent tests and respected reviewers are checked first.</li>
+        <li><b>Real buyer proof:</b> Amazon ratings and review counts are shown with check dates.</li>
+        <li><b>Honest trade-offs:</b> every pick explains who it suits — and what may disappoint you.</li>
+      </ul>
+    </article>
+    <article class="why-card trust-card">
+      <div class="why-icon" aria-hidden="true">✓</div>
+      <h3>Why can you trust us?</h3>
+      <p>We show our work, so you do not have to take our word for it.</p>
+      <ul>
+        <li><b>Sources are named:</b> 129 of 130 picks link to the evidence behind the verdict.</li>
+        <li><b>No sponsored rankings:</b> nobody can pay to be listed or rank higher.</li>
+        <li><b>No false claims:</b> we do not test products ourselves, and we never pretend we did.</li>
+      </ul>
+    </article>
+  </div>
+  <div class="why-trust-note"><span><b>Our promise:</b> if a product is risky, recalled or not worth your money, we will say so.</span><a href="dont-buy.html">See the 17 Don’t Buy warnings →</a></div>
+</section>
+<!-- why-buy-trust-cards:end -->
+
+<section class="trust-strip" aria-label="The numbers behind this list">
+<div><b>130</b><span>Researched picks — a short list, not a catalogue</span></div>
+<div><b>1.3M+</b><span>Real Amazon buyer ratings checked</span></div>
+<div><b>0</b><span>Sponsored rankings — nobody can pay to be listed</span></div>
+<div><b>129/130</b><span>Picks name and link their sources</span></div></section>
+
+<section class="how-sec" id="how" aria-labelledby="how-heading">
+<h2 class="why" id="how-heading">how we choose</h2>
+<p class="lede">Honest and simple: <strong>we don’t test products ourselves, and we never pretend we did.</strong> This is an expert-curated list: we research the people who do test — independent labs like RTINGS and the Good Housekeeping labs, fragrance communities like Fragrantica, expert reviewers like What Hi-Fi, SoundGuys and TechRadar, and big YouTuber reviews — then we check real Amazon buyer ratings before anything is listed. Every pick shows its numbers and trade-offs, and 129 of 130 name and link their sources, so you can check our work yourself.</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Check the tests first</h3><p>Independent lab results, expert reviews and YouTuber reviews come before price or popularity. The source is <b>named and linked</b> in the product’s details — no mystery scores, and no claim that we ran the test.</p><p class="ex"><b>Real example:</b> RTINGS scored the Sony WH-1000XM6’s noise isolation <b>9.9/10</b>, and TechRadar gave the DJI Osmo Pocket 3 <b>5/5 for design</b>. Those measured numbers are why they are here.</p></div>
+<div class="step"><div class="n">2</div><h3>Check real buyers</h3><p>Amazon star ratings and review counts are shown <b>exactly as they are</b>, with the date we checked them. Thousands of buyers are hard to fool — and when buyers disagree with the experts, we say so.</p><p class="ex"><b>Real example:</b> the ChomChom Roller holds <b>4.5 stars from 206,218 ratings</b>, while the Sony XM6’s <b>4.2 from 4,130 reviews</b> is printed right beside its expert scores — read both before you decide.</p></div>
+<div class="step"><div class="n">3</div><h3>Flag the bad ones</h3><p>Recalled and risky products get a <b>red cross</b> in “Don’t Buy” — with no Buy button at all. A list that only ever says “buy” is an advert, not advice.</p><p class="ex"><b>Real example:</b> the BlendJet 2 was recalled in <b>December 2023</b> over fire and blade hazards (about <b>4.8 million units</b> in the US CPSC recall), so it is flagged here instead of sold to you.</p></div>
+</div>
+<div class="never">
+<div class="never-box"><h3>What we will <em>never</em> do</h3><ul>
+<li><b>Never invent a test.</b> If we didn’t run it, we name the lab or reviewer who did.</li>
+<li><b>Never hide the downsides.</b> Every pick lists its cons — like Consumer Reports not ranking Scrub Daddy #1 in its Dec 2025 test of 12 sponges.</li>
+<li><b>Never sell a recall.</b> Dangerous products get a warning, never a Buy button.</li></ul></div>
+<div class="never-box"><h3>What you can <em>always</em> check</h3><ul>
+<li><b>The source behind the score</b> — RTINGS, Fragrantica, Parfumo, TechRadar and more, named in the product details and linked on 129 of 130 picks.</li>
+<li><b>The buyer rating and count</b>, with the date it was checked (Dec 2026).</li>
+<li><b>How we earn:</b> as an Amazon Associate we earn from qualifying purchases — at no extra cost to you, and it never buys a ranking.</li></ul></div>
+</div></section>
+
+<section class="faq-sec" id="faq" aria-labelledby="faq-heading">
+<h2 class="why" id="faq-heading">frequently asked questions</h2>
+<div class="faq-grid">
+<div class="faq-item"><h3>How does Top Rated Picks choose products?</h3><p>Independent lab results, expert reviews and YouTuber reviews come first — sources like RTINGS, the Good Housekeeping Cleaning Lab, Fragrantica, What Hi-Fi and TechRadar. Then real Amazon buyer ratings and review counts are checked before anything is listed. Picks name their sources, and 129 of 130 link them.</p></div>
+<div class="faq-item"><h3>Do you test products yourselves?</h3><p>No — and we never pretend we did. We are expert-curated: we research the people who do test — independent labs, expert reviewers and big YouTuber reviews — then check real Amazon buyer ratings.</p></div>
+<div class="faq-item"><h3>Are any rankings sponsored?</h3><p>No. There are 0 sponsored rankings on Top Rated Picks — nobody can pay to be listed or to rank higher.</p></div>
+<div class="faq-item"><h3>How does Top Rated Picks earn money?</h3><p>As an Amazon Associate we earn from qualifying purchases, at no extra cost to you. That commission never buys a place on the list — the expert tests and the buyers decide.</p></div>
+<div class="faq-item"><h3>Which products should I avoid buying?</h3><p>Recalled and risky products are flagged on the <a href="dont-buy.html">Don’t Buy page</a> with a red cross and no Buy button — 17 warnings, including the BlendJet 2 Portable Blender (CPSC recall Dec 2023), Anker PowerCore 10000 model A1263 (12 Jun 2025), SharkNinja Foodi OP300 Series pressure cooker (1 May 2025), 21 Cosori air fryer models including CP158-AF and CP137-AF (23 Feb 2023), and Stanley Switchback and Trigger Action travel mugs (12 Dec 2024). Each warning covers only the exact model named.</p></div>
+</div></section>
+
+<section class="dont-strip"><div><div class="hand" style="color:#fecaca">save your money!</div><h2>✕ Don't Buy — 17 flagged products</h2><p>Recalls and bad buys we warn you about, with reference links and no Buy buttons.</p></div><a class="cta" href="dont-buy.html">See the warnings →</a></section>
+
+<section class="legal-sec" aria-label="About, disclosure and legal">
+<h2 class="why">about &amp; legal</h2>
+<details id="about"><summary>About Top Rated Picks</summary><p>Top Rated Picks is a short, honest shopping list of 130 expert-curated Amazon picks — plus a clear warning section for products you should not buy. We don’t test products ourselves. We research independent labs, expert reviewers, fragrance communities and YouTuber reviews, then check real Amazon buyer ratings and review counts before anything is listed. No sponsored rankings; real ratings and prices shown with the date checked; recalled products get a red cross and no Buy button.</p></details>
+<details id="disclosure"><summary>Affiliate Disclosure</summary><p><strong>As an Amazon Associate I earn from qualifying purchases.</strong> When you click a Buy button and buy on Amazon, we may earn a commission at no extra cost to you. Commissions don’t buy rankings: we do not accept payment for listings, rankings or positive coverage. Prices shown were checked in Dec 2026 and can change — always confirm the current price and availability on Amazon.</p></details>
+<details id="privacy"><summary>Privacy Policy</summary><p>Last updated: 16 December 2026. Browsing this site does not require your name, email address or payment details, and we never see or handle payment information — purchases happen on Amazon. If you contact us, we receive only what you choose to send and use it only to reply. Buy buttons link to Amazon with our affiliate tag; Amazon may place cookies so it can credit a purchase to our link, under Amazon’s own privacy policy. Embedded YouTube videos use the privacy-enhanced player, and Google may still collect viewing data when you play one. We use Google Analytics (GA4) to understand page visits, approximate location, device and browser; it does not collect your name, email or payment details. You can block or delete cookies in your browser and the site will still work. Privacy questions: <a href="mailto:tasref.net@gmail.com">tasref.net@gmail.com</a>.</p></details>
+<details id="terms"><summary>Terms of Use</summary><p>Last updated: 16 December 2026. Top Rated Picks shares product research and opinions to help you shop; it is not professional, medical or safety advice. Prices, ratings and availability were checked in Dec 2026 and may have changed — the price on Amazon at checkout is the one that counts. We don’t sell products: purchases, payments, delivery and returns are handled by Amazon or the retailer under their terms. Read recent buyer reviews and check official sources for safety or recall information before you buy. We link to review sources, videos and retailers and are not responsible for their content or policies. We work to keep information accurate and sourced, but can’t guarantee every detail is current or error-free.</p></details>
+<details id="contact"><summary>Contact Us</summary><p>Spotted a wrong price, a broken link, or a product we should research next? Email <a href="mailto:tasref.net@gmail.com">tasref.net@gmail.com</a>.</p></details>
+</section>
 </main>
-<footer style="text-align:center;padding:36px 18px;color:#57534e"><b>Top Rated Picks ★</b><br><small>As an Amazon Associate, we earn from qualifying purchases. Prices checked Dec 2026 and can change.</small><br><a href="mailto:tasref.net@gmail.com">Contact</a></footer>
+<footer class="site-footer">
+<div class="foot-trust"><span>130 products researched</span><span>Expert-curated — we do not test products ourselves</span><span>As an Amazon Associate I earn from qualifying purchases.</span><span>Last updated: 16 December 2026</span></div>
+<div class="foot-in">
+<div><div class="foot-brand">Top Rated <em>Picks</em></div>
+<p><b>Disclosure:</b> As an Amazon Associate I earn from qualifying purchases — at no extra cost to you, and it never buys a ranking. Prices were checked in Dec 2026 and can change; always confirm the current price on Amazon.</p>
+<p>Questions or corrections: <a href="mailto:tasref.net@gmail.com" style="color:#fbbf24">tasref.net@gmail.com</a></p></div>
+<nav class="foot-col" aria-label="Shop"><h2>Shop</h2><a href="index.html#picks">Best Picks</a><a href="beauty.html">Beauty</a><a href="tech.html">Tech</a><a href="kitchen.html">Kitchen</a><a href="fitness.html">Fitness</a><a href="smarthome.html">Smart Home</a><a href="fragrance.html">Fragrance</a><a href="home.html">Home &amp; Health</a><a href="christmas.html">Christmas</a><a href="dont-buy.html">✕ Don’t Buy These</a></nav>
+<nav class="foot-col" aria-label="Company"><h2>Company</h2><a href="index.html#about">About Us</a><a href="index.html#how">How We Choose</a><a href="index.html#faq">FAQ</a><a href="index.html#contact">Contact</a><a href="index.html#disclosure">Affiliate Disclosure</a></nav>
+<nav class="foot-col" aria-label="Legal"><h2>Legal</h2><a href="index.html#privacy">Privacy Policy</a><a href="index.html#terms">Terms of Use</a><a href="index.html#disclosure">Affiliate Disclosure</a><a href="mailto:tasref.net@gmail.com">tasref.net@gmail.com</a></nav>
+</div>
+<div class="brand-strip"><p>We research &amp; shop across these platforms</p>
+<div class="brand-marks" aria-label="Amazon, Etsy, eBay, Pinterest, YouTube and Walmart"><span>amazon</span><span>Etsy</span><span>eBay</span><span>Pinterest</span><span>▶ YouTube</span><span>Walmart</span></div>
+<p>Top Rated Picks is independent — not affiliated with, sponsored or endorsed by Amazon, Etsy, eBay, Pinterest, YouTube or Walmart. All names belong to their owners. You’ll also find our picks and reviews on Pinterest and YouTube.</p>
+<p>© 2026 Top Rated Picks. All rights reserved.</p></div>
+</footer>
 <script>
 let shown=12;const cards=[...document.querySelectorAll('#grid .card')];const btn=document.getElementById('seeMore');const left=document.getElementById('left');
 function upd(){left.textContent='('+(cards.length-shown)+' more)';if(shown>=cards.length)btn.style.display='none';}
