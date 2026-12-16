@@ -326,13 +326,71 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
  .foot-in{grid-template-columns:1fr 1fr;padding:30px 16px 20px}
 }
 @media(max-width:420px){.hero h1{font-size:27px}.hero .whybuy{font-size:19px}.foot-in{grid-template-columns:1fr}}
+
+/* ===== compact cards + 2-image gallery (16 Dec, Salman) ===== */
+.grid{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+.card{border-radius:18px!important}
+.card .pad{padding:12px!important;gap:6px!important}
+.card h2{font-size:15.5px!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .verdict{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.card .best{font-size:13px}
+.card .pros{font-size:12.5px;line-height:1.45;padding-left:16px}
+.card .rate{font-size:13px}
+.card .badge{font-size:10.5px;padding:4px 8px}
+.card .price{font-size:18px!important}
+.card .buy{padding:10px 13px!important;font-size:13.5px}
+.gallery{position:relative;background:radial-gradient(120% 100% at 50% 0,#fff 55%,#fdf3e7 100%)}
+.gallery .gmain{width:100%;aspect-ratio:4/3;object-fit:contain;padding:10px;display:block;
+ filter:contrast(1.06) saturate(1.08);image-rendering:auto}
+.gallery .gmain.detail{object-fit:cover;padding:0;transform:scale(1.35)}
+.gthumbs{display:flex;gap:6px;padding:0 10px 10px}
+.gthumbs button{flex:0 0 52px;height:42px;padding:2px;border:2px solid #ead9c8;border-radius:10px;background:#fff;cursor:pointer;overflow:hidden}
+.gthumbs button.on{border-color:var(--accent,#d63384)}
+.gthumbs img{width:100%;height:100%;object-fit:contain;display:block;filter:contrast(1.05) saturate(1.06)}
+.gthumbs img.detail{object-fit:cover;transform:scale(1.5)}
+.avoid .gallery .gmain{aspect-ratio:4/3}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:640px){
+ .grid{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}
+ .card .pad{padding:10px!important}
+ .card h2{font-size:13.5px!important}
+ .card .verdict{font-size:12px;-webkit-line-clamp:3}
+ .card .best{display:none}
+ .card .pros{display:none}
+ .card .buyrow{flex-direction:column;align-items:stretch!important;gap:8px}
+ .card .buy{width:100%}
+ .gthumbs button{flex-basis:44px;height:36px}
+}
+
+/* ===== banner like earlier beautiful: designed font IN banner, no glass cover ===== */
+.hero::after{display:none!important}
+.hero-text{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ max-width:min(44%,520px)!important;padding:clamp(18px,3vw,38px)!important;margin:2% 0 2% 2%!important}
+.hero h1{font-family:Fraunces,Georgia,serif!important;font-style:italic;font-weight:640;
+ text-shadow:0 2px 18px rgba(255,251,247,.85),0 1px 3px rgba(255,251,247,.9)}
+.cat-fragrance .hero h1{text-shadow:0 2px 18px rgba(0,0,20,.7)}
+.hero .whybuy{font-family:Caveat,cursive!important;text-shadow:0 1px 10px rgba(255,251,247,.9)}
+.hero-eyebrow{font-family:Inter,sans-serif;letter-spacing:.24em}
+@media(max-width:700px){
+ .hero{aspect-ratio:auto!important;min-height:340px;background-position:72% center!important}
+ .hero-text{max-width:78%!important;padding:18px!important}
+ .hero h1{font-size:34px!important}
+ .hero .whybuy{font-size:24px!important}
+}
+/* home: earlier beautiful banner image with baked designed font, fully visible */
+.hero-home{background:#07332b!important}
+.hero-home img.bg{width:100%!important;height:auto!important;aspect-ratio:2000/1104;object-fit:cover;display:block}
+.hero-home .inner{position:static!important;background:linear-gradient(135deg,#07332b,#0a4a3a);padding:18px 22px 22px!important}
+.hero-home .eyebrow,.hero-home h1,.hero-home .hand{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-home .stats b{color:#fbbf24!important}
+.hero-home .stats span{color:#fff!important}
 </style></head><body class="cat-fragrance" style="--accent:#8a6108;--tint:#fdf6e0">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a class="" href="beauty.html">Beauty</a><a class="" href="tech.html">Tech</a><a class="" href="kitchen.html">Kitchen</a><a class="" href="fitness.html">Fitness</a><a class="" href="smarthome.html">Smart Home</a><a class="on" href="fragrance.html">Fragrance</a><a class="" href="home.html">Home & Health</a><a class="" href="christmas.html">Christmas</a><a href="dont-buy.html" style="color:#b91c1c">✕ Don't Buy</a></nav></div></header>
 <main class="wrap">
 <section class="hero hero-dark" style="background-image:url('assets/banner-fragrance-bg.webp')" aria-label="FRAGRANCE banner"><div class="hero-text" style="color:#f5d67b"><div class="hero-eyebrow">FRAGRANCE · TOP RATED PICKS</div><h1>Perfumes that<br>get compliments</h1><div class="whybuy"><span>why buy these?</span><ul><li>expert-curated, not just hyped</li><li>real buyer ratings checked</li><li>long-lasting, signature-worthy</li></ul></div><div class="hero-cta"><a href="#picks">See the 16 picks ↓</a><span class="hero-chip">★ 16 checked picks</span></div></div></section>
 <p class="sub">16 fragrance picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Expert-curated first</b><span>Curated from independent expert tests — we don’t test products ourselves.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Fragrance picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
 <section class="grid"><article class="card" id="product-layton">
-<img src="https://topratedpicks.cc.cd/assets/layton.webp" alt="Parfums de Marly Layton luxury perfume for men bottle — best niche men&#x27;s fragrance pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/layton.webp" alt="Parfums de Marly Layton luxury perfume for men bottle — best niche men&#x27;s fragrance pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/layton.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/layton-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Seller</span>
 <h2>Parfums de Marly Layton Eau de Parfum, 2.5 fl oz</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 585 ratings</p>
@@ -345,7 +403,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$290</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B072WCC7HB?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-flowerbomb">
-<img src="https://topratedpicks.cc.cd/assets/flowerbomb.webp" alt="Viktor &amp; Rolf Flowerbomb luxury floral perfume for women bottle among pink flowers" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/flowerbomb.webp" alt="Viktor &amp; Rolf Flowerbomb luxury floral perfume for women bottle among pink flowers" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/flowerbomb.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/flowerbomb-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Luxury Beauty</span>
 <h2>Viktor &amp; Rolf Flowerbomb Eau de Parfum, 3.4 fl oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 6,150 ratings</p>
@@ -358,7 +416,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$154.70</span> <s>$182</s><small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00BEG4QH2?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-good-girl">
-<img src="https://topratedpicks.cc.cd/assets/good-girl.webp" alt="Carolina Herrera Good Girl Eau de Parfum, 2.7 oz, for Women — best perfume for women" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/good-girl.webp" alt="Carolina Herrera Good Girl Eau de Parfum, 2.7 oz, for Women — best perfume for women" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/good-girl.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/good-girl-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Carolina Herrera Good Girl Eau de Parfum, 2.7 oz, for Women</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 8,994 ratings</p>
@@ -371,7 +429,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$164</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01IYBVIL6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-black-orchid">
-<img src="https://topratedpicks.cc.cd/assets/black-orchid.webp" alt="Tom Ford Black Orchid Eau de Parfum, 3.4 oz, for Women — Tom Ford Black Orchid review" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/black-orchid.webp" alt="Tom Ford Black Orchid Eau de Parfum, 3.4 oz, for Women — Tom Ford Black Orchid review" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/black-orchid.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/black-orchid-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Tom Ford Black Orchid Eau de Parfum, 3.4 oz, for Women</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 933 ratings</p>
@@ -384,7 +442,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00BQK5N2S?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-le-male-le-parfum">
-<img src="https://topratedpicks.cc.cd/assets/le-male-le-parfum.webp" alt="Jean Paul Gaultier Le Male Le Parfum Eau de Parfum Intense, 4.2 oz, for Men — best cologne for men" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/le-male-le-parfum.webp" alt="Jean Paul Gaultier Le Male Le Parfum Eau de Parfum Intense, 4.2 oz, for Men — best cologne for men" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/le-male-le-parfum.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="detail" src="https://topratedpicks.cc.cd/assets/le-male-le-parfum.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Jean Paul Gaultier Le Male Le Parfum Eau de Parfum Intense, 4.2 oz, for Men</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 6,929 ratings</p>
@@ -397,7 +455,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08FBQWRYC?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-versace-eros">
-<img src="https://topratedpicks.cc.cd/assets/versace-eros.webp" alt="Versace Eros Eau de Toilette, 3.4 oz, for Men — best cologne for men" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/versace-eros.webp" alt="Versace Eros Eau de Toilette, 3.4 oz, for Men — best cologne for men" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/versace-eros.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="detail" src="https://topratedpicks.cc.cd/assets/versace-eros.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested 8.5/10</span>
 <h2>Versace Eros Eau de Toilette, 3.4 oz, for Men</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 24,518 ratings</p>
@@ -410,7 +468,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00B4TR3KG?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-stronger-with-you-intensely">
-<img src="https://topratedpicks.cc.cd/assets/stronger-with-you-intensely.webp" alt="Emporio Armani Stronger With You Intensely Eau de Parfum, 3.3 oz, for Men — best winter cologne" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/stronger-with-you-intensely.webp" alt="Emporio Armani Stronger With You Intensely Eau de Parfum, 3.3 oz, for Men — best winter cologne" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/stronger-with-you-intensely.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/stronger-with-you-intensely-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Emporio Armani Stronger With You Intensely Eau de Parfum, 3.3 oz, for Men</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 2,864 ratings</p>
@@ -423,7 +481,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DBRSBNRZ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-la-vie-est-belle">
-<img src="https://topratedpicks.cc.cd/assets/la-vie-est-belle.webp" alt="Lancôme La Vie Est Belle Eau de Parfum, 1 fl oz, for Women — best perfume for women" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/la-vie-est-belle.webp" alt="Lancôme La Vie Est Belle Eau de Parfum, 1 fl oz, for Women — best perfume for women" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/la-vie-est-belle.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/la-vie-est-belle-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Lancôme La Vie Est Belle Eau de Parfum, 1 fl oz, for Women</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 27,457 ratings</p>
@@ -436,7 +494,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07NRB4NB6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-dior-sauvage-edp">
-<img src="https://topratedpicks.cc.cd/assets/dior-sauvage-edp.webp" alt="Christian Dior Sauvage Eau de Parfum, 3.4 oz, for Men — best cologne for men" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dior-sauvage-edp.webp" alt="Christian Dior Sauvage Eau de Parfum, 3.4 oz, for Men — best cologne for men" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dior-sauvage-edp.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dior-sauvage-edp-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Christian Dior Sauvage Eau de Parfum, 3.4 oz, for Men</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 29,163 ratings</p>
@@ -449,7 +507,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B079TQS99Q?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-acqua-di-gio">
-<img src="https://topratedpicks.cc.cd/assets/acqua-di-gio.webp" alt="Giorgio Armani Acqua di Gio eau de toilette 3.3 fl oz bottle — best fresh fragrance" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/acqua-di-gio.webp" alt="Giorgio Armani Acqua di Gio eau de toilette 3.3 fl oz bottle — best fresh fragrance" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/acqua-di-gio.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/acqua-di-gio-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Fresh Fragrance</span>
 <h2>Giorgio Armani Acqua di Giò Eau de Toilette, 3.3 fl oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 26,517 ratings</p>
@@ -462,7 +520,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$110.50</span> <s>$130</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B000E7YK5K?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-ysl-black-opium">
-<img src="https://topratedpicks.cc.cd/assets/ysl-black-opium.webp" alt="Yves Saint Laurent Black Opium eau de parfum 3 oz glitter bottle" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ysl-black-opium.webp" alt="Yves Saint Laurent Black Opium eau de parfum 3 oz glitter bottle" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ysl-black-opium.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ysl-black-opium-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Evening Fragrance</span>
 <h2>Yves Saint Laurent Black Opium Eau de Parfum, 3.0 oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 6,270 ratings</p>
@@ -475,7 +533,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$101.99</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00NBK5JHK?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-valentino-donna-born-in-roma">
-<img src="https://topratedpicks.cc.cd/assets/valentino-donna-born-in-roma.webp" alt="Valentino Donna Born in Roma eau de parfum pink studded bottle — trending vanilla perfume" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/valentino-donna-born-in-roma.webp" alt="Valentino Donna Born in Roma eau de parfum pink studded bottle — trending vanilla perfume" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/valentino-donna-born-in-roma.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/valentino-donna-born-in-roma-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Trending Vanilla Perfume</span>
 <h2>Valentino Donna Born in Roma Eau de Parfum, 3.4 oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 4,080 ratings</p>
@@ -488,7 +546,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$144</span> <s>$180</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07YCLHHB4?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-valentino-uomo-born-in-roma">
-<img src="https://topratedpicks.cc.cd/assets/valentino-uomo-born-in-roma.webp" alt="Valentino Uomo Born in Roma eau de toilette 3.4 oz black studded bottle" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/valentino-uomo-born-in-roma.webp" alt="Valentino Uomo Born in Roma eau de toilette 3.4 oz black studded bottle" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/valentino-uomo-born-in-roma.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/valentino-uomo-born-in-roma-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Designer EDT for Men</span>
 <h2>Valentino Uomo Born in Roma Eau de Toilette, 3.4 oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 4,521 ratings</p>
@@ -501,7 +559,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$110.40</span> <s>$138</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07YDGWWPL?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-replica-jazz-club">
-<img src="https://topratedpicks.cc.cd/assets/replica-jazz-club.webp" alt="Maison Margiela Replica Jazz Club eau de toilette 30 ml bottle with box" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/replica-jazz-club.webp" alt="Maison Margiela Replica Jazz Club eau de toilette 30 ml bottle with box" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/replica-jazz-club.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/replica-jazz-club-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Winter Gift Scent</span>
 <h2>Maison Margiela Replica Jazz Club Eau de Toilette, 1 oz / 30 ml</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,615 ratings</p>
@@ -514,7 +572,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$89</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08R2CSXH1?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-glossier-you-edp">
-<img src="https://topratedpicks.cc.cd/assets/glossier-you-edp.webp" alt="Glossier You Eau de Parfum 50 ml thumbprint bottle — cult skin scent perfume" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/glossier-you-edp.webp" alt="Glossier You Eau de Parfum 50 ml thumbprint bottle — cult skin scent perfume" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/glossier-you-edp.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/glossier-you-edp-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Cult Skin Scent</span>
 <h2>Glossier You Eau de Parfum, 1.7 fl oz / 50 ml</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 669 ratings</p>
@@ -527,7 +585,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$82</span> <small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0GFGL26JD?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-azzaro-most-wanted-parfum">
-<img src="https://topratedpicks.cc.cd/assets/azzaro-most-wanted-parfum.webp" alt="Azzaro The Most Wanted Parfum 100 ml matte black bottle — top-rated winter cologne for men" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/azzaro-most-wanted-parfum.webp" alt="Azzaro The Most Wanted Parfum 100 ml matte black bottle — top-rated winter cologne for men" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/azzaro-most-wanted-parfum.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/azzaro-most-wanted-parfum-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Winter Compliment Magnet</span>
 <h2>Azzaro The Most Wanted Parfum, 3.4 fl oz / 100 ml</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 12,022 ratings</p>
@@ -562,4 +620,13 @@ document.documentElement.classList.add('js');
   if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.06,rootMargin:'0px 0px -4% 0px'});
  els.forEach(function(e){io.observe(e)});
  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3500);})();
-</script></body></html>
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.gthumbs button'); if(!b) return;
+ var g=b.closest('.gallery'), m=g.querySelector('.gmain'), im=b.querySelector('img');
+ m.src=im.src; m.classList.toggle('detail',im.classList.contains('detail'));
+ g.querySelectorAll('.gthumbs button').forEach(function(x){x.classList.toggle('on',x===b)});
+});
+</script>
+</body></html>

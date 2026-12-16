@@ -326,13 +326,71 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
  .foot-in{grid-template-columns:1fr 1fr;padding:30px 16px 20px}
 }
 @media(max-width:420px){.hero h1{font-size:27px}.hero .whybuy{font-size:19px}.foot-in{grid-template-columns:1fr}}
+
+/* ===== compact cards + 2-image gallery (16 Dec, Salman) ===== */
+.grid{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+.card{border-radius:18px!important}
+.card .pad{padding:12px!important;gap:6px!important}
+.card h2{font-size:15.5px!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .verdict{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.card .best{font-size:13px}
+.card .pros{font-size:12.5px;line-height:1.45;padding-left:16px}
+.card .rate{font-size:13px}
+.card .badge{font-size:10.5px;padding:4px 8px}
+.card .price{font-size:18px!important}
+.card .buy{padding:10px 13px!important;font-size:13.5px}
+.gallery{position:relative;background:radial-gradient(120% 100% at 50% 0,#fff 55%,#fdf3e7 100%)}
+.gallery .gmain{width:100%;aspect-ratio:4/3;object-fit:contain;padding:10px;display:block;
+ filter:contrast(1.06) saturate(1.08);image-rendering:auto}
+.gallery .gmain.detail{object-fit:cover;padding:0;transform:scale(1.35)}
+.gthumbs{display:flex;gap:6px;padding:0 10px 10px}
+.gthumbs button{flex:0 0 52px;height:42px;padding:2px;border:2px solid #ead9c8;border-radius:10px;background:#fff;cursor:pointer;overflow:hidden}
+.gthumbs button.on{border-color:var(--accent,#d63384)}
+.gthumbs img{width:100%;height:100%;object-fit:contain;display:block;filter:contrast(1.05) saturate(1.06)}
+.gthumbs img.detail{object-fit:cover;transform:scale(1.5)}
+.avoid .gallery .gmain{aspect-ratio:4/3}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:640px){
+ .grid{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}
+ .card .pad{padding:10px!important}
+ .card h2{font-size:13.5px!important}
+ .card .verdict{font-size:12px;-webkit-line-clamp:3}
+ .card .best{display:none}
+ .card .pros{display:none}
+ .card .buyrow{flex-direction:column;align-items:stretch!important;gap:8px}
+ .card .buy{width:100%}
+ .gthumbs button{flex-basis:44px;height:36px}
+}
+
+/* ===== banner like earlier beautiful: designed font IN banner, no glass cover ===== */
+.hero::after{display:none!important}
+.hero-text{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ max-width:min(44%,520px)!important;padding:clamp(18px,3vw,38px)!important;margin:2% 0 2% 2%!important}
+.hero h1{font-family:Fraunces,Georgia,serif!important;font-style:italic;font-weight:640;
+ text-shadow:0 2px 18px rgba(255,251,247,.85),0 1px 3px rgba(255,251,247,.9)}
+.cat-fragrance .hero h1{text-shadow:0 2px 18px rgba(0,0,20,.7)}
+.hero .whybuy{font-family:Caveat,cursive!important;text-shadow:0 1px 10px rgba(255,251,247,.9)}
+.hero-eyebrow{font-family:Inter,sans-serif;letter-spacing:.24em}
+@media(max-width:700px){
+ .hero{aspect-ratio:auto!important;min-height:340px;background-position:72% center!important}
+ .hero-text{max-width:78%!important;padding:18px!important}
+ .hero h1{font-size:34px!important}
+ .hero .whybuy{font-size:24px!important}
+}
+/* home: earlier beautiful banner image with baked designed font, fully visible */
+.hero-home{background:#07332b!important}
+.hero-home img.bg{width:100%!important;height:auto!important;aspect-ratio:2000/1104;object-fit:cover;display:block}
+.hero-home .inner{position:static!important;background:linear-gradient(135deg,#07332b,#0a4a3a);padding:18px 22px 22px!important}
+.hero-home .eyebrow,.hero-home h1,.hero-home .hand{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-home .stats b{color:#fbbf24!important}
+.hero-home .stats span{color:#fff!important}
 </style></head><body class="cat-kitchen" style="--accent:#b91c1c;--tint:#fff4ec">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a class="" href="beauty.html">Beauty</a><a class="" href="tech.html">Tech</a><a class="on" href="kitchen.html">Kitchen</a><a class="" href="fitness.html">Fitness</a><a class="" href="smarthome.html">Smart Home</a><a class="" href="fragrance.html">Fragrance</a><a class="" href="home.html">Home & Health</a><a class="" href="christmas.html">Christmas</a><a href="dont-buy.html" style="color:#b91c1c">✕ Don't Buy</a></nav></div></header>
 <main class="wrap">
 <section class="hero" style="background-image:url('assets/banner-kitchen-bg.webp')" aria-label="KITCHEN banner"><div class="hero-text" style="color:#b91c1c"><div class="hero-eyebrow">KITCHEN · TOP RATED PICKS</div><h1>Kitchen finds<br>worth every penny</h1><div class="whybuy"><span>why buy these?</span><ul><li>expert-curated, not just hyped</li><li>real buyer ratings checked</li><li>tools cooks reach for daily</li></ul></div><div class="hero-cta"><a href="#picks">See the 20 picks ↓</a><span class="hero-chip">★ 20 checked picks</span></div></div></section>
 <p class="sub">20 kitchen picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Expert-curated first</b><span>Curated from independent expert tests — we don’t test products ourselves.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Kitchen picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
 <section class="grid"><article class="card" id="product-kitchenaid-artisan">
-<img src="https://topratedpicks.cc.cd/assets/kitchenaid-artisan.webp" alt="KitchenAid Artisan Series 5 quart tilt-head stand mixer best stand mixer pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/kitchenaid-artisan.webp" alt="KitchenAid Artisan Series 5 quart tilt-head stand mixer best stand mixer pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/kitchenaid-artisan.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/kitchenaid-artisan-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wirecutter Top Pick</span>
 <h2>KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer KSM150PS</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 30,686 ratings</p>
@@ -345,7 +403,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$349.95</span> <s>$499.99</s><small>Checked 26 Nov 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00005UP2P?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-le-creuset">
-<img src="https://topratedpicks.cc.cd/assets/le-creuset-dutch-oven.webp" alt="Le Creuset Signature 5.5 quart cerise red enameled cast iron Dutch oven" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/le-creuset-dutch-oven.webp" alt="Le Creuset Signature 5.5 quart cerise red enameled cast iron Dutch oven" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/le-creuset-dutch-oven.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/le-creuset-dutch-oven-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">ATK Winner</span>
 <h2>Le Creuset Signature Enameled Cast Iron Round Dutch Oven, 5.5 Qt, Cerise</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 3,033 ratings</p>
@@ -358,7 +416,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$311.88</span> <s>$454.95</s><small>Checked 16 Nov 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00VA5HG0Q?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-breville-oven">
-<img src="https://topratedpicks.cc.cd/assets/breville-smart-oven.webp" alt="Breville Smart Oven Air Fryer Pro BOV900 best countertop oven air fryer" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/breville-smart-oven.webp" alt="Breville Smart Oven Air Fryer Pro BOV900 best countertop oven air fryer" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/breville-smart-oven.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/breville-smart-oven-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Expert-Curated</span>
 <h2>Breville Smart Oven Air Fryer Pro BOV900BSS, Brushed Stainless Steel</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 13,000+ ratings</p>
@@ -371,7 +429,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$399.95</span> <small>Checked 5 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01N5UPTZS?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-all-clad-d5">
-<img src="https://topratedpicks.cc.cd/assets/all-clad-d5.webp" alt="All-Clad D5 Brushed 5-Ply Stainless Steel 10-Piece Cookware Set — best stainless steel cookware set" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/all-clad-d5.webp" alt="All-Clad D5 Brushed 5-Ply Stainless Steel 10-Piece Cookware Set — best stainless steel cookware set" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/all-clad-d5.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/all-clad-d5-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">GH Kitchen Lab Pick</span>
 <h2>All-Clad D5 Brushed 5-Ply Stainless Steel 10-Piece Cookware Set</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,383 ratings</p>
@@ -384,7 +442,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$999.95</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B006ZNCMBQ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-vitamix-a3500">
-<img src="https://topratedpicks.cc.cd/assets/vitamix-a3500.webp" alt="Vitamix A3500 Ascent Series Blender — best blender" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/vitamix-a3500.webp" alt="Vitamix A3500 Ascent Series Blender — best blender" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/vitamix-a3500.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/vitamix-a3500-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tested by RTINGS</span>
 <h2>Vitamix A3500 Ascent Series Blender</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 3,300 ratings</p>
@@ -397,7 +455,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$399</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08CF573X5?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-coway-airmega-400">
-<img src="https://topratedpicks.cc.cd/assets/coway-airmega-400.webp" alt="Coway Airmega 400 Air Purifier, White — best air purifier large room" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/coway-airmega-400.webp" alt="Coway Airmega 400 Air Purifier, White — best air purifier large room" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/coway-airmega-400.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/coway-airmega-400-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">RTINGS Tested</span>
 <h2>Coway Airmega 400 Air Purifier, White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,210 ratings</p>
@@ -410,7 +468,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$633.69</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01C9RIACG?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-traeger-ironwood-650">
-<img src="https://topratedpicks.cc.cd/assets/traeger-ironwood-650.webp" alt="Traeger Ironwood 650 Wood Pellet Grill — best pellet grill" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/traeger-ironwood-650.webp" alt="Traeger Ironwood 650 Wood Pellet Grill — best pellet grill" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/traeger-ironwood-650.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/traeger-ironwood-650-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Tested</span>
 <h2>Traeger Ironwood 650 Wood Pellet Grill</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 1,153 ratings</p>
@@ -423,7 +481,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$999</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0822BKLR4?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-anova-precision-cooker-pro">
-<img src="https://topratedpicks.cc.cd/assets/anova-precision-cooker-pro.webp" alt="Anova Precision Cooker Pro Sous Vide, 1200W — best sous vide machine" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/anova-precision-cooker-pro.webp" alt="Anova Precision Cooker Pro Sous Vide, 1200W — best sous vide machine" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/anova-precision-cooker-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/anova-precision-cooker-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Overall Tested</span>
 <h2>Anova Precision Cooker Pro Sous Vide, 1200W</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 2,489 ratings</p>
@@ -436,7 +494,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$199</span> <s>$399</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07QFC6LN6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-gozney-roccbox">
-<img src="https://topratedpicks.cc.cd/assets/gozney-roccbox.webp" alt="Gozney Roccbox Outdoor Pizza Oven, Black (Gas &amp; Wood) — best pizza oven" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/gozney-roccbox.webp" alt="Gozney Roccbox Outdoor Pizza Oven, Black (Gas &amp; Wood) — best pizza oven" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/gozney-roccbox.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/gozney-roccbox-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">TechGearLab 84/100</span>
 <h2>Gozney Roccbox Outdoor Pizza Oven, Black (Gas &amp; Wood)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 1,905 ratings</p>
@@ -449,7 +507,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$399</span> <s>$499.99</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D6PQJ2PF?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-solo-stove-pi-prime">
-<img src="https://topratedpicks.cc.cd/assets/solo-stove-pi-prime.webp" alt="Solo Stove Pi Prime Pizza Oven, Gas, Stainless Steel — best value pizza oven" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/solo-stove-pi-prime.webp" alt="Solo Stove Pi Prime Pizza Oven, Gas, Stainless Steel — best value pizza oven" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/solo-stove-pi-prime.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/solo-stove-pi-prime-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">TechGearLab 92/100</span>
 <h2>Solo Stove Pi Prime Pizza Oven, Gas, Stainless Steel</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 241 ratings</p>
@@ -462,7 +520,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$299.99</span> <s>$399.99</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CG2MB8YB?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-cuisinart-dfp14">
-<img src="https://topratedpicks.cc.cd/assets/cuisinart-dfp14.webp" alt="Cuisinart Custom 14-Cup Food Processor (DFP-14BCNY) — best food processor" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/cuisinart-dfp14.webp" alt="Cuisinart Custom 14-Cup Food Processor (DFP-14BCNY) — best food processor" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/cuisinart-dfp14.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/cuisinart-dfp14-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">America&#x27;s Test Kitchen Winner</span>
 <h2>Cuisinart Custom 14-Cup Food Processor (DFP-14BCNY)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 15,262 ratings</p>
@@ -475,7 +533,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$246.99</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01AXM4WV2?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-breville-barista-express">
-<img src="https://topratedpicks.cc.cd/assets/breville-barista-express.webp" alt="Breville Barista Express Espresso Machine (BES870XL) — best espresso machine" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/breville-barista-express.webp" alt="Breville Barista Express Espresso Machine (BES870XL) — best espresso machine" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/breville-barista-express.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="detail" src="https://topratedpicks.cc.cd/assets/breville-barista-express.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">6-Week Hands-On Test</span>
 <h2>Breville Barista Express Espresso Machine (BES870XL)</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.4</b> · 27,942 ratings</p>
@@ -488,7 +546,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$549.95</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00CH9QWOU?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-zojirushi-ns-zcc10">
-<img src="https://topratedpicks.cc.cd/assets/zojirushi-ns-zcc10.webp" alt="Zojirushi Neuro Fuzzy NS-ZCC10 rice cooker in White — Wirecutter top pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/zojirushi-ns-zcc10.webp" alt="Zojirushi Neuro Fuzzy NS-ZCC10 rice cooker in White — Wirecutter top pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/zojirushi-ns-zcc10.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/zojirushi-ns-zcc10-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Rice Cooker</span>
 <h2>Zojirushi Neuro Fuzzy Rice Cooker &amp; Warmer NS-ZCC10, 5.5-Cup, White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 12,000+ ratings</p>
@@ -501,7 +559,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$209.99</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B000A7NN4I?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-instant-pot-pro">
-<img src="https://topratedpicks.cc.cd/assets/instant-pot-pro.webp" alt="Instant Pot Pro 6-quart pressure cooker in Black — Serious Eats best pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/instant-pot-pro.webp" alt="Instant Pot Pro 6-quart pressure cooker in Black — Serious Eats best pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/instant-pot-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/instant-pot-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Pressure Cooker</span>
 <h2>Instant Pot Pro 6-Quart 10-in-1 Multi-Use Pressure Cooker, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 14,181 ratings</p>
@@ -514,7 +572,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$169.99</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08PQ2KWHS?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-staub-cocotte">
-<img src="https://topratedpicks.cc.cd/assets/staub-cocotte.webp" alt="Staub 5.5-quart cast iron cocotte in White Truffle — best Dutch oven pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/staub-cocotte.webp" alt="Staub 5.5-quart cast iron cocotte in White Truffle — best Dutch oven pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/staub-cocotte.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/staub-cocotte-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Dutch Oven</span>
 <h2>Staub Cast Iron Round Cocotte 5.5-Qt, White Truffle</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,647 ratings</p>
@@ -527,7 +585,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$306.15</span> <s>$499.95</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07XFGTF9C?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-ninja-slushi-fs301">
-<img src="https://topratedpicks.cc.cd/assets/ninja-slushi-fs301.webp" alt="Ninja SLUSHi FS301 professional frozen drink maker in black — Mashable 4.6/5 viral pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ninja-slushi-fs301.webp" alt="Ninja SLUSHi FS301 professional frozen drink maker in black — Mashable 4.6/5 viral pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ninja-slushi-fs301.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ninja-slushi-fs301-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Viral Frozen Drink Maker</span>
 <h2>Ninja SLUSHi Professional Frozen Drink Maker FS301, 88 oz, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 4,946 ratings</p>
@@ -540,7 +598,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$249.99</span> <s>$349.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D2LZYQ2M?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-cosori-turboblaze">
-<img src="https://topratedpicks.cc.cd/assets/cosori-turboblaze.webp" alt="COSORI TurboBlaze 6-quart air fryer in Dark Gray — independently tested by RTINGS pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/cosori-turboblaze.webp" alt="COSORI TurboBlaze 6-quart air fryer in Dark Gray — independently tested by RTINGS pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/cosori-turboblaze.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/cosori-turboblaze-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Air Fryer</span>
 <h2>COSORI TurboBlaze 6-Quart Air Fryer, Dark Gray (CAF-DC601-KUS)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 18,848 ratings</p>
@@ -553,7 +611,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$89.98</span> <s>$119.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0C33CHG99?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-breville-smart-grinder-pro">
-<img src="https://topratedpicks.cc.cd/assets/breville-smart-grinder-pro.webp" alt="Breville Smart Grinder Pro BCG820 in brushed stainless steel with bean hopper — TechGearLab top pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/breville-smart-grinder-pro.webp" alt="Breville Smart Grinder Pro BCG820 in brushed stainless steel with bean hopper — TechGearLab top pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/breville-smart-grinder-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/breville-smart-grinder-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Coffee Grinder</span>
 <h2>Breville Smart Grinder Pro BCG820BSS, Brushed Stainless Steel</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 7,064 ratings</p>
@@ -566,7 +624,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$159.95</span> <s>$199.95</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00OXGXW8O?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-ooni-koda-16">
-<img src="https://topratedpicks.cc.cd/assets/ooni-koda-16.webp" alt="Ooni Koda 16 gas pizza oven with flames over the stone deck — Wirecutter best overall pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ooni-koda-16.webp" alt="Ooni Koda 16 gas pizza oven with flames over the stone deck — Wirecutter best overall pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ooni-koda-16.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ooni-koda-16-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Pizza Oven</span>
 <h2>Ooni Koda 16 Gas Powered Pizza Oven, Propane, 16-inch</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,062 ratings</p>
@@ -579,7 +637,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$499</span> <s>$649</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B085LGV57D?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-ninja-creami-nc301">
-<img src="https://topratedpicks.cc.cd/assets/ninja-creami-nc301.webp" alt="Ninja CREAMi NC301 7-in-1 ice cream maker in cloud silver with pink pint — Food Network tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ninja-creami-nc301.webp" alt="Ninja CREAMi NC301 7-in-1 ice cream maker in cloud silver with pink pint — Food Network tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ninja-creami-nc301.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ninja-creami-nc301-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Viral Ice Cream Maker</span>
 <h2>Ninja CREAMi 7-in-1 Ice Cream Maker NC301, 2 Pints, Cloud Silver</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 16,117 ratings</p>
@@ -614,4 +672,13 @@ document.documentElement.classList.add('js');
   if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.06,rootMargin:'0px 0px -4% 0px'});
  els.forEach(function(e){io.observe(e)});
  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3500);})();
-</script></body></html>
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.gthumbs button'); if(!b) return;
+ var g=b.closest('.gallery'), m=g.querySelector('.gmain'), im=b.querySelector('img');
+ m.src=im.src; m.classList.toggle('detail',im.classList.contains('detail'));
+ g.querySelectorAll('.gthumbs button').forEach(function(x){x.classList.toggle('on',x===b)});
+});
+</script>
+</body></html>

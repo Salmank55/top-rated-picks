@@ -111,6 +111,65 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 }
 @media(max-width:420px){.hero h1{font-size:27px}.hero .whybuy{font-size:19px}.foot-in{grid-template-columns:1fr}}
 @media(max-width:700px){.hero{padding:22px 18px;border-radius:24px}.hero h1{font-size:36px}.hero p{font-size:15.5px}.hand{font-size:26px}}
+
+/* ===== compact cards + 2-image gallery (16 Dec, Salman) ===== */
+.grid{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+.card{border-radius:18px!important}
+.card .pad{padding:12px!important;gap:6px!important}
+.card h2{font-size:15.5px!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .verdict{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.card .best{font-size:13px}
+.card .pros{font-size:12.5px;line-height:1.45;padding-left:16px}
+.card .rate{font-size:13px}
+.card .badge{font-size:10.5px;padding:4px 8px}
+.card .price{font-size:18px!important}
+.card .buy{padding:10px 13px!important;font-size:13.5px}
+.gallery{position:relative;background:radial-gradient(120% 100% at 50% 0,#fff 55%,#fdf3e7 100%)}
+.gallery .gmain{width:100%;aspect-ratio:4/3;object-fit:contain;padding:10px;display:block;
+ filter:contrast(1.06) saturate(1.08);image-rendering:auto}
+.gallery .gmain.detail{object-fit:cover;padding:0;transform:scale(1.35)}
+.gthumbs{display:flex;gap:6px;padding:0 10px 10px}
+.gthumbs button{flex:0 0 52px;height:42px;padding:2px;border:2px solid #ead9c8;border-radius:10px;background:#fff;cursor:pointer;overflow:hidden}
+.gthumbs button.on{border-color:var(--accent,#d63384)}
+.gthumbs img{width:100%;height:100%;object-fit:contain;display:block;filter:contrast(1.05) saturate(1.06)}
+.gthumbs img.detail{object-fit:cover;transform:scale(1.5)}
+.avoid .gallery .gmain{aspect-ratio:4/3}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:640px){
+ .grid{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}
+ .card .pad{padding:10px!important}
+ .card h2{font-size:13.5px!important}
+ .card .verdict{font-size:12px;-webkit-line-clamp:3}
+ .card .best{display:none}
+ .card .pros{display:none}
+ .card .buyrow{flex-direction:column;align-items:stretch!important;gap:8px}
+ .card .buy{width:100%}
+ .gthumbs button{flex-basis:44px;height:36px}
+}
+.avoid .media{padding:8px!important}.avoid .media img{aspect-ratio:4/3!important;max-width:100%!important;filter:grayscale(.25) contrast(1.05)}.avoid .body{padding:12px!important}.avoid h3{font-size:15px!important}
+
+/* ===== banner like earlier beautiful: designed font IN banner, no glass cover ===== */
+.hero::after{display:none!important}
+.hero-text{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ max-width:min(44%,520px)!important;padding:clamp(18px,3vw,38px)!important;margin:2% 0 2% 2%!important}
+.hero h1{font-family:Fraunces,Georgia,serif!important;font-style:italic;font-weight:640;
+ text-shadow:0 2px 18px rgba(255,251,247,.85),0 1px 3px rgba(255,251,247,.9)}
+.cat-fragrance .hero h1{text-shadow:0 2px 18px rgba(0,0,20,.7)}
+.hero .whybuy{font-family:Caveat,cursive!important;text-shadow:0 1px 10px rgba(255,251,247,.9)}
+.hero-eyebrow{font-family:Inter,sans-serif;letter-spacing:.24em}
+@media(max-width:700px){
+ .hero{aspect-ratio:auto!important;min-height:340px;background-position:72% center!important}
+ .hero-text{max-width:78%!important;padding:18px!important}
+ .hero h1{font-size:34px!important}
+ .hero .whybuy{font-size:24px!important}
+}
+/* home: earlier beautiful banner image with baked designed font, fully visible */
+.hero-home{background:#07332b!important}
+.hero-home img.bg{width:100%!important;height:auto!important;aspect-ratio:2000/1104;object-fit:cover;display:block}
+.hero-home .inner{position:static!important;background:linear-gradient(135deg,#07332b,#0a4a3a);padding:18px 22px 22px!important}
+.hero-home .eyebrow,.hero-home h1,.hero-home .hand{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-home .stats b{color:#fbbf24!important}
+.hero-home .stats span{color:#fff!important}
 </style></head><body style="--accent:#991b1b;--tint:#fff1f2">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a href="beauty.html">Beauty</a><a href="tech.html">Tech</a><a href="kitchen.html">Kitchen</a><a href="fitness.html">Fitness</a><a href="smarthome.html">Smart Home</a><a href="fragrance.html">Fragrance</a><a href="home.html">Home & Health</a><a href="christmas.html">Christmas</a><a class="on" href="dont-buy.html">✕ Don't Buy</a></nav></div></header>
 <main class="wrap"><section class="hero"><div class="hand">save your money — skip these!</div><h1>✕ Don't Buy</h1>
@@ -289,4 +348,13 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <script>let shown=6;const cards=[...document.querySelectorAll('.avoid')];const btn=document.getElementById('seeMore');
 function upd(){document.getElementById('left').textContent='('+(cards.length-shown)+' more)';if(shown>=cards.length)btn.style.display='none';}
 btn.onclick=()=>{cards.slice(shown,shown+6).forEach(c=>c.classList.remove('hidden-card'));shown=Math.min(cards.length,shown+6);upd();};upd();</script>
+
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.gthumbs button'); if(!b) return;
+ var g=b.closest('.gallery'), m=g.querySelector('.gmain'), im=b.querySelector('img');
+ m.src=im.src; m.classList.toggle('detail',im.classList.contains('detail'));
+ g.querySelectorAll('.gthumbs button').forEach(function(x){x.classList.toggle('on',x===b)});
+});
+</script>
 </body></html>

@@ -326,13 +326,71 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
  .foot-in{grid-template-columns:1fr 1fr;padding:30px 16px 20px}
 }
 @media(max-width:420px){.hero h1{font-size:27px}.hero .whybuy{font-size:19px}.foot-in{grid-template-columns:1fr}}
+
+/* ===== compact cards + 2-image gallery (16 Dec, Salman) ===== */
+.grid{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+.card{border-radius:18px!important}
+.card .pad{padding:12px!important;gap:6px!important}
+.card h2{font-size:15.5px!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .verdict{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.card .best{font-size:13px}
+.card .pros{font-size:12.5px;line-height:1.45;padding-left:16px}
+.card .rate{font-size:13px}
+.card .badge{font-size:10.5px;padding:4px 8px}
+.card .price{font-size:18px!important}
+.card .buy{padding:10px 13px!important;font-size:13.5px}
+.gallery{position:relative;background:radial-gradient(120% 100% at 50% 0,#fff 55%,#fdf3e7 100%)}
+.gallery .gmain{width:100%;aspect-ratio:4/3;object-fit:contain;padding:10px;display:block;
+ filter:contrast(1.06) saturate(1.08);image-rendering:auto}
+.gallery .gmain.detail{object-fit:cover;padding:0;transform:scale(1.35)}
+.gthumbs{display:flex;gap:6px;padding:0 10px 10px}
+.gthumbs button{flex:0 0 52px;height:42px;padding:2px;border:2px solid #ead9c8;border-radius:10px;background:#fff;cursor:pointer;overflow:hidden}
+.gthumbs button.on{border-color:var(--accent,#d63384)}
+.gthumbs img{width:100%;height:100%;object-fit:contain;display:block;filter:contrast(1.05) saturate(1.06)}
+.gthumbs img.detail{object-fit:cover;transform:scale(1.5)}
+.avoid .gallery .gmain{aspect-ratio:4/3}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:640px){
+ .grid{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}
+ .card .pad{padding:10px!important}
+ .card h2{font-size:13.5px!important}
+ .card .verdict{font-size:12px;-webkit-line-clamp:3}
+ .card .best{display:none}
+ .card .pros{display:none}
+ .card .buyrow{flex-direction:column;align-items:stretch!important;gap:8px}
+ .card .buy{width:100%}
+ .gthumbs button{flex-basis:44px;height:36px}
+}
+
+/* ===== banner like earlier beautiful: designed font IN banner, no glass cover ===== */
+.hero::after{display:none!important}
+.hero-text{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ max-width:min(44%,520px)!important;padding:clamp(18px,3vw,38px)!important;margin:2% 0 2% 2%!important}
+.hero h1{font-family:Fraunces,Georgia,serif!important;font-style:italic;font-weight:640;
+ text-shadow:0 2px 18px rgba(255,251,247,.85),0 1px 3px rgba(255,251,247,.9)}
+.cat-fragrance .hero h1{text-shadow:0 2px 18px rgba(0,0,20,.7)}
+.hero .whybuy{font-family:Caveat,cursive!important;text-shadow:0 1px 10px rgba(255,251,247,.9)}
+.hero-eyebrow{font-family:Inter,sans-serif;letter-spacing:.24em}
+@media(max-width:700px){
+ .hero{aspect-ratio:auto!important;min-height:340px;background-position:72% center!important}
+ .hero-text{max-width:78%!important;padding:18px!important}
+ .hero h1{font-size:34px!important}
+ .hero .whybuy{font-size:24px!important}
+}
+/* home: earlier beautiful banner image with baked designed font, fully visible */
+.hero-home{background:#07332b!important}
+.hero-home img.bg{width:100%!important;height:auto!important;aspect-ratio:2000/1104;object-fit:cover;display:block}
+.hero-home .inner{position:static!important;background:linear-gradient(135deg,#07332b,#0a4a3a);padding:18px 22px 22px!important}
+.hero-home .eyebrow,.hero-home h1,.hero-home .hand{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-home .stats b{color:#fbbf24!important}
+.hero-home .stats span{color:#fff!important}
 </style></head><body class="cat-beauty" style="--accent:#b3124f;--tint:#fff0f5">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a class="on" href="beauty.html">Beauty</a><a class="" href="tech.html">Tech</a><a class="" href="kitchen.html">Kitchen</a><a class="" href="fitness.html">Fitness</a><a class="" href="smarthome.html">Smart Home</a><a class="" href="fragrance.html">Fragrance</a><a class="" href="home.html">Home & Health</a><a class="" href="christmas.html">Christmas</a><a href="dont-buy.html" style="color:#b91c1c">✕ Don't Buy</a></nav></div></header>
 <main class="wrap">
 <section class="hero" style="background-image:url('assets/banner-beauty-bg.webp')" aria-label="BEAUTY banner"><div class="hero-text" style="color:#b3124f"><div class="hero-eyebrow">BEAUTY · TOP RATED PICKS</div><h1>Beauty finds<br>worth every penny</h1><div class="whybuy"><span>why buy these?</span><ul><li>expert-curated, not just hyped</li><li>real buyer ratings checked</li><li>glow-up tools people repurchase</li></ul></div><div class="hero-cta"><a href="#picks">See the 12 picks ↓</a><span class="hero-chip">★ 12 checked picks</span></div></div></section>
 <p class="sub">12 beauty picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Expert-curated first</b><span>Curated from independent expert tests — we don’t test products ourselves.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Beauty picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
 <section class="grid"><article class="card" id="product-medicube">
-<img src="https://topratedpicks.cc.cd/assets/medicube-booster-pro.webp" alt="Medicube Age-R Booster Pro black 6-in-1 Korean skin care device" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/medicube-booster-pro.webp" alt="Medicube Age-R Booster Pro black 6-in-1 Korean skin care device" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/medicube-booster-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/medicube-booster-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Editor Tested</span>
 <h2>Medicube Age-R Booster Pro 6-in-1 Skin Care Device, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.4</b> · 3,800+ ratings</p>
@@ -345,7 +403,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CWK6YQ7V?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-shark-flexstyle">
-<img src="https://topratedpicks.cc.cd/assets/shark-flexstyle.webp" alt="Shark FlexStyle air styling and drying system best Dyson Airwrap alternative" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/shark-flexstyle.webp" alt="Shark FlexStyle air styling and drying system best Dyson Airwrap alternative" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/shark-flexstyle.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/shark-flexstyle-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">GH Beauty Lab Pick</span>
 <h2>Shark FlexStyle Air Styling &amp; Drying System HD457CR, Black Cherry</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 577 ratings</p>
@@ -358,7 +416,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$269.99</span> <s>$385</s><small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0FDT1WVVK?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-estee-lauder-anr">
-<img src="https://topratedpicks.cc.cd/assets/estee-lauder-anr.webp" alt="Estée Lauder Advanced Night Repair Serum, 1.7 fl oz — best night serum" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/estee-lauder-anr.webp" alt="Estée Lauder Advanced Night Repair Serum, 1.7 fl oz — best night serum" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/estee-lauder-anr.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/estee-lauder-anr-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Editor Tested</span>
 <h2>Estée Lauder Advanced Night Repair Serum, 1.7 fl oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 7,348 ratings</p>
@@ -371,7 +429,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$135</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08DHQCGH9?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-tatcha-dewy-cream">
-<img src="https://topratedpicks.cc.cd/assets/tatcha-dewy-cream.webp" alt="TATCHA The Dewy Skin Cream, Jumbo 75 ml — best moisturizer dry skin" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/tatcha-dewy-cream.webp" alt="TATCHA The Dewy Skin Cream, Jumbo 75 ml — best moisturizer dry skin" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/tatcha-dewy-cream.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/tatcha-dewy-cream-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">4-Week Hands-On Test</span>
 <h2>TATCHA The Dewy Skin Cream, Jumbo 75 ml</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 5,853 ratings</p>
@@ -384,7 +442,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$93</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F9BGBHFB?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-lancome-genifique">
-<img src="https://topratedpicks.cc.cd/assets/lancome-genifique.webp" alt="Lancôme Advanced Génifique Radiance Serum, 1 fl oz — best radiance serum" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/lancome-genifique.webp" alt="Lancôme Advanced Génifique Radiance Serum, 1 fl oz — best radiance serum" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/lancome-genifique.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/lancome-genifique-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Allure Best of Beauty</span>
 <h2>Lancôme Advanced Génifique Radiance Serum, 1 fl oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 3,486 ratings</p>
@@ -396,7 +454,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$89</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00X08OERO?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-kiehls-ultra-facial">
-<img src="https://topratedpicks.cc.cd/assets/kiehls-ultra-facial.webp" alt="Kiehl&#x27;s Ultra Facial Cream with 4.5% Squalane, 4.2 oz — best face cream dry skin" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/kiehls-ultra-facial.webp" alt="Kiehl&#x27;s Ultra Facial Cream with 4.5% Squalane, 4.2 oz — best face cream dry skin" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/kiehls-ultra-facial.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/kiehls-ultra-facial-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">10-Month Hands-On Test</span>
 <h2>Kiehl&#x27;s Ultra Facial Cream with 4.5% Squalane, 4.2 oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 8,486 ratings</p>
@@ -409,7 +467,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$54.60</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BJCVRT8K?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-ulike-air-10">
-<img src="https://topratedpicks.cc.cd/assets/ulike-air-10.webp" alt="Ulike Air 10 IPL Hair Removal Device, Deluxe — best IPL hair removal device" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ulike-air-10.webp" alt="Ulike Air 10 IPL Hair Removal Device, Deluxe — best IPL hair removal device" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ulike-air-10.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ulike-air-10-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Editor&#x27;s Choice</span>
 <h2>Ulike Air 10 IPL Hair Removal Device, Deluxe</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 300 ratings</p>
@@ -422,7 +480,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$319</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0G39WBP1S?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-oralb-io10">
-<img src="https://topratedpicks.cc.cd/assets/oralb-io10.webp" alt="Oral-B iO Series 10 Electric Toothbrush, Stardust White — best electric toothbrush" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/oralb-io10.webp" alt="Oral-B iO Series 10 Electric Toothbrush, Stardust White — best electric toothbrush" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/oralb-io10.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/oralb-io10-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Hands-On Reviewed</span>
 <h2>Oral-B iO Series 10 Electric Toothbrush, Stardust White</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 225 ratings</p>
@@ -435,7 +493,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$369</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0C2S65831?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-elemis-marine-cream">
-<img src="https://topratedpicks.cc.cd/assets/elemis-marine-cream.webp" alt="ELEMIS Pro-Collagen Marine Cream SPF 30 50 ml jar — Vogue tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/elemis-marine-cream.webp" alt="ELEMIS Pro-Collagen Marine Cream SPF 30 50 ml jar — Vogue tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/elemis-marine-cream.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/elemis-marine-cream-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Moisturiser with SPF</span>
 <h2>ELEMIS Pro-Collagen Marine Cream SPF 30, 50 ml</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,231 ratings</p>
@@ -448,7 +506,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$97.50</span> <s>$150</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07BMBQG73?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-oribe-gold-lust-hair-oil">
-<img src="https://topratedpicks.cc.cd/assets/oribe-gold-lust-hair-oil.webp" alt="Oribe Gold Lust Nourishing Hair Oil 100 ml — Allure Best Overall hair oil 2026" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/oribe-gold-lust-hair-oil.webp" alt="Oribe Gold Lust Nourishing Hair Oil 100 ml — Allure Best Overall hair oil 2026" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/oribe-gold-lust-hair-oil.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/oribe-gold-lust-hair-oil-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Allure Best Hair Oil</span>
 <h2>Oribe Gold Lust Nourishing Hair Oil, 3.4 oz / 100 ml</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 3,258 ratings</p>
@@ -461,7 +519,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$59</span> <small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00BH3INN0?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-dr-dennis-gross-alpha-beta-peel">
-<img src="https://topratedpicks.cc.cd/assets/dr-dennis-gross-alpha-beta-peel.webp" alt="Dr. Dennis Gross Alpha Beta Universal Daily Peel 30 treatments — Allure Best Overall exfoliating pads" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dr-dennis-gross-alpha-beta-peel.webp" alt="Dr. Dennis Gross Alpha Beta Universal Daily Peel 30 treatments — Allure Best Overall exfoliating pads" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dr-dennis-gross-alpha-beta-peel.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dr-dennis-gross-alpha-beta-peel-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Iconic Two-Step Peel</span>
 <h2>Dr. Dennis Gross Alpha Beta Universal Daily Peel, 30 Treatments</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 3,901 ratings</p>
@@ -474,7 +532,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$94</span> <small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00EFYG5VU?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-dyson-airwrap-id">
-<img src="https://topratedpicks.cc.cd/assets/dyson-airwrap-id.webp" alt="Dyson Airwrap i.d. multi-styler with attachments — Tom&#x27;s Guide Editor&#x27;s Choice pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dyson-airwrap-id.webp" alt="Dyson Airwrap i.d. multi-styler with attachments — Tom&#x27;s Guide Editor&#x27;s Choice pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dyson-airwrap-id.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dyson-airwrap-id-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Hair Multi-Styler</span>
 <h2>Dyson Airwrap i.d. Multi-Styler, 6-in-1 Dryer and Curler, Straight+Wavy, Plum/Copper</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 23 ratings</p>
@@ -509,4 +567,13 @@ document.documentElement.classList.add('js');
   if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.06,rootMargin:'0px 0px -4% 0px'});
  els.forEach(function(e){io.observe(e)});
  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3500);})();
-</script></body></html>
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.gthumbs button'); if(!b) return;
+ var g=b.closest('.gallery'), m=g.querySelector('.gmain'), im=b.querySelector('img');
+ m.src=im.src; m.classList.toggle('detail',im.classList.contains('detail'));
+ g.querySelectorAll('.gthumbs button').forEach(function(x){x.classList.toggle('on',x===b)});
+});
+</script>
+</body></html>

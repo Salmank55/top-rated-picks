@@ -326,13 +326,71 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
  .foot-in{grid-template-columns:1fr 1fr;padding:30px 16px 20px}
 }
 @media(max-width:420px){.hero h1{font-size:27px}.hero .whybuy{font-size:19px}.foot-in{grid-template-columns:1fr}}
+
+/* ===== compact cards + 2-image gallery (16 Dec, Salman) ===== */
+.grid{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+.card{border-radius:18px!important}
+.card .pad{padding:12px!important;gap:6px!important}
+.card h2{font-size:15.5px!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .verdict{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.card .best{font-size:13px}
+.card .pros{font-size:12.5px;line-height:1.45;padding-left:16px}
+.card .rate{font-size:13px}
+.card .badge{font-size:10.5px;padding:4px 8px}
+.card .price{font-size:18px!important}
+.card .buy{padding:10px 13px!important;font-size:13.5px}
+.gallery{position:relative;background:radial-gradient(120% 100% at 50% 0,#fff 55%,#fdf3e7 100%)}
+.gallery .gmain{width:100%;aspect-ratio:4/3;object-fit:contain;padding:10px;display:block;
+ filter:contrast(1.06) saturate(1.08);image-rendering:auto}
+.gallery .gmain.detail{object-fit:cover;padding:0;transform:scale(1.35)}
+.gthumbs{display:flex;gap:6px;padding:0 10px 10px}
+.gthumbs button{flex:0 0 52px;height:42px;padding:2px;border:2px solid #ead9c8;border-radius:10px;background:#fff;cursor:pointer;overflow:hidden}
+.gthumbs button.on{border-color:var(--accent,#d63384)}
+.gthumbs img{width:100%;height:100%;object-fit:contain;display:block;filter:contrast(1.05) saturate(1.06)}
+.gthumbs img.detail{object-fit:cover;transform:scale(1.5)}
+.avoid .gallery .gmain{aspect-ratio:4/3}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:640px){
+ .grid{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}
+ .card .pad{padding:10px!important}
+ .card h2{font-size:13.5px!important}
+ .card .verdict{font-size:12px;-webkit-line-clamp:3}
+ .card .best{display:none}
+ .card .pros{display:none}
+ .card .buyrow{flex-direction:column;align-items:stretch!important;gap:8px}
+ .card .buy{width:100%}
+ .gthumbs button{flex-basis:44px;height:36px}
+}
+
+/* ===== banner like earlier beautiful: designed font IN banner, no glass cover ===== */
+.hero::after{display:none!important}
+.hero-text{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ max-width:min(44%,520px)!important;padding:clamp(18px,3vw,38px)!important;margin:2% 0 2% 2%!important}
+.hero h1{font-family:Fraunces,Georgia,serif!important;font-style:italic;font-weight:640;
+ text-shadow:0 2px 18px rgba(255,251,247,.85),0 1px 3px rgba(255,251,247,.9)}
+.cat-fragrance .hero h1{text-shadow:0 2px 18px rgba(0,0,20,.7)}
+.hero .whybuy{font-family:Caveat,cursive!important;text-shadow:0 1px 10px rgba(255,251,247,.9)}
+.hero-eyebrow{font-family:Inter,sans-serif;letter-spacing:.24em}
+@media(max-width:700px){
+ .hero{aspect-ratio:auto!important;min-height:340px;background-position:72% center!important}
+ .hero-text{max-width:78%!important;padding:18px!important}
+ .hero h1{font-size:34px!important}
+ .hero .whybuy{font-size:24px!important}
+}
+/* home: earlier beautiful banner image with baked designed font, fully visible */
+.hero-home{background:#07332b!important}
+.hero-home img.bg{width:100%!important;height:auto!important;aspect-ratio:2000/1104;object-fit:cover;display:block}
+.hero-home .inner{position:static!important;background:linear-gradient(135deg,#07332b,#0a4a3a);padding:18px 22px 22px!important}
+.hero-home .eyebrow,.hero-home h1,.hero-home .hand{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-home .stats b{color:#fbbf24!important}
+.hero-home .stats span{color:#fff!important}
 </style></head><body class="cat-fitness" style="--accent:#047857;--tint:#ecfdf3">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a class="" href="beauty.html">Beauty</a><a class="" href="tech.html">Tech</a><a class="" href="kitchen.html">Kitchen</a><a class="on" href="fitness.html">Fitness</a><a class="" href="smarthome.html">Smart Home</a><a class="" href="fragrance.html">Fragrance</a><a class="" href="home.html">Home & Health</a><a class="" href="christmas.html">Christmas</a><a href="dont-buy.html" style="color:#b91c1c">✕ Don't Buy</a></nav></div></header>
 <main class="wrap">
 <section class="hero" style="background-image:url('assets/banner-fitness-bg.webp')" aria-label="FITNESS banner"><div class="hero-text" style="color:#047857"><div class="hero-eyebrow">FITNESS · TOP RATED PICKS</div><h1>Home gym essentials<br>that work</h1><div class="whybuy"><span>why buy these?</span><ul><li>expert-curated, not just hyped</li><li>real buyer ratings checked</li><li>built to last, not gather dust</li></ul></div><div class="hero-cta"><a href="#picks">See the 14 picks ↓</a><span class="hero-chip">★ 14 checked picks</span></div></div></section>
 <p class="sub">14 fitness picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Expert-curated first</b><span>Curated from independent expert tests — we don’t test products ourselves.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Fitness picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
 <section class="grid"><article class="card" id="product-concept2-rowerg">
-<img src="https://topratedpicks.cc.cd/assets/concept2-rowerg.webp" alt="Concept2 RowErg indoor rowing machine PM5 monitor best rowing machine pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/concept2-rowerg.webp" alt="Concept2 RowErg indoor rowing machine PM5 monitor best rowing machine pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/concept2-rowerg.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/concept2-rowerg-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Independently Tested</span>
 <h2>Concept2 RowErg Indoor Rowing Machine with PM5 Monitor, Model 2712</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.9</b> · 12,562 ratings</p>
@@ -345,7 +403,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$990</span> <small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00NH9WEUA?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-garmin-965">
-<img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-965.webp" alt="Garmin Forerunner 965 47mm best GPS running watch AMOLED display" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/garmin-forerunner-965.webp" alt="Garmin Forerunner 965 47mm best GPS running watch AMOLED display" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-965.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/garmin-forerunner-965-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Independently Tested</span>
 <h2>Garmin Forerunner 965 GPS Running Watch, 47mm, Black / Powder Gray</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,087 ratings</p>
@@ -358,7 +416,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$449.99</span> <s>$599.99</s><small>Checked 1 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BS1XZY7T?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-watch-ultra-2">
-<img src="https://topratedpicks.cc.cd/assets/apple-watch-ultra-2.webp" alt="Apple Watch Ultra 2 49mm blue Alpine loop best Apple Watch for fitness" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/apple-watch-ultra-2.webp" alt="Apple Watch Ultra 2 49mm blue Alpine loop best Apple Watch for fitness" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/apple-watch-ultra-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/apple-watch-ultra-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Independently Tested</span>
 <h2>Apple Watch Ultra 2 GPS + Cellular 49mm, Blue Alpine Loop, Medium</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 1,277 ratings</p>
@@ -371,7 +429,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$618.90</span> <s>$799</s><small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CHX9N594?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-powerblock-elite-exp">
-<img src="https://topratedpicks.cc.cd/assets/powerblock-elite-exp.webp" alt="PowerBlock Elite EXP Adjustable Dumbbells, Stage 1 (5–50 lb Pair) — best adjustable dumbbells" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/powerblock-elite-exp.webp" alt="PowerBlock Elite EXP Adjustable Dumbbells, Stage 1 (5–50 lb Pair) — best adjustable dumbbells" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/powerblock-elite-exp.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/powerblock-elite-exp-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Overall Tested</span>
 <h2>PowerBlock Elite EXP Adjustable Dumbbells, Stage 1 (5–50 lb Pair)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,675 ratings</p>
@@ -384,7 +442,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$339.15</span> <s>$399.99</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08G8F1Y6G?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-trx-suspension">
-<img src="https://topratedpicks.cc.cd/assets/trx-suspension.webp" alt="TRX All-in-One Suspension Training System — best suspension trainer" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/trx-suspension.webp" alt="TRX All-in-One Suspension Training System — best suspension trainer" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/trx-suspension.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/trx-suspension-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Overall Tested</span>
 <h2>TRX All-in-One Suspension Training System</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 7,038 ratings</p>
@@ -397,7 +455,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$132.95</span> <s>$189.95</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B002YRB35I?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-theragun-pro">
-<img src="https://topratedpicks.cc.cd/assets/theragun-pro.webp" alt="Therabody Theragun Pro Massage Gun (5th Generation) — best massage gun" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/theragun-pro.webp" alt="Therabody Theragun Pro Massage Gun (5th Generation) — best massage gun" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/theragun-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/theragun-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Tested</span>
 <h2>Therabody Theragun Pro Massage Gun (5th Generation)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 153 ratings</p>
@@ -410,7 +468,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$599</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0B6RL7NQJ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-assaultbike-classic">
-<img src="https://topratedpicks.cc.cd/assets/assaultbike-classic.webp" alt="ASSAULTFITNESS AssaultBike Classic Air Bike — best air bike" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/assaultbike-classic.webp" alt="ASSAULTFITNESS AssaultBike Classic Air Bike — best air bike" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/assaultbike-classic.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/assaultbike-classic-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Garage Gym Reviews Tested</span>
 <h2>ASSAULTFITNESS AssaultBike Classic Air Bike</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,462 ratings</p>
@@ -423,7 +481,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$699</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00F74RX40?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-theragun-prime">
-<img src="https://topratedpicks.cc.cd/assets/theragun-prime.webp" alt="Theragun Prime 6th generation massage gun in black — Wirecutter&#x27;s top pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/theragun-prime.webp" alt="Theragun Prime 6th generation massage gun in black — Wirecutter&#x27;s top pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/theragun-prime.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/theragun-prime-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Massage Gun</span>
 <h2>Theragun Prime (6th Gen) Massage Gun, Deep Tissue, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 6,819 ratings</p>
@@ -436,7 +494,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$209.99</span> <s>$329.99</s><small>Checked 11 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0FKCJNHWB?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-core-dumbbells">
-<img src="https://topratedpicks.cc.cd/assets/core-dumbbells.webp" alt="Core Home Fitness adjustable dumbbell set 5-50 lb pair — Wirecutter top pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/core-dumbbells.webp" alt="Core Home Fitness adjustable dumbbell set 5-50 lb pair — Wirecutter top pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/core-dumbbells.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/core-dumbbells-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Adjustable Dumbbells</span>
 <h2>Core Home Fitness Adjustable Dumbbell Set 5-50 lb, Pair</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 1,680 ratings</p>
@@ -449,7 +507,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$359.99</span> <s>$399.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01J8S38LW?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-garmin-forerunner-265">
-<img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-265.webp" alt="Garmin Forerunner 265 GPS running watch 46mm in Black/Powder Gray — tested by OutdoorGearLab" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/garmin-forerunner-265.webp" alt="Garmin Forerunner 265 GPS running watch 46mm in Black/Powder Gray — tested by OutdoorGearLab" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-265.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/garmin-forerunner-265-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Value Running Watch</span>
 <h2>Garmin Forerunner 265 GPS Running Watch, 46mm, Black/Powder Gray</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 3,273 ratings</p>
@@ -462,7 +520,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$299.99</span> <s>$449.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BS1T9J4Y?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-theragun-mini-3">
-<img src="https://topratedpicks.cc.cd/assets/theragun-mini-3.webp" alt="Theragun Mini 3rd generation compact massage gun in Black — Good Housekeeping best compact" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/theragun-mini-3.webp" alt="Theragun Mini 3rd generation compact massage gun in Black — Good Housekeeping best compact" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/theragun-mini-3.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/theragun-mini-3-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Compact Massage Gun</span>
 <h2>Theragun Mini (3rd Gen) Massage Gun, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,995 ratings</p>
@@ -475,7 +533,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$142.99</span> <s>$219.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DV7JN7ZD?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-wahoo-kickr-core-2">
-<img src="https://topratedpicks.cc.cd/assets/wahoo-kickr-core-2.webp" alt="Wahoo KICKR CORE 2 direct-drive smart bike trainer with orange Zwift Cog — DC Rainmaker tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/wahoo-kickr-core-2.webp" alt="Wahoo KICKR CORE 2 direct-drive smart bike trainer with orange Zwift Cog — DC Rainmaker tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/wahoo-kickr-core-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/wahoo-kickr-core-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Value Smart Trainer</span>
 <h2>Wahoo KICKR CORE 2 Smart Trainer with Zwift Cog and Click</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 582 ratings</p>
@@ -488,7 +546,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$547.99</span> <s>$549.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0FLQDCR7X?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-garmin-varia-rtl515">
-<img src="https://topratedpicks.cc.cd/assets/garmin-varia-rtl515.webp" alt="Garmin Varia RTL515 rearview radar tail light with glowing red LED — DC Rainmaker tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/garmin-varia-rtl515.webp" alt="Garmin Varia RTL515 rearview radar tail light with glowing red LED — DC Rainmaker tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/garmin-varia-rtl515.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/garmin-varia-rtl515-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Bike Radar Tail Light</span>
 <h2>Garmin Varia RTL515 Rearview Radar with Tail Light</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 3,642 ratings</p>
@@ -501,7 +559,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$149.98</span> <s>$199.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B086TVFX1D?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-garmin-fenix-8-sapphire-43">
-<img src="https://topratedpicks.cc.cd/assets/garmin-fenix-8-sapphire-43.webp" alt="Garmin fenix 8 Sapphire 43mm AMOLED multisport GPS watch — best multisport watch pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/garmin-fenix-8-sapphire-43.webp" alt="Garmin fenix 8 Sapphire 43mm AMOLED multisport GPS watch — best multisport watch pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/garmin-fenix-8-sapphire-43.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/garmin-fenix-8-sapphire-43-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Multisport Watch</span>
 <h2>Garmin fēnix 8 Sapphire 43mm AMOLED Premium Multisport GPS Smartwatch, Soft Gold with Fog Gray/Dark Sandstone Band</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 222 ratings</p>
@@ -536,4 +594,13 @@ document.documentElement.classList.add('js');
   if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.06,rootMargin:'0px 0px -4% 0px'});
  els.forEach(function(e){io.observe(e)});
  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3500);})();
-</script></body></html>
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.gthumbs button'); if(!b) return;
+ var g=b.closest('.gallery'), m=g.querySelector('.gmain'), im=b.querySelector('img');
+ m.src=im.src; m.classList.toggle('detail',im.classList.contains('detail'));
+ g.querySelectorAll('.gthumbs button').forEach(function(x){x.classList.toggle('on',x===b)});
+});
+</script>
+</body></html>

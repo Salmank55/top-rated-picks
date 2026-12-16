@@ -326,13 +326,71 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
  .foot-in{grid-template-columns:1fr 1fr;padding:30px 16px 20px}
 }
 @media(max-width:420px){.hero h1{font-size:27px}.hero .whybuy{font-size:19px}.foot-in{grid-template-columns:1fr}}
+
+/* ===== compact cards + 2-image gallery (16 Dec, Salman) ===== */
+.grid{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+.card{border-radius:18px!important}
+.card .pad{padding:12px!important;gap:6px!important}
+.card h2{font-size:15.5px!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .verdict{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.card .best{font-size:13px}
+.card .pros{font-size:12.5px;line-height:1.45;padding-left:16px}
+.card .rate{font-size:13px}
+.card .badge{font-size:10.5px;padding:4px 8px}
+.card .price{font-size:18px!important}
+.card .buy{padding:10px 13px!important;font-size:13.5px}
+.gallery{position:relative;background:radial-gradient(120% 100% at 50% 0,#fff 55%,#fdf3e7 100%)}
+.gallery .gmain{width:100%;aspect-ratio:4/3;object-fit:contain;padding:10px;display:block;
+ filter:contrast(1.06) saturate(1.08);image-rendering:auto}
+.gallery .gmain.detail{object-fit:cover;padding:0;transform:scale(1.35)}
+.gthumbs{display:flex;gap:6px;padding:0 10px 10px}
+.gthumbs button{flex:0 0 52px;height:42px;padding:2px;border:2px solid #ead9c8;border-radius:10px;background:#fff;cursor:pointer;overflow:hidden}
+.gthumbs button.on{border-color:var(--accent,#d63384)}
+.gthumbs img{width:100%;height:100%;object-fit:contain;display:block;filter:contrast(1.05) saturate(1.06)}
+.gthumbs img.detail{object-fit:cover;transform:scale(1.5)}
+.avoid .gallery .gmain{aspect-ratio:4/3}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:640px){
+ .grid{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}
+ .card .pad{padding:10px!important}
+ .card h2{font-size:13.5px!important}
+ .card .verdict{font-size:12px;-webkit-line-clamp:3}
+ .card .best{display:none}
+ .card .pros{display:none}
+ .card .buyrow{flex-direction:column;align-items:stretch!important;gap:8px}
+ .card .buy{width:100%}
+ .gthumbs button{flex-basis:44px;height:36px}
+}
+
+/* ===== banner like earlier beautiful: designed font IN banner, no glass cover ===== */
+.hero::after{display:none!important}
+.hero-text{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ max-width:min(44%,520px)!important;padding:clamp(18px,3vw,38px)!important;margin:2% 0 2% 2%!important}
+.hero h1{font-family:Fraunces,Georgia,serif!important;font-style:italic;font-weight:640;
+ text-shadow:0 2px 18px rgba(255,251,247,.85),0 1px 3px rgba(255,251,247,.9)}
+.cat-fragrance .hero h1{text-shadow:0 2px 18px rgba(0,0,20,.7)}
+.hero .whybuy{font-family:Caveat,cursive!important;text-shadow:0 1px 10px rgba(255,251,247,.9)}
+.hero-eyebrow{font-family:Inter,sans-serif;letter-spacing:.24em}
+@media(max-width:700px){
+ .hero{aspect-ratio:auto!important;min-height:340px;background-position:72% center!important}
+ .hero-text{max-width:78%!important;padding:18px!important}
+ .hero h1{font-size:34px!important}
+ .hero .whybuy{font-size:24px!important}
+}
+/* home: earlier beautiful banner image with baked designed font, fully visible */
+.hero-home{background:#07332b!important}
+.hero-home img.bg{width:100%!important;height:auto!important;aspect-ratio:2000/1104;object-fit:cover;display:block}
+.hero-home .inner{position:static!important;background:linear-gradient(135deg,#07332b,#0a4a3a);padding:18px 22px 22px!important}
+.hero-home .eyebrow,.hero-home h1,.hero-home .hand{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-home .stats b{color:#fbbf24!important}
+.hero-home .stats span{color:#fff!important}
 </style></head><body class="cat-smarthome" style="--accent:#9a3412;--tint:#fff3e8">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a class="" href="beauty.html">Beauty</a><a class="" href="tech.html">Tech</a><a class="" href="kitchen.html">Kitchen</a><a class="" href="fitness.html">Fitness</a><a class="on" href="smarthome.html">Smart Home</a><a class="" href="fragrance.html">Fragrance</a><a class="" href="home.html">Home & Health</a><a class="" href="christmas.html">Christmas</a><a href="dont-buy.html" style="color:#b91c1c">✕ Don't Buy</a></nav></div></header>
 <main class="wrap">
 <section class="hero" style="background-image:url('assets/banner-smarthome-bg.webp')" aria-label="SMART HOME banner"><div class="hero-text" style="color:#9a3412"><div class="hero-eyebrow">SMART HOME · TOP RATED PICKS</div><h1>Smart home,<br>cosier nights</h1><div class="whybuy"><span>why buy these?</span><ul><li>expert-curated, not just hyped</li><li>real buyer ratings checked</li><li>easy setup, real daily use</li></ul></div><div class="hero-cta"><a href="#picks">See the 14 picks ↓</a><span class="hero-chip">★ 14 checked picks</span></div></div></section>
 <p class="sub">14 smart home picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Expert-curated first</b><span>Curated from independent expert tests — we don’t test products ourselves.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Smart Home picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
 <section class="grid"><article class="card" id="product-ring-floodlight">
-<img src="https://topratedpicks.cc.cd/assets/ring-floodlight-pro.webp" alt="Ring Floodlight Cam Wired Pro white best smart floodlight security camera" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ring-floodlight-pro.webp" alt="Ring Floodlight Cam Wired Pro white best smart floodlight security camera" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ring-floodlight-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ring-floodlight-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Long-Term Tested</span>
 <h2>Ring Floodlight Cam Wired Pro, White, 1 Camera</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 11,102 ratings</p>
@@ -345,7 +403,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$149.99</span> <s>$229.99</s><small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08FCWRXQR?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-lutron-caseta">
-<img src="https://topratedpicks.cc.cd/assets/lutron-caseta.webp" alt="Lutron Caseta deluxe smart dimmer starter kit with hub best smart light switch" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/lutron-caseta.webp" alt="Lutron Caseta deluxe smart dimmer starter kit with hub best smart light switch" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/lutron-caseta.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/lutron-caseta-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Overall</span>
 <h2>Lutron Caseta Deluxe Smart Dimmer Starter Kit, 2 Dimmers + Smart Hub P-BDG-PKG2W-A</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 2,588 ratings</p>
@@ -358,7 +416,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$151.90</span> <s>$190</s><small>Checked 5 Nov 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01M3XJUAD?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-levoit-400s">
-<img src="https://topratedpicks.cc.cd/assets/levoit-core-400s.webp" alt="Levoit Core 400S-P white smart air purifier best air purifier for large rooms" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/levoit-core-400s.webp" alt="Levoit Core 400S-P white smart air purifier best air purifier for large rooms" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/levoit-core-400s.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/levoit-core-400s-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">RTINGS Tested</span>
 <h2>Levoit Core 400S-P Smart Air Purifier, White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 17,569 ratings</p>
@@ -371,7 +429,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$189.99</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08R794ZMX?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-sonos-era-300">
-<img src="https://topratedpicks.cc.cd/assets/sonos-era-300.webp" alt="Sonos Era 300 Wireless Speaker, Black — best wireless speaker" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/sonos-era-300.webp" alt="Sonos Era 300 Wireless Speaker, Black — best wireless speaker" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/sonos-era-300.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/sonos-era-300-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Trusted Reviews Tested</span>
 <h2>Sonos Era 300 Wireless Speaker, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 4,763 ratings</p>
@@ -384,7 +442,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$399</span> <s>$499</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BW2LV57K?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-sonos-arc-ultra">
-<img src="https://topratedpicks.cc.cd/assets/sonos-arc-ultra.webp" alt="Sonos Arc Ultra Soundbar, Black — best soundbar" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/sonos-arc-ultra.webp" alt="Sonos Arc Ultra Soundbar, Black — best soundbar" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/sonos-arc-ultra.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/sonos-arc-ultra-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">TechRadar Tested</span>
 <h2>Sonos Arc Ultra Soundbar, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 787 ratings</p>
@@ -397,7 +455,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$1,099</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DFK28LBB?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-echo-show-15">
-<img src="https://topratedpicks.cc.cd/assets/echo-show-15.webp" alt="Amazon Echo Show 15 Smart Display (1st Generation) — Echo Show 15 review" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/echo-show-15.webp" alt="Amazon Echo Show 15 Smart Display (1st Generation) — Echo Show 15 review" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/echo-show-15.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/echo-show-15-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Tested</span>
 <h2>Amazon Echo Show 15 Smart Display (1st Generation)</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 17,514 ratings</p>
@@ -410,7 +468,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$279.99</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BHZX3TYV?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-philips-hue-starter">
-<img src="https://topratedpicks.cc.cd/assets/philips-hue-starter.webp" alt="Philips Hue White and Color Ambiance Starter Kit — Bridge + 4 A19 Bulbs — best smart light bulbs" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/philips-hue-starter.webp" alt="Philips Hue White and Color Ambiance Starter Kit — Bridge + 4 A19 Bulbs — best smart light bulbs" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/philips-hue-starter.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/philips-hue-starter-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wirecutter Pick</span>
 <h2>Philips Hue White and Color Ambiance Starter Kit — Bridge + 4 A19 Bulbs</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,444 ratings</p>
@@ -423,7 +481,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$199.99</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07351P1JK?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-ring-battery-doorbell-pro">
-<img src="https://topratedpicks.cc.cd/assets/ring-battery-doorbell-pro.webp" alt="Ring Battery Doorbell Pro (2024) — best video doorbell" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ring-battery-doorbell-pro.webp" alt="Ring Battery Doorbell Pro (2024) — best video doorbell" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ring-battery-doorbell-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ring-battery-doorbell-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Tested</span>
 <h2>Ring Battery Doorbell Pro (2024)</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 3,689 ratings</p>
@@ -436,7 +494,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$117.72</span> <s>$199.99</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0B2BY4ZG7?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-samsung-hw-q990d">
-<img src="https://topratedpicks.cc.cd/assets/samsung-hw-q990d.webp" alt="Samsung HW-Q990D 11.1.4ch Dolby Atmos Soundbar System — best Dolby Atmos soundbar" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/samsung-hw-q990d.webp" alt="Samsung HW-Q990D 11.1.4ch Dolby Atmos Soundbar System — best Dolby Atmos soundbar" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/samsung-hw-q990d.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/samsung-hw-q990d-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">TechRadar 5/5</span>
 <h2>Samsung HW-Q990D 11.1.4ch Dolby Atmos Soundbar System</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 608 ratings</p>
@@ -449,7 +507,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$1,999.99</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CZLZNJ86?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-sonos-sub-4">
-<img src="https://topratedpicks.cc.cd/assets/sonos-sub-4.webp" alt="Sonos Sub 4 wireless subwoofer in Black — best Sonos subwoofer pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/sonos-sub-4.webp" alt="Sonos Sub 4 wireless subwoofer in Black — best Sonos subwoofer pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/sonos-sub-4.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/sonos-sub-4-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Sonos Subwoofer</span>
 <h2>Sonos Sub 4 Wireless Subwoofer, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 547 ratings</p>
@@ -462,7 +520,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$719</span> <s>$899</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DFK42525?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-govee-uplighter-floor-lamp">
-<img src="https://topratedpicks.cc.cd/assets/govee-uplighter-floor-lamp.webp" alt="Govee Uplighter Floor Lamp H60B0 projecting ripple light on ceiling — TechRadar tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/govee-uplighter-floor-lamp.webp" alt="Govee Uplighter Floor Lamp H60B0 projecting ripple light on ceiling — TechRadar tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/govee-uplighter-floor-lamp.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/govee-uplighter-floor-lamp-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Smart Floor Lamp</span>
 <h2>Govee Uplighter Floor Lamp H60B0 with Matter</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,609 ratings</p>
@@ -475,7 +533,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$125.99</span> <s>$179.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F3NZ12GL?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-govee-glide-hexa">
-<img src="https://topratedpicks.cc.cd/assets/govee-glide-hexa.webp" alt="Govee Glide Hexa RGBIC hexagon light panels glowing in rainbow colours with phone app — TechRadar tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/govee-glide-hexa.webp" alt="Govee Glide Hexa RGBIC hexagon light panels glowing in rainbow colours with phone app — TechRadar tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/govee-glide-hexa.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/govee-glide-hexa-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best RGBIC Wall Panels</span>
 <h2>Govee Glide Hexa Light Panels RGBIC, 10 Pack</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 1,700+ ratings</p>
@@ -488,7 +546,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$99.99</span> <s>$179.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B09FK1GSXY?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-samsung-hw-q990f">
-<img src="https://topratedpicks.cc.cd/assets/samsung-hw-q990f.webp" alt="Samsung HW-Q990F 11.1.4 channel soundbar system with wireless subwoofer and rear speakers — RTINGS best soundbar pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/samsung-hw-q990f.webp" alt="Samsung HW-Q990F 11.1.4 channel soundbar system with wireless subwoofer and rear speakers — RTINGS best soundbar pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/samsung-hw-q990f.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/samsung-hw-q990f-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Soundbar System</span>
 <h2>Samsung Q990F 11.1.4ch Q Series Subwoofer + Rear Speaker, Wireless Dolby Atmos, Q-Symphony, Game Mode Pro, Adaptive Sound (HW-Q990F, 2025)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 874 ratings</p>
@@ -501,7 +559,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$1,199.00</span> <s>$1,997.99</s><small>Checked 15 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DY1XTF77?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-amazon-echo-spot-2024">
-<img src="https://topratedpicks.cc.cd/assets/amazon-echo-spot-2024.webp" alt="Amazon Echo Spot 2024 in black showing 9:00 and weather on its round touchscreen — best smart alarm clock pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/amazon-echo-spot-2024.webp" alt="Amazon Echo Spot 2024 in black showing 9:00 and weather on its round touchscreen — best smart alarm clock pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/amazon-echo-spot-2024.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/amazon-echo-spot-2024-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Smart Alarm Clock</span>
 <h2>Amazon Echo Spot (2024 release), Smart alarm clock with vibrant sound and Alexa, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 47,992 ratings</p>
@@ -536,4 +594,13 @@ document.documentElement.classList.add('js');
   if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.06,rootMargin:'0px 0px -4% 0px'});
  els.forEach(function(e){io.observe(e)});
  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3500);})();
-</script></body></html>
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.gthumbs button'); if(!b) return;
+ var g=b.closest('.gallery'), m=g.querySelector('.gmain'), im=b.querySelector('img');
+ m.src=im.src; m.classList.toggle('detail',im.classList.contains('detail'));
+ g.querySelectorAll('.gthumbs button').forEach(function(x){x.classList.toggle('on',x===b)});
+});
+</script>
+</body></html>

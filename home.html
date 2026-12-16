@@ -326,13 +326,71 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
  .foot-in{grid-template-columns:1fr 1fr;padding:30px 16px 20px}
 }
 @media(max-width:420px){.hero h1{font-size:27px}.hero .whybuy{font-size:19px}.foot-in{grid-template-columns:1fr}}
+
+/* ===== compact cards + 2-image gallery (16 Dec, Salman) ===== */
+.grid{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+.card{border-radius:18px!important}
+.card .pad{padding:12px!important;gap:6px!important}
+.card h2{font-size:15.5px!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .verdict{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.card .best{font-size:13px}
+.card .pros{font-size:12.5px;line-height:1.45;padding-left:16px}
+.card .rate{font-size:13px}
+.card .badge{font-size:10.5px;padding:4px 8px}
+.card .price{font-size:18px!important}
+.card .buy{padding:10px 13px!important;font-size:13.5px}
+.gallery{position:relative;background:radial-gradient(120% 100% at 50% 0,#fff 55%,#fdf3e7 100%)}
+.gallery .gmain{width:100%;aspect-ratio:4/3;object-fit:contain;padding:10px;display:block;
+ filter:contrast(1.06) saturate(1.08);image-rendering:auto}
+.gallery .gmain.detail{object-fit:cover;padding:0;transform:scale(1.35)}
+.gthumbs{display:flex;gap:6px;padding:0 10px 10px}
+.gthumbs button{flex:0 0 52px;height:42px;padding:2px;border:2px solid #ead9c8;border-radius:10px;background:#fff;cursor:pointer;overflow:hidden}
+.gthumbs button.on{border-color:var(--accent,#d63384)}
+.gthumbs img{width:100%;height:100%;object-fit:contain;display:block;filter:contrast(1.05) saturate(1.06)}
+.gthumbs img.detail{object-fit:cover;transform:scale(1.5)}
+.avoid .gallery .gmain{aspect-ratio:4/3}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:640px){
+ .grid{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}
+ .card .pad{padding:10px!important}
+ .card h2{font-size:13.5px!important}
+ .card .verdict{font-size:12px;-webkit-line-clamp:3}
+ .card .best{display:none}
+ .card .pros{display:none}
+ .card .buyrow{flex-direction:column;align-items:stretch!important;gap:8px}
+ .card .buy{width:100%}
+ .gthumbs button{flex-basis:44px;height:36px}
+}
+
+/* ===== banner like earlier beautiful: designed font IN banner, no glass cover ===== */
+.hero::after{display:none!important}
+.hero-text{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ max-width:min(44%,520px)!important;padding:clamp(18px,3vw,38px)!important;margin:2% 0 2% 2%!important}
+.hero h1{font-family:Fraunces,Georgia,serif!important;font-style:italic;font-weight:640;
+ text-shadow:0 2px 18px rgba(255,251,247,.85),0 1px 3px rgba(255,251,247,.9)}
+.cat-fragrance .hero h1{text-shadow:0 2px 18px rgba(0,0,20,.7)}
+.hero .whybuy{font-family:Caveat,cursive!important;text-shadow:0 1px 10px rgba(255,251,247,.9)}
+.hero-eyebrow{font-family:Inter,sans-serif;letter-spacing:.24em}
+@media(max-width:700px){
+ .hero{aspect-ratio:auto!important;min-height:340px;background-position:72% center!important}
+ .hero-text{max-width:78%!important;padding:18px!important}
+ .hero h1{font-size:34px!important}
+ .hero .whybuy{font-size:24px!important}
+}
+/* home: earlier beautiful banner image with baked designed font, fully visible */
+.hero-home{background:#07332b!important}
+.hero-home img.bg{width:100%!important;height:auto!important;aspect-ratio:2000/1104;object-fit:cover;display:block}
+.hero-home .inner{position:static!important;background:linear-gradient(135deg,#07332b,#0a4a3a);padding:18px 22px 22px!important}
+.hero-home .eyebrow,.hero-home h1,.hero-home .hand{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-home .stats b{color:#fbbf24!important}
+.hero-home .stats span{color:#fff!important}
 </style></head><body class="cat-home" style="--accent:#6d28d9;--tint:#f3efff">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a class="" href="beauty.html">Beauty</a><a class="" href="tech.html">Tech</a><a class="" href="kitchen.html">Kitchen</a><a class="" href="fitness.html">Fitness</a><a class="" href="smarthome.html">Smart Home</a><a class="" href="fragrance.html">Fragrance</a><a class="on" href="home.html">Home & Health</a><a class="" href="christmas.html">Christmas</a><a href="dont-buy.html" style="color:#b91c1c">✕ Don't Buy</a></nav></div></header>
 <main class="wrap">
 <section class="hero" style="background-image:url('assets/banner-home-bg.webp')" aria-label="HOME & HEALTH banner"><div class="hero-text" style="color:#6d28d9"><div class="hero-eyebrow">HOME & HEALTH · TOP RATED PICKS</div><h1>Home upgrades,<br>better sleep</h1><div class="whybuy"><span>why buy these?</span><ul><li>expert-curated, not just hyped</li><li>real buyer ratings checked</li><li>small changes, big difference</li></ul></div><div class="hero-cta"><a href="#picks">See the 10 picks ↓</a><span class="hero-chip">★ 10 checked picks</span></div></div></section>
 <p class="sub">10 home &amp; health picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Expert-curated first</b><span>Curated from independent expert tests — we don’t test products ourselves.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Home & Health picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
 <section class="grid"><article class="card" id="product-waterpik">
-<img src="https://topratedpicks.cc.cd/assets/waterpik.webp" alt="Waterpik Aquarius best countertop water flosser for braces in white" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/waterpik.webp" alt="Waterpik Aquarius best countertop water flosser for braces in white" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/waterpik.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/waterpik-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">ADA Accepted</span>
 <h2>Waterpik Aquarius Water Flosser WP-660, White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 159,309 reviews</p>
@@ -345,7 +403,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$99.99</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00HFQQ0VU?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-chomchom">
-<img src="https://topratedpicks.cc.cd/assets/chomchom.webp" alt="ChomChom Roller best reusable pet hair remover for couch and furniture in black" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/chomchom.webp" alt="ChomChom Roller best reusable pet hair remover for couch and furniture in black" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/chomchom.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/chomchom-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Seller</span>
 <h2>ChomChom Roller Pet Hair Remover, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 206,218 ratings</p>
@@ -358,7 +416,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$24.99</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0C2FMZMHP?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-dash">
-<img src="https://topratedpicks.cc.cd/assets/dash-waffle.webp" alt="DASH best mini waffle maker in white next to a stack of waffles" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dash-waffle.webp" alt="DASH best mini waffle maker in white next to a stack of waffles" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dash-waffle.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dash-waffle-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Viral Pick</span>
 <h2>DASH Mini Waffle Maker, White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 126,892 ratings</p>
@@ -371,7 +429,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$12.99</span> <small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B018QROXLK?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-scrubdaddy">
-<img src="https://topratedpicks.cc.cd/assets/scrub-daddy.webp" alt="Scrub Daddy Colors best kitchen scrub sponges, 3 pack" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/scrub-daddy.webp" alt="Scrub Daddy Colors best kitchen scrub sponges, 3 pack" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/scrub-daddy.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/scrub-daddy-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Overall Sponge</span>
 <h2>Scrub Daddy Colors Kitchen Sponges, 3 Count</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · ~71,900 ratings</p>
@@ -384,7 +442,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$13.99</span> <small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00PHH3HVK?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-oster">
-<img src="https://topratedpicks.cc.cd/assets/oster-wine.webp" alt="Oster best cordless electric wine opener in silver on its charging base" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/oster-wine.webp" alt="Oster best cordless electric wine opener in silver on its charging base" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/oster-wine.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/oster-wine-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">#1 Best Seller</span>
 <h2>Oster Cordless Electric Wine Opener, Silver</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.4</b> · ~50,700 ratings</p>
@@ -397,7 +455,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$17.99</span> <s>~$29.36</s><small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B003YFI0O6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-solo-stove-bonfire">
-<img src="https://topratedpicks.cc.cd/assets/solo-stove-bonfire.webp" alt="Solo Stove Bonfire 2.0 smokeless fire pit with stand in stainless steel" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/solo-stove-bonfire.webp" alt="Solo Stove Bonfire 2.0 smokeless fire pit with stand in stainless steel" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/solo-stove-bonfire.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/solo-stove-bonfire-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Smokeless Fire Pit</span>
 <h2>Solo Stove Bonfire 2.0 Smokeless Fire Pit with Stand, 19.5&quot;, Stainless</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 2,000+ ratings</p>
@@ -410,7 +468,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$249.99</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0B7BFJ5Y6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-yeti-tundra-45">
-<img src="https://topratedpicks.cc.cd/assets/yeti-tundra-45.webp" alt="YETI Tundra 45 hard cooler in Navy — best hard cooler pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/yeti-tundra-45.webp" alt="YETI Tundra 45 hard cooler in Navy — best hard cooler pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/yeti-tundra-45.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/yeti-tundra-45-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Hard Cooler</span>
 <h2>YETI Tundra 45 Hard Cooler, Navy</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 4,872 ratings</p>
@@ -423,7 +481,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$325</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0842CNQ94?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-coop-original-pillow">
-<img src="https://topratedpicks.cc.cd/assets/coop-original-pillow.webp" alt="Coop Home Goods Original adjustable pillow in Queen — Good Housekeeping best overall" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/coop-original-pillow.webp" alt="Coop Home Goods Original adjustable pillow in Queen — Good Housekeeping best overall" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/coop-original-pillow.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/coop-original-pillow-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Adjustable Pillow</span>
 <h2>Coop Home Goods Original Adjustable Pillow, Queen</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 64,239 ratings</p>
@@ -436,7 +494,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$89</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00EINBSEW?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-winix-5500-2">
-<img src="https://topratedpicks.cc.cd/assets/winix-5500-2.webp" alt="Winix 5500-2 True HEPA air purifier in black — independently tested by RTINGS" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/winix-5500-2.webp" alt="Winix 5500-2 True HEPA air purifier in black — independently tested by RTINGS" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/winix-5500-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/winix-5500-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Value Air Purifier</span>
 <h2>Winix 5500-2 Air Purifier with True HEPA and PlasmaWave</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 32,700 ratings</p>
@@ -449,7 +507,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$156</span> <s>$249.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01D8DAYII?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-coway-airmega-mighty2">
-<img src="https://topratedpicks.cc.cd/assets/coway-airmega-mighty2.webp" alt="Coway Airmega Mighty2 AP-1512N white air purifier with round front grille — Wirecutter top pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/coway-airmega-mighty2.webp" alt="Coway Airmega Mighty2 AP-1512N white air purifier with round front grille — Wirecutter top pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/coway-airmega-mighty2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/coway-airmega-mighty2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Air Purifier</span>
 <h2>COWAY Airmega Mighty2 Air Purifier, Next Gen of AP-1512HH, for Large Room &amp; Home, HEPA and Active Carbon, AP-1512N(W), White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 28,939 ratings</p>
@@ -484,4 +542,13 @@ document.documentElement.classList.add('js');
   if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.06,rootMargin:'0px 0px -4% 0px'});
  els.forEach(function(e){io.observe(e)});
  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3500);})();
-</script></body></html>
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.gthumbs button'); if(!b) return;
+ var g=b.closest('.gallery'), m=g.querySelector('.gmain'), im=b.querySelector('img');
+ m.src=im.src; m.classList.toggle('detail',im.classList.contains('detail'));
+ g.querySelectorAll('.gthumbs button').forEach(function(x){x.classList.toggle('on',x===b)});
+});
+</script>
+</body></html>

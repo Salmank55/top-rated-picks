@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Top Rated Picks — Only the products that earned their stars</title>
 <meta name="description" content="130 expert-curated, buyer-verified picks across beauty, tech, kitchen, fitness, smart home, fragrance, home and Christmas — honest pros, cons and sources.">
-<link rel="canonical" href="https://topratedpicks.cc.cd/"><meta property="og:title" content="Top Rated Picks"><meta property="og:image" content="https://topratedpicks.cc.cd/assets/banner-home-hero-v2.webp">
+<link rel="canonical" href="https://topratedpicks.cc.cd/"><meta property="og:title" content="Top Rated Picks"><meta property="og:image" content="https://topratedpicks.cc.cd/assets/banner-home-hero.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Inter:wght@400;650;850;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#fffaf5;color:#1c1917}
@@ -411,10 +411,68 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
  .hero-home .stat span{font-size:13px}
 }
 @media(max-width:380px){.hero-home h1{font-size:38px}.hero-home .stat b{font-size:32px}.hero-home .stat span{font-size:12px}}
+
+/* ===== compact cards + 2-image gallery (16 Dec, Salman) ===== */
+.grid{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+.card{border-radius:18px!important}
+.card .pad{padding:12px!important;gap:6px!important}
+.card h2{font-size:15.5px!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .verdict{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.card .best{font-size:13px}
+.card .pros{font-size:12.5px;line-height:1.45;padding-left:16px}
+.card .rate{font-size:13px}
+.card .badge{font-size:10.5px;padding:4px 8px}
+.card .price{font-size:18px!important}
+.card .buy{padding:10px 13px!important;font-size:13.5px}
+.gallery{position:relative;background:radial-gradient(120% 100% at 50% 0,#fff 55%,#fdf3e7 100%)}
+.gallery .gmain{width:100%;aspect-ratio:4/3;object-fit:contain;padding:10px;display:block;
+ filter:contrast(1.06) saturate(1.08);image-rendering:auto}
+.gallery .gmain.detail{object-fit:cover;padding:0;transform:scale(1.35)}
+.gthumbs{display:flex;gap:6px;padding:0 10px 10px}
+.gthumbs button{flex:0 0 52px;height:42px;padding:2px;border:2px solid #ead9c8;border-radius:10px;background:#fff;cursor:pointer;overflow:hidden}
+.gthumbs button.on{border-color:var(--accent,#d63384)}
+.gthumbs img{width:100%;height:100%;object-fit:contain;display:block;filter:contrast(1.05) saturate(1.06)}
+.gthumbs img.detail{object-fit:cover;transform:scale(1.5)}
+.avoid .gallery .gmain{aspect-ratio:4/3}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:640px){
+ .grid{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}
+ .card .pad{padding:10px!important}
+ .card h2{font-size:13.5px!important}
+ .card .verdict{font-size:12px;-webkit-line-clamp:3}
+ .card .best{display:none}
+ .card .pros{display:none}
+ .card .buyrow{flex-direction:column;align-items:stretch!important;gap:8px}
+ .card .buy{width:100%}
+ .gthumbs button{flex-basis:44px;height:36px}
+}
+
+/* ===== banner like earlier beautiful: designed font IN banner, no glass cover ===== */
+.hero::after{display:none!important}
+.hero-text{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ max-width:min(44%,520px)!important;padding:clamp(18px,3vw,38px)!important;margin:2% 0 2% 2%!important}
+.hero h1{font-family:Fraunces,Georgia,serif!important;font-style:italic;font-weight:640;
+ text-shadow:0 2px 18px rgba(255,251,247,.85),0 1px 3px rgba(255,251,247,.9)}
+.cat-fragrance .hero h1{text-shadow:0 2px 18px rgba(0,0,20,.7)}
+.hero .whybuy{font-family:Caveat,cursive!important;text-shadow:0 1px 10px rgba(255,251,247,.9)}
+.hero-eyebrow{font-family:Inter,sans-serif;letter-spacing:.24em}
+@media(max-width:700px){
+ .hero{aspect-ratio:auto!important;min-height:340px;background-position:72% center!important}
+ .hero-text{max-width:78%!important;padding:18px!important}
+ .hero h1{font-size:34px!important}
+ .hero .whybuy{font-size:24px!important}
+}
+/* home: earlier beautiful banner image with baked designed font, fully visible */
+.hero-home{background:#07332b!important}
+.hero-home img.bg{width:100%!important;height:auto!important;aspect-ratio:2000/1104;object-fit:cover;display:block}
+.hero-home .inner{position:static!important;background:linear-gradient(135deg,#07332b,#0a4a3a);padding:18px 22px 22px!important}
+.hero-home .eyebrow,.hero-home h1,.hero-home .hand{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-home .stats b{color:#fbbf24!important}
+.hero-home .stats span{color:#fff!important}
 </style></head><body style="--accent:#9a3412;--tint:#fff1e6">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a class="on" href="index.html">Home</a><a href="beauty.html">Beauty</a><a href="tech.html">Tech</a><a href="kitchen.html">Kitchen</a><a href="fitness.html">Fitness</a><a href="smarthome.html">Smart Home</a><a href="fragrance.html">Fragrance</a><a href="home.html">Home & Health</a><a href="christmas.html">Christmas</a><a href="dont-buy.html" style="color:#b91c1c">✕ Don't Buy</a></nav></div></header>
 <main class="wrap">
-<section class="hero-home"><img class="bg" src="assets/banner-home-hero-v2.webp" alt="Top-rated, expert-curated, buyer-verified picks — only the products that earned their stars. Independently tested by experts, real buyer ratings, honest pros and cons.">
+<section class="hero-home"><img class="bg" src="assets/banner-home-hero.webp" alt="Top-rated, expert-curated, buyer-verified picks — only the products that earned their stars. Independently tested by experts, real buyer ratings, honest pros and cons.">
 <div class="inner"><span class="eyebrow">Expert-curated · Buyer-verified</span><h1>Only the products that earned their stars.</h1>
 <div class="hand">✓ honest pros &amp; cons, always</div>
 <a class="cta" href="#picks">See the top picks ↓</a><a class="cta cta2" href="dont-buy.html">✕ What NOT to buy</a>
@@ -427,7 +485,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <h2 class="why" id="picks">start with these favourites ↓</h2>
 <p class="sub">Showing 12 of 130 picks. Tap See more to reveal the rest — no endless scroll dumped on you.</p>
 <section class="grid" id="grid"><article class="card" data-cat="beauty" id="product-medicube">
-<img src="https://topratedpicks.cc.cd/assets/medicube-booster-pro.webp" alt="Medicube Age-R Booster Pro black 6-in-1 Korean skin care device" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/medicube-booster-pro.webp" alt="Medicube Age-R Booster Pro black 6-in-1 Korean skin care device" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/medicube-booster-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/medicube-booster-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Editor Tested</span>
 <h2>Medicube Age-R Booster Pro 6-in-1 Skin Care Device, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.4</b> · 3,800+ ratings</p>
@@ -440,7 +498,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CWK6YQ7V?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="beauty" id="product-shark-flexstyle">
-<img src="https://topratedpicks.cc.cd/assets/shark-flexstyle.webp" alt="Shark FlexStyle air styling and drying system best Dyson Airwrap alternative" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/shark-flexstyle.webp" alt="Shark FlexStyle air styling and drying system best Dyson Airwrap alternative" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/shark-flexstyle.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/shark-flexstyle-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">GH Beauty Lab Pick</span>
 <h2>Shark FlexStyle Air Styling &amp; Drying System HD457CR, Black Cherry</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 577 ratings</p>
@@ -453,7 +511,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$269.99</span> <s>$385</s><small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0FDT1WVVK?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="tech" id="product-sony">
-<img src="https://topratedpicks.cc.cd/assets/sony-xm6.webp" alt="Sony WH-1000XM6 best noise cancelling wireless headphones in black" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/sony-xm6.webp" alt="Sony WH-1000XM6 best noise cancelling wireless headphones in black" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/sony-xm6.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/sony-xm6-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Expert-Curated</span>
 <h2>Sony WH-1000XM6 Noise Cancelling Headphones, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.2</b> · 4,130 reviews</p>
@@ -466,7 +524,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$341</span> <s>$459.99</s><small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F3PQHWTZ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="tech" id="product-dji">
-<img src="https://topratedpicks.cc.cd/assets/dji-pocket3.webp" alt="DJI Osmo Pocket 3 best 4K vlogging and travel gimbal camera" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dji-pocket3.webp" alt="DJI Osmo Pocket 3 best 4K vlogging and travel gimbal camera" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dji-pocket3.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dji-pocket3-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Creator Pick</span>
 <h2>DJI Osmo Pocket 3 Vlogging Camera (Standard)</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.4</b> · 4,100 reviews</p>
@@ -479,7 +537,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$373</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CG19QXWD?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="kitchen" id="product-kitchenaid-artisan">
-<img src="https://topratedpicks.cc.cd/assets/kitchenaid-artisan.webp" alt="KitchenAid Artisan Series 5 quart tilt-head stand mixer best stand mixer pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/kitchenaid-artisan.webp" alt="KitchenAid Artisan Series 5 quart tilt-head stand mixer best stand mixer pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/kitchenaid-artisan.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/kitchenaid-artisan-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wirecutter Top Pick</span>
 <h2>KitchenAid Artisan Series 5-Qt Tilt-Head Stand Mixer KSM150PS</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 30,686 ratings</p>
@@ -492,7 +550,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$349.95</span> <s>$499.99</s><small>Checked 26 Nov 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00005UP2P?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="kitchen" id="product-le-creuset">
-<img src="https://topratedpicks.cc.cd/assets/le-creuset-dutch-oven.webp" alt="Le Creuset Signature 5.5 quart cerise red enameled cast iron Dutch oven" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/le-creuset-dutch-oven.webp" alt="Le Creuset Signature 5.5 quart cerise red enameled cast iron Dutch oven" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/le-creuset-dutch-oven.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/le-creuset-dutch-oven-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">ATK Winner</span>
 <h2>Le Creuset Signature Enameled Cast Iron Round Dutch Oven, 5.5 Qt, Cerise</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 3,033 ratings</p>
@@ -505,7 +563,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$311.88</span> <s>$454.95</s><small>Checked 16 Nov 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00VA5HG0Q?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="fitness" id="product-concept2-rowerg">
-<img src="https://topratedpicks.cc.cd/assets/concept2-rowerg.webp" alt="Concept2 RowErg indoor rowing machine PM5 monitor best rowing machine pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/concept2-rowerg.webp" alt="Concept2 RowErg indoor rowing machine PM5 monitor best rowing machine pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/concept2-rowerg.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/concept2-rowerg-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Independently Tested</span>
 <h2>Concept2 RowErg Indoor Rowing Machine with PM5 Monitor, Model 2712</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.9</b> · 12,562 ratings</p>
@@ -518,7 +576,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$990</span> <small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00NH9WEUA?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="fitness" id="product-garmin-965">
-<img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-965.webp" alt="Garmin Forerunner 965 47mm best GPS running watch AMOLED display" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/garmin-forerunner-965.webp" alt="Garmin Forerunner 965 47mm best GPS running watch AMOLED display" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-965.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/garmin-forerunner-965-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Independently Tested</span>
 <h2>Garmin Forerunner 965 GPS Running Watch, 47mm, Black / Powder Gray</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,087 ratings</p>
@@ -531,7 +589,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$449.99</span> <s>$599.99</s><small>Checked 1 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BS1XZY7T?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="smarthome" id="product-ring-floodlight">
-<img src="https://topratedpicks.cc.cd/assets/ring-floodlight-pro.webp" alt="Ring Floodlight Cam Wired Pro white best smart floodlight security camera" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ring-floodlight-pro.webp" alt="Ring Floodlight Cam Wired Pro white best smart floodlight security camera" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ring-floodlight-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ring-floodlight-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Long-Term Tested</span>
 <h2>Ring Floodlight Cam Wired Pro, White, 1 Camera</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 11,102 ratings</p>
@@ -544,7 +602,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$149.99</span> <s>$229.99</s><small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08FCWRXQR?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="smarthome" id="product-lutron-caseta">
-<img src="https://topratedpicks.cc.cd/assets/lutron-caseta.webp" alt="Lutron Caseta deluxe smart dimmer starter kit with hub best smart light switch" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/lutron-caseta.webp" alt="Lutron Caseta deluxe smart dimmer starter kit with hub best smart light switch" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/lutron-caseta.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/lutron-caseta-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Overall</span>
 <h2>Lutron Caseta Deluxe Smart Dimmer Starter Kit, 2 Dimmers + Smart Hub P-BDG-PKG2W-A</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 2,588 ratings</p>
@@ -557,7 +615,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$151.90</span> <s>$190</s><small>Checked 5 Nov 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01M3XJUAD?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="fragrance" id="product-layton">
-<img src="https://topratedpicks.cc.cd/assets/layton.webp" alt="Parfums de Marly Layton luxury perfume for men bottle — best niche men&#x27;s fragrance pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/layton.webp" alt="Parfums de Marly Layton luxury perfume for men bottle — best niche men&#x27;s fragrance pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/layton.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/layton-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Seller</span>
 <h2>Parfums de Marly Layton Eau de Parfum, 2.5 fl oz</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 585 ratings</p>
@@ -570,7 +628,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$290</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B072WCC7HB?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" data-cat="fragrance" id="product-flowerbomb">
-<img src="https://topratedpicks.cc.cd/assets/flowerbomb.webp" alt="Viktor &amp; Rolf Flowerbomb luxury floral perfume for women bottle among pink flowers" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/flowerbomb.webp" alt="Viktor &amp; Rolf Flowerbomb luxury floral perfume for women bottle among pink flowers" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/flowerbomb.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/flowerbomb-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Luxury Beauty</span>
 <h2>Viktor &amp; Rolf Flowerbomb Eau de Parfum, 3.4 fl oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 6,150 ratings</p>
@@ -583,7 +641,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$154.70</span> <s>$182</s><small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00BEG4QH2?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="home" id="product-waterpik">
-<img src="https://topratedpicks.cc.cd/assets/waterpik.webp" alt="Waterpik Aquarius best countertop water flosser for braces in white" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/waterpik.webp" alt="Waterpik Aquarius best countertop water flosser for braces in white" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/waterpik.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/waterpik-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">ADA Accepted</span>
 <h2>Waterpik Aquarius Water Flosser WP-660, White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 159,309 reviews</p>
@@ -596,7 +654,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$99.99</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00HFQQ0VU?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="home" id="product-chomchom">
-<img src="https://topratedpicks.cc.cd/assets/chomchom.webp" alt="ChomChom Roller best reusable pet hair remover for couch and furniture in black" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/chomchom.webp" alt="ChomChom Roller best reusable pet hair remover for couch and furniture in black" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/chomchom.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/chomchom-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Seller</span>
 <h2>ChomChom Roller Pet Hair Remover, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 206,218 ratings</p>
@@ -609,7 +667,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$24.99</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0C2FMZMHP?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="christmas" id="product-govee">
-<img src="https://topratedpicks.cc.cd/assets/govee-christmas-lights.webp" alt="Govee Christmas Lights 2 best smart Christmas tree lights 99 ft 300 LEDs with app control" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/govee-christmas-lights.webp" alt="Govee Christmas Lights 2 best smart Christmas tree lights 99 ft 300 LEDs with app control" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/govee-christmas-lights.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/govee-christmas-lights-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Christmas Lights</span>
 <h2>Govee Christmas Lights 2, 99FT 300LEDs Holiday String Lights, Green Wire</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.4</b> · ~1,500 ratings</p>
@@ -622,7 +680,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$84.99</span> <s>$129.99</s><small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D455QDR9?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="christmas" id="product-national-tree">
-<img src="https://topratedpicks.cc.cd/assets/national-tree-douglas.webp" alt="National Tree Company 7.5 ft pre-lit artificial Christmas tree Downswept Douglas Fir dual color LED" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/national-tree-douglas.webp" alt="National Tree Company 7.5 ft pre-lit artificial Christmas tree Downswept Douglas Fir dual color LED" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/national-tree-douglas.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/national-tree-douglas-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Christmas Tree</span>
 <h2>National Tree Company 7.5ft Pre-Lit Downswept Douglas Fir Artificial Christmas Tree, Dual Color LED</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.3</b> · 638 ratings</p>
@@ -635,7 +693,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01IRR9SYQ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="beauty" id="product-estee-lauder-anr">
-<img src="https://topratedpicks.cc.cd/assets/estee-lauder-anr.webp" alt="Estée Lauder Advanced Night Repair Serum, 1.7 fl oz — best night serum" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/estee-lauder-anr.webp" alt="Estée Lauder Advanced Night Repair Serum, 1.7 fl oz — best night serum" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/estee-lauder-anr.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/estee-lauder-anr-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Editor Tested</span>
 <h2>Estée Lauder Advanced Night Repair Serum, 1.7 fl oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 7,348 ratings</p>
@@ -648,7 +706,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$135</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08DHQCGH9?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="beauty" id="product-tatcha-dewy-cream">
-<img src="https://topratedpicks.cc.cd/assets/tatcha-dewy-cream.webp" alt="TATCHA The Dewy Skin Cream, Jumbo 75 ml — best moisturizer dry skin" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/tatcha-dewy-cream.webp" alt="TATCHA The Dewy Skin Cream, Jumbo 75 ml — best moisturizer dry skin" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/tatcha-dewy-cream.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/tatcha-dewy-cream-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">4-Week Hands-On Test</span>
 <h2>TATCHA The Dewy Skin Cream, Jumbo 75 ml</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 5,853 ratings</p>
@@ -661,7 +719,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$93</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F9BGBHFB?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="beauty" id="product-lancome-genifique">
-<img src="https://topratedpicks.cc.cd/assets/lancome-genifique.webp" alt="Lancôme Advanced Génifique Radiance Serum, 1 fl oz — best radiance serum" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/lancome-genifique.webp" alt="Lancôme Advanced Génifique Radiance Serum, 1 fl oz — best radiance serum" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/lancome-genifique.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/lancome-genifique-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Allure Best of Beauty</span>
 <h2>Lancôme Advanced Génifique Radiance Serum, 1 fl oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 3,486 ratings</p>
@@ -673,7 +731,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$89</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00X08OERO?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="beauty" id="product-kiehls-ultra-facial">
-<img src="https://topratedpicks.cc.cd/assets/kiehls-ultra-facial.webp" alt="Kiehl&#x27;s Ultra Facial Cream with 4.5% Squalane, 4.2 oz — best face cream dry skin" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/kiehls-ultra-facial.webp" alt="Kiehl&#x27;s Ultra Facial Cream with 4.5% Squalane, 4.2 oz — best face cream dry skin" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/kiehls-ultra-facial.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/kiehls-ultra-facial-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">10-Month Hands-On Test</span>
 <h2>Kiehl&#x27;s Ultra Facial Cream with 4.5% Squalane, 4.2 oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 8,486 ratings</p>
@@ -686,7 +744,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$54.60</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BJCVRT8K?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="beauty" id="product-ulike-air-10">
-<img src="https://topratedpicks.cc.cd/assets/ulike-air-10.webp" alt="Ulike Air 10 IPL Hair Removal Device, Deluxe — best IPL hair removal device" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ulike-air-10.webp" alt="Ulike Air 10 IPL Hair Removal Device, Deluxe — best IPL hair removal device" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ulike-air-10.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ulike-air-10-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Editor&#x27;s Choice</span>
 <h2>Ulike Air 10 IPL Hair Removal Device, Deluxe</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 300 ratings</p>
@@ -699,7 +757,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$319</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0G39WBP1S?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="beauty" id="product-oralb-io10">
-<img src="https://topratedpicks.cc.cd/assets/oralb-io10.webp" alt="Oral-B iO Series 10 Electric Toothbrush, Stardust White — best electric toothbrush" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/oralb-io10.webp" alt="Oral-B iO Series 10 Electric Toothbrush, Stardust White — best electric toothbrush" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/oralb-io10.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/oralb-io10-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Hands-On Reviewed</span>
 <h2>Oral-B iO Series 10 Electric Toothbrush, Stardust White</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 225 ratings</p>
@@ -712,7 +770,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$369</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0C2S65831?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="beauty" id="product-elemis-marine-cream">
-<img src="https://topratedpicks.cc.cd/assets/elemis-marine-cream.webp" alt="ELEMIS Pro-Collagen Marine Cream SPF 30 50 ml jar — Vogue tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/elemis-marine-cream.webp" alt="ELEMIS Pro-Collagen Marine Cream SPF 30 50 ml jar — Vogue tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/elemis-marine-cream.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/elemis-marine-cream-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Moisturiser with SPF</span>
 <h2>ELEMIS Pro-Collagen Marine Cream SPF 30, 50 ml</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,231 ratings</p>
@@ -725,7 +783,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$97.50</span> <s>$150</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07BMBQG73?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="beauty" id="product-oribe-gold-lust-hair-oil">
-<img src="https://topratedpicks.cc.cd/assets/oribe-gold-lust-hair-oil.webp" alt="Oribe Gold Lust Nourishing Hair Oil 100 ml — Allure Best Overall hair oil 2026" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/oribe-gold-lust-hair-oil.webp" alt="Oribe Gold Lust Nourishing Hair Oil 100 ml — Allure Best Overall hair oil 2026" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/oribe-gold-lust-hair-oil.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/oribe-gold-lust-hair-oil-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Allure Best Hair Oil</span>
 <h2>Oribe Gold Lust Nourishing Hair Oil, 3.4 oz / 100 ml</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 3,258 ratings</p>
@@ -738,7 +796,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$59</span> <small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00BH3INN0?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="beauty" id="product-dr-dennis-gross-alpha-beta-peel">
-<img src="https://topratedpicks.cc.cd/assets/dr-dennis-gross-alpha-beta-peel.webp" alt="Dr. Dennis Gross Alpha Beta Universal Daily Peel 30 treatments — Allure Best Overall exfoliating pads" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dr-dennis-gross-alpha-beta-peel.webp" alt="Dr. Dennis Gross Alpha Beta Universal Daily Peel 30 treatments — Allure Best Overall exfoliating pads" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dr-dennis-gross-alpha-beta-peel.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dr-dennis-gross-alpha-beta-peel-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Iconic Two-Step Peel</span>
 <h2>Dr. Dennis Gross Alpha Beta Universal Daily Peel, 30 Treatments</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 3,901 ratings</p>
@@ -751,7 +809,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$94</span> <small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00EFYG5VU?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="beauty" id="product-dyson-airwrap-id">
-<img src="https://topratedpicks.cc.cd/assets/dyson-airwrap-id.webp" alt="Dyson Airwrap i.d. multi-styler with attachments — Tom&#x27;s Guide Editor&#x27;s Choice pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dyson-airwrap-id.webp" alt="Dyson Airwrap i.d. multi-styler with attachments — Tom&#x27;s Guide Editor&#x27;s Choice pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dyson-airwrap-id.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dyson-airwrap-id-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Hair Multi-Styler</span>
 <h2>Dyson Airwrap i.d. Multi-Styler, 6-in-1 Dryer and Curler, Straight+Wavy, Plum/Copper</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 23 ratings</p>
@@ -764,7 +822,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$449.99</span> <s>$649.99</s><small>Checked 16 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0HDVVDGZW?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-airpods-max">
-<img src="https://topratedpicks.cc.cd/assets/airpods-max.webp" alt="Apple AirPods Max pink premium noise cancelling over-ear headphones" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/airpods-max.webp" alt="Apple AirPods Max pink premium noise cancelling over-ear headphones" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/airpods-max.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/airpods-max-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">RTINGS Tested</span>
 <h2>Apple AirPods Max Wireless Over-Ear Headphones, Pink</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 16,632 ratings</p>
@@ -777,7 +835,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$449.99</span> <s>$549</s><small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08PZJ8FZ8?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-meta-quest-3">
-<img src="https://topratedpicks.cc.cd/assets/meta-quest-3.webp" alt="Meta Quest 3 512GB mixed reality VR headset best VR headset pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/meta-quest-3.webp" alt="Meta Quest 3 512GB mixed reality VR headset best VR headset pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/meta-quest-3.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/meta-quest-3-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">IGN 9/10</span>
 <h2>Meta Quest 3 512GB Mixed Reality VR Headset</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 5,593 ratings</p>
@@ -790,7 +848,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CD1JTBSC?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-airpods-pro-2">
-<img src="https://topratedpicks.cc.cd/assets/airpods-pro-2.webp" alt="Apple AirPods Pro 2 USB-C best noise cancelling earbuds in charging case" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/airpods-pro-2.webp" alt="Apple AirPods Pro 2 USB-C best noise cancelling earbuds in charging case" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/airpods-pro-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/airpods-pro-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">RTINGS Tested</span>
 <h2>Apple AirPods Pro (2nd Generation) with USB-C Charging Case</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 28,887 ratings</p>
@@ -803,7 +861,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 4 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CHWRXH8B?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-lg-c4-oled">
-<img src="https://topratedpicks.cc.cd/assets/lg-c4-oled.webp" alt="LG OLED evo C4 55&quot; 4K Smart TV (OLED55C4PUA) — best OLED TV" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/lg-c4-oled.webp" alt="LG OLED evo C4 55&quot; 4K Smart TV (OLED55C4PUA) — best OLED TV" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/lg-c4-oled.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/lg-c4-oled-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">TechRadar Tested</span>
 <h2>LG OLED evo C4 55&quot; 4K Smart TV (OLED55C4PUA)</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 1,600+ ratings</p>
@@ -816,7 +874,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$1,029</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CVRDK4P6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-macbook-air-m4">
-<img src="https://topratedpicks.cc.cd/assets/macbook-air-m4.webp" alt="Apple MacBook Air 13&quot; (M4, 2025) — 16GB / 256GB, Midnight — best laptop" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/macbook-air-m4.webp" alt="Apple MacBook Air 13&quot; (M4, 2025) — 16GB / 256GB, Midnight — best laptop" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/macbook-air-m4.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/macbook-air-m4-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Notebookcheck 91%</span>
 <h2>Apple MacBook Air 13&quot; (M4, 2025) — 16GB / 256GB, Midnight</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · ~5,800 ratings</p>
@@ -829,7 +887,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$999</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DZD91W4F?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-dji-mini-4-pro">
-<img src="https://topratedpicks.cc.cd/assets/dji-mini-4-pro.webp" alt="DJI Mini 4 Pro Drone with DJI RC 2 Controller — best drone" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dji-mini-4-pro.webp" alt="DJI Mini 4 Pro Drone with DJI RC 2 Controller — best drone" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dji-mini-4-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dji-mini-4-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tested by TechGearLab</span>
 <h2>DJI Mini 4 Pro Drone with DJI RC 2 Controller</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 5,000+ ratings</p>
@@ -842,7 +900,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$759</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CFF1SJ3P?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-gopro-hero13">
-<img src="https://topratedpicks.cc.cd/assets/gopro-hero13.webp" alt="GoPro HERO13 Black Action Camera — best action camera" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/gopro-hero13.webp" alt="GoPro HERO13 Black Action Camera — best action camera" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/gopro-hero13.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/gopro-hero13-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Pick</span>
 <h2>GoPro HERO13 Black Action Camera</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,418 ratings</p>
@@ -855,7 +913,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$429</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DCQVQDQ7?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-switch-oled">
-<img src="https://topratedpicks.cc.cd/assets/switch-oled.webp" alt="Nintendo Switch (OLED Model) with White Joy-Con — Nintendo Switch OLED review" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/switch-oled.webp" alt="Nintendo Switch (OLED Model) with White Joy-Con — Nintendo Switch OLED review" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/switch-oled.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/switch-oled-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Trusted Reviews Tested</span>
 <h2>Nintendo Switch (OLED Model) with White Joy-Con</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 35,874 ratings</p>
@@ -868,7 +926,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$349</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B098RKWHHZ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-galaxy-watch-ultra">
-<img src="https://topratedpicks.cc.cd/assets/galaxy-watch-ultra.webp" alt="Samsung Galaxy Watch Ultra 47mm, Titanium White — best Android smartwatch" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/galaxy-watch-ultra.webp" alt="Samsung Galaxy Watch Ultra 47mm, Titanium White — best Android smartwatch" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/galaxy-watch-ultra.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/galaxy-watch-ultra-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Tested</span>
 <h2>Samsung Galaxy Watch Ultra 47mm, Titanium White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,800+ ratings</p>
@@ -881,7 +939,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$400.66</span> <s>$649.99</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D1YKFV5D?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-apple-watch-series-10">
-<img src="https://topratedpicks.cc.cd/assets/apple-watch-series-10.webp" alt="Apple Watch Series 10 GPS 46mm, Jet Black Aluminium — best Apple Watch" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/apple-watch-series-10.webp" alt="Apple Watch Series 10 GPS 46mm, Jet Black Aluminium — best Apple Watch" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/apple-watch-series-10.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/apple-watch-series-10-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Pick</span>
 <h2>Apple Watch Series 10 GPS 46mm, Jet Black Aluminium</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 5,986 ratings</p>
@@ -894,7 +952,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$429</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DGHQ2QH6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-ps5-pro">
-<img src="https://topratedpicks.cc.cd/assets/ps5-pro.webp" alt="Sony PlayStation 5 Pro Console, 2TB Digital — PS5 Pro review" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ps5-pro.webp" alt="Sony PlayStation 5 Pro Console, 2TB Digital — PS5 Pro review" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ps5-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ps5-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Editor&#x27;s Choice</span>
 <h2>Sony PlayStation 5 Pro Console, 2TB Digital</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,570 ratings</p>
@@ -907,7 +965,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DGY63Z2H?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-dji-osmo-action-5-pro">
-<img src="https://topratedpicks.cc.cd/assets/dji-osmo-action-5-pro.webp" alt="DJI Osmo Action 5 Pro Essential Combo — best action camera" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dji-osmo-action-5-pro.webp" alt="DJI Osmo Action 5 Pro Essential Combo — best action camera" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dji-osmo-action-5-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="detail" src="https://topratedpicks.cc.cd/assets/dji-osmo-action-5-pro.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Hands-On Tested</span>
 <h2>DJI Osmo Action 5 Pro Essential Combo</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,062 ratings</p>
@@ -920,7 +978,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$309</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DS2DF5S5?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-ipad-a16">
-<img src="https://topratedpicks.cc.cd/assets/ipad-a16.webp" alt="Apple iPad 11-inch (A16, 2025), 128GB Wi-Fi — best iPad" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ipad-a16.webp" alt="Apple iPad 11-inch (A16, 2025), 128GB Wi-Fi — best iPad" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ipad-a16.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ipad-a16-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Best Budget iPad</span>
 <h2>Apple iPad 11-inch (A16, 2025), 128GB Wi-Fi</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 29,898 ratings</p>
@@ -933,7 +991,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$379</span> <s>$449</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DZ75TN5F?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-apple-watch-se-3">
-<img src="https://topratedpicks.cc.cd/assets/apple-watch-se-3.webp" alt="Apple Watch SE 3 GPS smartwatch in starlight — best value Apple Watch" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/apple-watch-se-3.webp" alt="Apple Watch SE 3 GPS smartwatch in starlight — best value Apple Watch" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/apple-watch-se-3.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/apple-watch-se-3-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Value</span>
 <h2>Apple Watch SE 3 GPS Smartwatch, 40mm, Starlight Aluminum with Sand Sport Band</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 5,000+ ratings</p>
@@ -946,7 +1004,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$199</span> <s>$249</s><small>Checked 11 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0HJ9ZNRKT?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-apple-watch-series-12">
-<img src="https://topratedpicks.cc.cd/assets/apple-watch-series-12.webp" alt="Apple Watch Series 12 GPS smartwatch in black aluminum — Apple&#x27;s 2026 flagship watch" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/apple-watch-series-12.webp" alt="Apple Watch Series 12 GPS smartwatch in black aluminum — Apple&#x27;s 2026 flagship watch" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/apple-watch-series-12.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/apple-watch-series-12-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">New Flagship</span>
 <h2>Apple Watch Series 12 GPS Smartwatch, 46mm, Black Aluminum with Black Sport Band</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 578 ratings</p>
@@ -959,7 +1017,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$349.99</span> <s>$449</s><small>Checked 11 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0HJBHHY99?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-shure-mv7-plus">
-<img src="https://topratedpicks.cc.cd/assets/shure-mv7-plus.webp" alt="Shure MV7+ podcast microphone in black — MusicRadar&#x27;s overall pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/shure-mv7-plus.webp" alt="Shure MV7+ podcast microphone in black — MusicRadar&#x27;s overall pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/shure-mv7-plus.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/shure-mv7-plus-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Podcast Mic</span>
 <h2>Shure MV7+ Podcast Microphone, USB-C + XLR, Dynamic, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 1,206 ratings</p>
@@ -972,7 +1030,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$255</span> <s>$299</s><small>Checked 11 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CTJ7PVN1?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-insta360-x5">
-<img src="https://topratedpicks.cc.cd/assets/insta360-x5.webp" alt="Insta360 X5 8K 360 action camera in Midnight Black — TechRadar 5-star pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/insta360-x5.webp" alt="Insta360 X5 8K 360 action camera in Midnight Black — TechRadar 5-star pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/insta360-x5.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/insta360-x5-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best 360 Camera</span>
 <h2>Insta360 X5 360 Action Camera, 8K, Midnight Black (Standalone)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,609 ratings</p>
@@ -985,7 +1043,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$464.99</span> <s>$549.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DZCBYCNY?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-ipad-mini-a17">
-<img src="https://topratedpicks.cc.cd/assets/ipad-mini-a17.webp" alt="Apple iPad mini with A17 Pro chip in Blue — best small tablet pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ipad-mini-a17.webp" alt="Apple iPad mini with A17 Pro chip in Blue — best small tablet pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ipad-mini-a17.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ipad-mini-a17-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Small Tablet</span>
 <h2>Apple iPad mini (A17 Pro) 128GB Wi-Fi, Blue</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 3,482 ratings</p>
@@ -998,7 +1056,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$499</span> <s>$599</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DK3YF38G?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-jbl-partybox-club-120">
-<img src="https://topratedpicks.cc.cd/assets/jbl-partybox-club-120.webp" alt="JBL PartyBox Club 120 portable party speaker in Black — independently tested by RTINGS" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/jbl-partybox-club-120.webp" alt="JBL PartyBox Club 120 portable party speaker in Black — independently tested by RTINGS" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/jbl-partybox-club-120.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/jbl-partybox-club-120-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Party Speaker</span>
 <h2>JBL PartyBox Club 120 Portable Party Speaker, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 2,277 ratings</p>
@@ -1011,7 +1069,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$299.95</span> <s>$449.95</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CTD6WMXT?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-playstation-portal">
-<img src="https://topratedpicks.cc.cd/assets/playstation-portal.webp" alt="PlayStation Portal remote player in white with 8-inch screen — IGN 8/10 pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/playstation-portal.webp" alt="PlayStation Portal remote player in white with 8-inch screen — IGN 8/10 pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/playstation-portal.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/playstation-portal-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best PS5 Remote Player</span>
 <h2>PlayStation Portal Remote Player, White</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 7,588 ratings</p>
@@ -1024,7 +1082,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$249</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CJT5DJ16?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-beats-studio-pro">
-<img src="https://topratedpicks.cc.cd/assets/beats-studio-pro.webp" alt="Beats Studio Pro wireless noise cancelling headphones in black — independently tested by RTINGS" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/beats-studio-pro.webp" alt="Beats Studio Pro wireless noise cancelling headphones in black — independently tested by RTINGS" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/beats-studio-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/beats-studio-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">ANC Headphones Pick</span>
 <h2>Beats Studio Pro Wireless Headphones, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 29,739 ratings</p>
@@ -1037,7 +1095,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$199</span> <s>$299.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0C8PR4W22?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-airpods-4-anc">
-<img src="https://topratedpicks.cc.cd/assets/airpods-4-anc.webp" alt="Apple AirPods 4 with Active Noise Cancellation in open charging case — best open-ear ANC earbuds" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/airpods-4-anc.webp" alt="Apple AirPods 4 with Active Noise Cancellation in open charging case — best open-ear ANC earbuds" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/airpods-4-anc.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/airpods-4-anc-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Open-Ear ANC Earbuds</span>
 <h2>Apple AirPods 4 with Active Noise Cancellation</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 22,800 ratings</p>
@@ -1050,7 +1108,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$130.39</span> <s>$179</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DGJ7HYG1?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-bose-soundlink-flex-2">
-<img src="https://topratedpicks.cc.cd/assets/bose-soundlink-flex-2.webp" alt="Bose SoundLink Flex Bluetooth Speaker 2nd Gen in Black — TechGearLab best for most people" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/bose-soundlink-flex-2.webp" alt="Bose SoundLink Flex Bluetooth Speaker 2nd Gen in Black — TechGearLab best for most people" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/bose-soundlink-flex-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/bose-soundlink-flex-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Portable Speaker</span>
 <h2>Bose SoundLink Flex Bluetooth Speaker (2nd Gen), Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 14,000+ ratings</p>
@@ -1063,7 +1121,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$99</span> <s>$149</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D6WD2QSQ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-jackery-explorer-1000-v2">
-<img src="https://topratedpicks.cc.cd/assets/jackery-explorer-1000-v2.webp" alt="Jackery Explorer 1000 v2 portable power station 1070Wh — measured 910Wh usable" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/jackery-explorer-1000-v2.webp" alt="Jackery Explorer 1000 v2 portable power station 1070Wh — measured 910Wh usable" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/jackery-explorer-1000-v2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/jackery-explorer-1000-v2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Fast-Charging Power Station</span>
 <h2>Jackery Explorer 1000 v2 Portable Power Station, 1070Wh</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 3,782 ratings</p>
@@ -1076,7 +1134,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$559</span> <s>$799</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D7PPG25F?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-anker-prime-20k-220w">
-<img src="https://topratedpicks.cc.cd/assets/anker-prime-20k-220w.webp" alt="Anker Prime 20K 220W power bank in phantom gray with smart display — PopSci tested pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/anker-prime-20k-220w.webp" alt="Anker Prime 20K 220W power bank in phantom gray with smart display — PopSci tested pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/anker-prime-20k-220w.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/anker-prime-20k-220w-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Laptop Power Bank</span>
 <h2>Anker Prime Power Bank, 20,100mAh 3-Port Portable Charger, 220W Max Output, Phantom Gray (Base Not Included)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 906 ratings</p>
@@ -1089,7 +1147,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$119.99</span> <s>$179.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F66NH2ZX?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-jbl-charge-6">
-<img src="https://topratedpicks.cc.cd/assets/jbl-charge-6.webp" alt="JBL Charge 6 black waterproof Bluetooth speaker with carry strap — TechRadar five-star pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/jbl-charge-6.webp" alt="JBL Charge 6 black waterproof Bluetooth speaker with carry strap — TechRadar five-star pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/jbl-charge-6.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/jbl-charge-6-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Rugged Speaker</span>
 <h2>JBL Charge 6 Portable Waterproof Bluetooth Speaker, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 7,082 ratings</p>
@@ -1102,7 +1160,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$139.95</span> <s>$199.95</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DN2ZCZX6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-kindle-paperwhite-2024">
-<img src="https://topratedpicks.cc.cd/assets/kindle-paperwhite-2024.webp" alt="Amazon Kindle Paperwhite 2024 in black showing a book page — Wirecutter upgrade pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/kindle-paperwhite-2024.webp" alt="Amazon Kindle Paperwhite 2024 in black showing a book page — Wirecutter upgrade pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/kindle-paperwhite-2024.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/kindle-paperwhite-2024-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best E-Reader Gift</span>
 <h2>Amazon Kindle Paperwhite 16 GB (2024 Model), 7-inch Glare-Free Display, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 23,908 ratings</p>
@@ -1115,7 +1173,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$129.99</span> <s>$199.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CFPJYX7P?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-jbl-go-4">
-<img src="https://topratedpicks.cc.cd/assets/jbl-go-4.webp" alt="JBL Go 4 black pocket Bluetooth speaker with orange JBL logo and carry loop — RTINGS tested pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/jbl-go-4.webp" alt="JBL Go 4 black pocket Bluetooth speaker with orange JBL logo and carry loop — RTINGS tested pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/jbl-go-4.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/jbl-go-4-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Pocket Speaker</span>
 <h2>JBL Go 4 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Big JBL Pro Sound with Punchy Bass, 7-Hour Built-in Battery, Made in Part with Recycled Materials (Black)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 21,094 ratings</p>
@@ -1128,7 +1186,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$34.95</span> <s>$49.95</s><small>Checked 15 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CTNWBT1Z?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-apple-airtag-2-4pack">
-<img src="https://topratedpicks.cc.cd/assets/apple-airtag-2-4pack.webp" alt="Four Apple AirTag second generation trackers fanned out showing the Apple logo — best item tracker pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/apple-airtag-2-4pack.webp" alt="Four Apple AirTag second generation trackers fanned out showing the Apple logo — best item tracker pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/apple-airtag-2-4pack.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/apple-airtag-2-4pack-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Item Tracker</span>
 <h2>Apple AirTag (2nd Generation) - 4 Pack: Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 14,682 ratings</p>
@@ -1141,7 +1199,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$79.00</span> <s>$99.00</s><small>Checked 15 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0GJTXVN9Z?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-nintendo-switch-2">
-<img src="https://topratedpicks.cc.cd/assets/nintendo-switch-2.webp" alt="Nintendo Switch 2 console with Joy-Con 2 controllers and dock — best gaming console pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/nintendo-switch-2.webp" alt="Nintendo Switch 2 console with Joy-Con 2 controllers and dock — best gaming console pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/nintendo-switch-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/nintendo-switch-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Gaming Console</span>
 <h2>Nintendo Switch 2 Console with Joy-Con 2 Controllers</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 6,667 ratings</p>
@@ -1154,7 +1212,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$499.00</span> <small>Checked 16 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F3GWXLTS?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-samsung-990-pro-2tb">
-<img src="https://topratedpicks.cc.cd/assets/samsung-990-pro-2tb.webp" alt="Samsung 990 PRO 2TB NVMe M.2 SSD — best internal SSD pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/samsung-990-pro-2tb.webp" alt="Samsung 990 PRO 2TB NVMe M.2 SSD — best internal SSD pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/samsung-990-pro-2tb.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/samsung-990-pro-2tb-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best NVMe SSD</span>
 <h2>Samsung SSD 990 PRO 2TB, PCIe 4.0 M.2 2280, Up to 7,450 MB/s NVMe Internal Solid State Drive (MZ-V9P2T0B/AM)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 13,757 ratings</p>
@@ -1167,7 +1225,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$379.74</span> <s>$639.99</s><small>Checked 16 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BHJJ9Y77?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="tech" id="product-bose-quietcomfort-twilight-blue">
-<img src="https://topratedpicks.cc.cd/assets/bose-quietcomfort-twilight-blue.webp" alt="Bose QuietComfort wireless noise cancelling headphones in Twilight Blue — best value ANC pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/bose-quietcomfort-twilight-blue.webp" alt="Bose QuietComfort wireless noise cancelling headphones in Twilight Blue — best value ANC pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/bose-quietcomfort-twilight-blue.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/bose-quietcomfort-twilight-blue-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Value ANC Headphones</span>
 <h2>Bose QuietComfort Headphones, Wireless Bluetooth Over-Ear Noise Cancelling, Twilight Blue Limited Edition</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 23,149 ratings</p>
@@ -1180,7 +1238,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$167.00</span> <s>$359.00</s><small>Checked 16 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DZHR44J9?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-breville-oven">
-<img src="https://topratedpicks.cc.cd/assets/breville-smart-oven.webp" alt="Breville Smart Oven Air Fryer Pro BOV900 best countertop oven air fryer" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/breville-smart-oven.webp" alt="Breville Smart Oven Air Fryer Pro BOV900 best countertop oven air fryer" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/breville-smart-oven.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/breville-smart-oven-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Expert-Curated</span>
 <h2>Breville Smart Oven Air Fryer Pro BOV900BSS, Brushed Stainless Steel</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 13,000+ ratings</p>
@@ -1193,7 +1251,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$399.95</span> <small>Checked 5 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01N5UPTZS?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-all-clad-d5">
-<img src="https://topratedpicks.cc.cd/assets/all-clad-d5.webp" alt="All-Clad D5 Brushed 5-Ply Stainless Steel 10-Piece Cookware Set — best stainless steel cookware set" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/all-clad-d5.webp" alt="All-Clad D5 Brushed 5-Ply Stainless Steel 10-Piece Cookware Set — best stainless steel cookware set" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/all-clad-d5.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/all-clad-d5-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">GH Kitchen Lab Pick</span>
 <h2>All-Clad D5 Brushed 5-Ply Stainless Steel 10-Piece Cookware Set</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,383 ratings</p>
@@ -1206,7 +1264,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$999.95</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B006ZNCMBQ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-vitamix-a3500">
-<img src="https://topratedpicks.cc.cd/assets/vitamix-a3500.webp" alt="Vitamix A3500 Ascent Series Blender — best blender" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/vitamix-a3500.webp" alt="Vitamix A3500 Ascent Series Blender — best blender" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/vitamix-a3500.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/vitamix-a3500-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tested by RTINGS</span>
 <h2>Vitamix A3500 Ascent Series Blender</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 3,300 ratings</p>
@@ -1219,7 +1277,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$399</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08CF573X5?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-coway-airmega-400">
-<img src="https://topratedpicks.cc.cd/assets/coway-airmega-400.webp" alt="Coway Airmega 400 Air Purifier, White — best air purifier large room" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/coway-airmega-400.webp" alt="Coway Airmega 400 Air Purifier, White — best air purifier large room" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/coway-airmega-400.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/coway-airmega-400-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">RTINGS Tested</span>
 <h2>Coway Airmega 400 Air Purifier, White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,210 ratings</p>
@@ -1232,7 +1290,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$633.69</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01C9RIACG?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-traeger-ironwood-650">
-<img src="https://topratedpicks.cc.cd/assets/traeger-ironwood-650.webp" alt="Traeger Ironwood 650 Wood Pellet Grill — best pellet grill" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/traeger-ironwood-650.webp" alt="Traeger Ironwood 650 Wood Pellet Grill — best pellet grill" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/traeger-ironwood-650.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/traeger-ironwood-650-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Tested</span>
 <h2>Traeger Ironwood 650 Wood Pellet Grill</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 1,153 ratings</p>
@@ -1245,7 +1303,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$999</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0822BKLR4?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-anova-precision-cooker-pro">
-<img src="https://topratedpicks.cc.cd/assets/anova-precision-cooker-pro.webp" alt="Anova Precision Cooker Pro Sous Vide, 1200W — best sous vide machine" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/anova-precision-cooker-pro.webp" alt="Anova Precision Cooker Pro Sous Vide, 1200W — best sous vide machine" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/anova-precision-cooker-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/anova-precision-cooker-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Overall Tested</span>
 <h2>Anova Precision Cooker Pro Sous Vide, 1200W</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 2,489 ratings</p>
@@ -1258,7 +1316,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$199</span> <s>$399</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07QFC6LN6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-gozney-roccbox">
-<img src="https://topratedpicks.cc.cd/assets/gozney-roccbox.webp" alt="Gozney Roccbox Outdoor Pizza Oven, Black (Gas &amp; Wood) — best pizza oven" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/gozney-roccbox.webp" alt="Gozney Roccbox Outdoor Pizza Oven, Black (Gas &amp; Wood) — best pizza oven" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/gozney-roccbox.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/gozney-roccbox-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">TechGearLab 84/100</span>
 <h2>Gozney Roccbox Outdoor Pizza Oven, Black (Gas &amp; Wood)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 1,905 ratings</p>
@@ -1271,7 +1329,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$399</span> <s>$499.99</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D6PQJ2PF?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-solo-stove-pi-prime">
-<img src="https://topratedpicks.cc.cd/assets/solo-stove-pi-prime.webp" alt="Solo Stove Pi Prime Pizza Oven, Gas, Stainless Steel — best value pizza oven" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/solo-stove-pi-prime.webp" alt="Solo Stove Pi Prime Pizza Oven, Gas, Stainless Steel — best value pizza oven" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/solo-stove-pi-prime.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/solo-stove-pi-prime-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">TechGearLab 92/100</span>
 <h2>Solo Stove Pi Prime Pizza Oven, Gas, Stainless Steel</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 241 ratings</p>
@@ -1284,7 +1342,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$299.99</span> <s>$399.99</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CG2MB8YB?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-cuisinart-dfp14">
-<img src="https://topratedpicks.cc.cd/assets/cuisinart-dfp14.webp" alt="Cuisinart Custom 14-Cup Food Processor (DFP-14BCNY) — best food processor" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/cuisinart-dfp14.webp" alt="Cuisinart Custom 14-Cup Food Processor (DFP-14BCNY) — best food processor" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/cuisinart-dfp14.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/cuisinart-dfp14-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">America&#x27;s Test Kitchen Winner</span>
 <h2>Cuisinart Custom 14-Cup Food Processor (DFP-14BCNY)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 15,262 ratings</p>
@@ -1297,7 +1355,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$246.99</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01AXM4WV2?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-breville-barista-express">
-<img src="https://topratedpicks.cc.cd/assets/breville-barista-express.webp" alt="Breville Barista Express Espresso Machine (BES870XL) — best espresso machine" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/breville-barista-express.webp" alt="Breville Barista Express Espresso Machine (BES870XL) — best espresso machine" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/breville-barista-express.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="detail" src="https://topratedpicks.cc.cd/assets/breville-barista-express.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">6-Week Hands-On Test</span>
 <h2>Breville Barista Express Espresso Machine (BES870XL)</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.4</b> · 27,942 ratings</p>
@@ -1310,7 +1368,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$549.95</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00CH9QWOU?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-zojirushi-ns-zcc10">
-<img src="https://topratedpicks.cc.cd/assets/zojirushi-ns-zcc10.webp" alt="Zojirushi Neuro Fuzzy NS-ZCC10 rice cooker in White — Wirecutter top pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/zojirushi-ns-zcc10.webp" alt="Zojirushi Neuro Fuzzy NS-ZCC10 rice cooker in White — Wirecutter top pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/zojirushi-ns-zcc10.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/zojirushi-ns-zcc10-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Rice Cooker</span>
 <h2>Zojirushi Neuro Fuzzy Rice Cooker &amp; Warmer NS-ZCC10, 5.5-Cup, White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 12,000+ ratings</p>
@@ -1323,7 +1381,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$209.99</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B000A7NN4I?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-instant-pot-pro">
-<img src="https://topratedpicks.cc.cd/assets/instant-pot-pro.webp" alt="Instant Pot Pro 6-quart pressure cooker in Black — Serious Eats best pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/instant-pot-pro.webp" alt="Instant Pot Pro 6-quart pressure cooker in Black — Serious Eats best pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/instant-pot-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/instant-pot-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Pressure Cooker</span>
 <h2>Instant Pot Pro 6-Quart 10-in-1 Multi-Use Pressure Cooker, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 14,181 ratings</p>
@@ -1336,7 +1394,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$169.99</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08PQ2KWHS?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-staub-cocotte">
-<img src="https://topratedpicks.cc.cd/assets/staub-cocotte.webp" alt="Staub 5.5-quart cast iron cocotte in White Truffle — best Dutch oven pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/staub-cocotte.webp" alt="Staub 5.5-quart cast iron cocotte in White Truffle — best Dutch oven pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/staub-cocotte.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/staub-cocotte-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Dutch Oven</span>
 <h2>Staub Cast Iron Round Cocotte 5.5-Qt, White Truffle</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,647 ratings</p>
@@ -1349,7 +1407,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$306.15</span> <s>$499.95</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07XFGTF9C?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-ninja-slushi-fs301">
-<img src="https://topratedpicks.cc.cd/assets/ninja-slushi-fs301.webp" alt="Ninja SLUSHi FS301 professional frozen drink maker in black — Mashable 4.6/5 viral pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ninja-slushi-fs301.webp" alt="Ninja SLUSHi FS301 professional frozen drink maker in black — Mashable 4.6/5 viral pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ninja-slushi-fs301.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ninja-slushi-fs301-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Viral Frozen Drink Maker</span>
 <h2>Ninja SLUSHi Professional Frozen Drink Maker FS301, 88 oz, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 4,946 ratings</p>
@@ -1362,7 +1420,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$249.99</span> <s>$349.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D2LZYQ2M?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-cosori-turboblaze">
-<img src="https://topratedpicks.cc.cd/assets/cosori-turboblaze.webp" alt="COSORI TurboBlaze 6-quart air fryer in Dark Gray — independently tested by RTINGS pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/cosori-turboblaze.webp" alt="COSORI TurboBlaze 6-quart air fryer in Dark Gray — independently tested by RTINGS pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/cosori-turboblaze.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/cosori-turboblaze-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Air Fryer</span>
 <h2>COSORI TurboBlaze 6-Quart Air Fryer, Dark Gray (CAF-DC601-KUS)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 18,848 ratings</p>
@@ -1375,7 +1433,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$89.98</span> <s>$119.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0C33CHG99?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-breville-smart-grinder-pro">
-<img src="https://topratedpicks.cc.cd/assets/breville-smart-grinder-pro.webp" alt="Breville Smart Grinder Pro BCG820 in brushed stainless steel with bean hopper — TechGearLab top pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/breville-smart-grinder-pro.webp" alt="Breville Smart Grinder Pro BCG820 in brushed stainless steel with bean hopper — TechGearLab top pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/breville-smart-grinder-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/breville-smart-grinder-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Coffee Grinder</span>
 <h2>Breville Smart Grinder Pro BCG820BSS, Brushed Stainless Steel</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 7,064 ratings</p>
@@ -1388,7 +1446,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$159.95</span> <s>$199.95</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00OXGXW8O?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-ooni-koda-16">
-<img src="https://topratedpicks.cc.cd/assets/ooni-koda-16.webp" alt="Ooni Koda 16 gas pizza oven with flames over the stone deck — Wirecutter best overall pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ooni-koda-16.webp" alt="Ooni Koda 16 gas pizza oven with flames over the stone deck — Wirecutter best overall pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ooni-koda-16.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ooni-koda-16-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Pizza Oven</span>
 <h2>Ooni Koda 16 Gas Powered Pizza Oven, Propane, 16-inch</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,062 ratings</p>
@@ -1401,7 +1459,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$499</span> <s>$649</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B085LGV57D?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="kitchen" id="product-ninja-creami-nc301">
-<img src="https://topratedpicks.cc.cd/assets/ninja-creami-nc301.webp" alt="Ninja CREAMi NC301 7-in-1 ice cream maker in cloud silver with pink pint — Food Network tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ninja-creami-nc301.webp" alt="Ninja CREAMi NC301 7-in-1 ice cream maker in cloud silver with pink pint — Food Network tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ninja-creami-nc301.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ninja-creami-nc301-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Viral Ice Cream Maker</span>
 <h2>Ninja CREAMi 7-in-1 Ice Cream Maker NC301, 2 Pints, Cloud Silver</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 16,117 ratings</p>
@@ -1414,7 +1472,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$199.00</span> <s>$229.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08QXB9BH5?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-watch-ultra-2">
-<img src="https://topratedpicks.cc.cd/assets/apple-watch-ultra-2.webp" alt="Apple Watch Ultra 2 49mm blue Alpine loop best Apple Watch for fitness" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/apple-watch-ultra-2.webp" alt="Apple Watch Ultra 2 49mm blue Alpine loop best Apple Watch for fitness" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/apple-watch-ultra-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/apple-watch-ultra-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Independently Tested</span>
 <h2>Apple Watch Ultra 2 GPS + Cellular 49mm, Blue Alpine Loop, Medium</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 1,277 ratings</p>
@@ -1427,7 +1485,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$618.90</span> <s>$799</s><small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CHX9N594?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-powerblock-elite-exp">
-<img src="https://topratedpicks.cc.cd/assets/powerblock-elite-exp.webp" alt="PowerBlock Elite EXP Adjustable Dumbbells, Stage 1 (5–50 lb Pair) — best adjustable dumbbells" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/powerblock-elite-exp.webp" alt="PowerBlock Elite EXP Adjustable Dumbbells, Stage 1 (5–50 lb Pair) — best adjustable dumbbells" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/powerblock-elite-exp.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/powerblock-elite-exp-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Overall Tested</span>
 <h2>PowerBlock Elite EXP Adjustable Dumbbells, Stage 1 (5–50 lb Pair)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,675 ratings</p>
@@ -1440,7 +1498,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$339.15</span> <s>$399.99</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08G8F1Y6G?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-trx-suspension">
-<img src="https://topratedpicks.cc.cd/assets/trx-suspension.webp" alt="TRX All-in-One Suspension Training System — best suspension trainer" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/trx-suspension.webp" alt="TRX All-in-One Suspension Training System — best suspension trainer" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/trx-suspension.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/trx-suspension-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Overall Tested</span>
 <h2>TRX All-in-One Suspension Training System</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 7,038 ratings</p>
@@ -1453,7 +1511,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$132.95</span> <s>$189.95</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B002YRB35I?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-theragun-pro">
-<img src="https://topratedpicks.cc.cd/assets/theragun-pro.webp" alt="Therabody Theragun Pro Massage Gun (5th Generation) — best massage gun" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/theragun-pro.webp" alt="Therabody Theragun Pro Massage Gun (5th Generation) — best massage gun" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/theragun-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/theragun-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Tested</span>
 <h2>Therabody Theragun Pro Massage Gun (5th Generation)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 153 ratings</p>
@@ -1466,7 +1524,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$599</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0B6RL7NQJ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-assaultbike-classic">
-<img src="https://topratedpicks.cc.cd/assets/assaultbike-classic.webp" alt="ASSAULTFITNESS AssaultBike Classic Air Bike — best air bike" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/assaultbike-classic.webp" alt="ASSAULTFITNESS AssaultBike Classic Air Bike — best air bike" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/assaultbike-classic.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/assaultbike-classic-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Garage Gym Reviews Tested</span>
 <h2>ASSAULTFITNESS AssaultBike Classic Air Bike</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,462 ratings</p>
@@ -1479,7 +1537,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$699</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00F74RX40?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-theragun-prime">
-<img src="https://topratedpicks.cc.cd/assets/theragun-prime.webp" alt="Theragun Prime 6th generation massage gun in black — Wirecutter&#x27;s top pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/theragun-prime.webp" alt="Theragun Prime 6th generation massage gun in black — Wirecutter&#x27;s top pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/theragun-prime.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/theragun-prime-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Massage Gun</span>
 <h2>Theragun Prime (6th Gen) Massage Gun, Deep Tissue, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 6,819 ratings</p>
@@ -1492,7 +1550,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$209.99</span> <s>$329.99</s><small>Checked 11 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0FKCJNHWB?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-core-dumbbells">
-<img src="https://topratedpicks.cc.cd/assets/core-dumbbells.webp" alt="Core Home Fitness adjustable dumbbell set 5-50 lb pair — Wirecutter top pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/core-dumbbells.webp" alt="Core Home Fitness adjustable dumbbell set 5-50 lb pair — Wirecutter top pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/core-dumbbells.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/core-dumbbells-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Adjustable Dumbbells</span>
 <h2>Core Home Fitness Adjustable Dumbbell Set 5-50 lb, Pair</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 1,680 ratings</p>
@@ -1505,7 +1563,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$359.99</span> <s>$399.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01J8S38LW?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-garmin-forerunner-265">
-<img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-265.webp" alt="Garmin Forerunner 265 GPS running watch 46mm in Black/Powder Gray — tested by OutdoorGearLab" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/garmin-forerunner-265.webp" alt="Garmin Forerunner 265 GPS running watch 46mm in Black/Powder Gray — tested by OutdoorGearLab" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/garmin-forerunner-265.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/garmin-forerunner-265-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Value Running Watch</span>
 <h2>Garmin Forerunner 265 GPS Running Watch, 46mm, Black/Powder Gray</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 3,273 ratings</p>
@@ -1518,7 +1576,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$299.99</span> <s>$449.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BS1T9J4Y?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-theragun-mini-3">
-<img src="https://topratedpicks.cc.cd/assets/theragun-mini-3.webp" alt="Theragun Mini 3rd generation compact massage gun in Black — Good Housekeeping best compact" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/theragun-mini-3.webp" alt="Theragun Mini 3rd generation compact massage gun in Black — Good Housekeeping best compact" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/theragun-mini-3.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/theragun-mini-3-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Compact Massage Gun</span>
 <h2>Theragun Mini (3rd Gen) Massage Gun, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,995 ratings</p>
@@ -1531,7 +1589,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$142.99</span> <s>$219.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DV7JN7ZD?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-wahoo-kickr-core-2">
-<img src="https://topratedpicks.cc.cd/assets/wahoo-kickr-core-2.webp" alt="Wahoo KICKR CORE 2 direct-drive smart bike trainer with orange Zwift Cog — DC Rainmaker tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/wahoo-kickr-core-2.webp" alt="Wahoo KICKR CORE 2 direct-drive smart bike trainer with orange Zwift Cog — DC Rainmaker tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/wahoo-kickr-core-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/wahoo-kickr-core-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Value Smart Trainer</span>
 <h2>Wahoo KICKR CORE 2 Smart Trainer with Zwift Cog and Click</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 582 ratings</p>
@@ -1544,7 +1602,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$547.99</span> <s>$549.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0FLQDCR7X?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-garmin-varia-rtl515">
-<img src="https://topratedpicks.cc.cd/assets/garmin-varia-rtl515.webp" alt="Garmin Varia RTL515 rearview radar tail light with glowing red LED — DC Rainmaker tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/garmin-varia-rtl515.webp" alt="Garmin Varia RTL515 rearview radar tail light with glowing red LED — DC Rainmaker tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/garmin-varia-rtl515.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/garmin-varia-rtl515-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Bike Radar Tail Light</span>
 <h2>Garmin Varia RTL515 Rearview Radar with Tail Light</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 3,642 ratings</p>
@@ -1557,7 +1615,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$149.98</span> <s>$199.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B086TVFX1D?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fitness" id="product-garmin-fenix-8-sapphire-43">
-<img src="https://topratedpicks.cc.cd/assets/garmin-fenix-8-sapphire-43.webp" alt="Garmin fenix 8 Sapphire 43mm AMOLED multisport GPS watch — best multisport watch pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/garmin-fenix-8-sapphire-43.webp" alt="Garmin fenix 8 Sapphire 43mm AMOLED multisport GPS watch — best multisport watch pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/garmin-fenix-8-sapphire-43.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/garmin-fenix-8-sapphire-43-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Multisport Watch</span>
 <h2>Garmin fēnix 8 Sapphire 43mm AMOLED Premium Multisport GPS Smartwatch, Soft Gold with Fog Gray/Dark Sandstone Band</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 222 ratings</p>
@@ -1570,7 +1628,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$749.99</span> <s>$999.99</s><small>Checked 16 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DD64SSJS?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-levoit-400s">
-<img src="https://topratedpicks.cc.cd/assets/levoit-core-400s.webp" alt="Levoit Core 400S-P white smart air purifier best air purifier for large rooms" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/levoit-core-400s.webp" alt="Levoit Core 400S-P white smart air purifier best air purifier for large rooms" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/levoit-core-400s.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/levoit-core-400s-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">RTINGS Tested</span>
 <h2>Levoit Core 400S-P Smart Air Purifier, White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 17,569 ratings</p>
@@ -1583,7 +1641,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$189.99</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08R794ZMX?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-sonos-era-300">
-<img src="https://topratedpicks.cc.cd/assets/sonos-era-300.webp" alt="Sonos Era 300 Wireless Speaker, Black — best wireless speaker" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/sonos-era-300.webp" alt="Sonos Era 300 Wireless Speaker, Black — best wireless speaker" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/sonos-era-300.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/sonos-era-300-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Trusted Reviews Tested</span>
 <h2>Sonos Era 300 Wireless Speaker, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 4,763 ratings</p>
@@ -1596,7 +1654,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$399</span> <s>$499</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BW2LV57K?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-sonos-arc-ultra">
-<img src="https://topratedpicks.cc.cd/assets/sonos-arc-ultra.webp" alt="Sonos Arc Ultra Soundbar, Black — best soundbar" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/sonos-arc-ultra.webp" alt="Sonos Arc Ultra Soundbar, Black — best soundbar" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/sonos-arc-ultra.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/sonos-arc-ultra-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">TechRadar Tested</span>
 <h2>Sonos Arc Ultra Soundbar, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 787 ratings</p>
@@ -1609,7 +1667,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$1,099</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DFK28LBB?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-echo-show-15">
-<img src="https://topratedpicks.cc.cd/assets/echo-show-15.webp" alt="Amazon Echo Show 15 Smart Display (1st Generation) — Echo Show 15 review" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/echo-show-15.webp" alt="Amazon Echo Show 15 Smart Display (1st Generation) — Echo Show 15 review" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/echo-show-15.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/echo-show-15-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Tested</span>
 <h2>Amazon Echo Show 15 Smart Display (1st Generation)</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 17,514 ratings</p>
@@ -1622,7 +1680,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$279.99</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BHZX3TYV?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-philips-hue-starter">
-<img src="https://topratedpicks.cc.cd/assets/philips-hue-starter.webp" alt="Philips Hue White and Color Ambiance Starter Kit — Bridge + 4 A19 Bulbs — best smart light bulbs" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/philips-hue-starter.webp" alt="Philips Hue White and Color Ambiance Starter Kit — Bridge + 4 A19 Bulbs — best smart light bulbs" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/philips-hue-starter.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/philips-hue-starter-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wirecutter Pick</span>
 <h2>Philips Hue White and Color Ambiance Starter Kit — Bridge + 4 A19 Bulbs</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,444 ratings</p>
@@ -1635,7 +1693,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$199.99</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07351P1JK?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-ring-battery-doorbell-pro">
-<img src="https://topratedpicks.cc.cd/assets/ring-battery-doorbell-pro.webp" alt="Ring Battery Doorbell Pro (2024) — best video doorbell" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ring-battery-doorbell-pro.webp" alt="Ring Battery Doorbell Pro (2024) — best video doorbell" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ring-battery-doorbell-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ring-battery-doorbell-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Tested</span>
 <h2>Ring Battery Doorbell Pro (2024)</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 3,689 ratings</p>
@@ -1648,7 +1706,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$117.72</span> <s>$199.99</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0B2BY4ZG7?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-samsung-hw-q990d">
-<img src="https://topratedpicks.cc.cd/assets/samsung-hw-q990d.webp" alt="Samsung HW-Q990D 11.1.4ch Dolby Atmos Soundbar System — best Dolby Atmos soundbar" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/samsung-hw-q990d.webp" alt="Samsung HW-Q990D 11.1.4ch Dolby Atmos Soundbar System — best Dolby Atmos soundbar" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/samsung-hw-q990d.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/samsung-hw-q990d-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">TechRadar 5/5</span>
 <h2>Samsung HW-Q990D 11.1.4ch Dolby Atmos Soundbar System</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 608 ratings</p>
@@ -1661,7 +1719,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$1,999.99</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CZLZNJ86?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-sonos-sub-4">
-<img src="https://topratedpicks.cc.cd/assets/sonos-sub-4.webp" alt="Sonos Sub 4 wireless subwoofer in Black — best Sonos subwoofer pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/sonos-sub-4.webp" alt="Sonos Sub 4 wireless subwoofer in Black — best Sonos subwoofer pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/sonos-sub-4.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/sonos-sub-4-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Sonos Subwoofer</span>
 <h2>Sonos Sub 4 Wireless Subwoofer, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 547 ratings</p>
@@ -1674,7 +1732,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$719</span> <s>$899</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DFK42525?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-govee-uplighter-floor-lamp">
-<img src="https://topratedpicks.cc.cd/assets/govee-uplighter-floor-lamp.webp" alt="Govee Uplighter Floor Lamp H60B0 projecting ripple light on ceiling — TechRadar tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/govee-uplighter-floor-lamp.webp" alt="Govee Uplighter Floor Lamp H60B0 projecting ripple light on ceiling — TechRadar tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/govee-uplighter-floor-lamp.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/govee-uplighter-floor-lamp-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Smart Floor Lamp</span>
 <h2>Govee Uplighter Floor Lamp H60B0 with Matter</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,609 ratings</p>
@@ -1687,7 +1745,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$125.99</span> <s>$179.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F3NZ12GL?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-govee-glide-hexa">
-<img src="https://topratedpicks.cc.cd/assets/govee-glide-hexa.webp" alt="Govee Glide Hexa RGBIC hexagon light panels glowing in rainbow colours with phone app — TechRadar tested" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/govee-glide-hexa.webp" alt="Govee Glide Hexa RGBIC hexagon light panels glowing in rainbow colours with phone app — TechRadar tested" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/govee-glide-hexa.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/govee-glide-hexa-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best RGBIC Wall Panels</span>
 <h2>Govee Glide Hexa Light Panels RGBIC, 10 Pack</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 1,700+ ratings</p>
@@ -1700,7 +1758,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$99.99</span> <s>$179.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B09FK1GSXY?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-samsung-hw-q990f">
-<img src="https://topratedpicks.cc.cd/assets/samsung-hw-q990f.webp" alt="Samsung HW-Q990F 11.1.4 channel soundbar system with wireless subwoofer and rear speakers — RTINGS best soundbar pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/samsung-hw-q990f.webp" alt="Samsung HW-Q990F 11.1.4 channel soundbar system with wireless subwoofer and rear speakers — RTINGS best soundbar pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/samsung-hw-q990f.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/samsung-hw-q990f-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Soundbar System</span>
 <h2>Samsung Q990F 11.1.4ch Q Series Subwoofer + Rear Speaker, Wireless Dolby Atmos, Q-Symphony, Game Mode Pro, Adaptive Sound (HW-Q990F, 2025)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 874 ratings</p>
@@ -1713,7 +1771,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$1,199.00</span> <s>$1,997.99</s><small>Checked 15 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DY1XTF77?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="smarthome" id="product-amazon-echo-spot-2024">
-<img src="https://topratedpicks.cc.cd/assets/amazon-echo-spot-2024.webp" alt="Amazon Echo Spot 2024 in black showing 9:00 and weather on its round touchscreen — best smart alarm clock pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/amazon-echo-spot-2024.webp" alt="Amazon Echo Spot 2024 in black showing 9:00 and weather on its round touchscreen — best smart alarm clock pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/amazon-echo-spot-2024.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/amazon-echo-spot-2024-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Smart Alarm Clock</span>
 <h2>Amazon Echo Spot (2024 release), Smart alarm clock with vibrant sound and Alexa, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 47,992 ratings</p>
@@ -1726,7 +1784,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$44.99</span> <s>$109.99</s><small>Checked 15 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BFC7WQ6R?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-good-girl">
-<img src="https://topratedpicks.cc.cd/assets/good-girl.webp" alt="Carolina Herrera Good Girl Eau de Parfum, 2.7 oz, for Women — best perfume for women" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/good-girl.webp" alt="Carolina Herrera Good Girl Eau de Parfum, 2.7 oz, for Women — best perfume for women" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/good-girl.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/good-girl-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Carolina Herrera Good Girl Eau de Parfum, 2.7 oz, for Women</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 8,994 ratings</p>
@@ -1739,7 +1797,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$164</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01IYBVIL6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-black-orchid">
-<img src="https://topratedpicks.cc.cd/assets/black-orchid.webp" alt="Tom Ford Black Orchid Eau de Parfum, 3.4 oz, for Women — Tom Ford Black Orchid review" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/black-orchid.webp" alt="Tom Ford Black Orchid Eau de Parfum, 3.4 oz, for Women — Tom Ford Black Orchid review" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/black-orchid.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/black-orchid-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Tom Ford Black Orchid Eau de Parfum, 3.4 oz, for Women</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 933 ratings</p>
@@ -1752,7 +1810,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00BQK5N2S?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-le-male-le-parfum">
-<img src="https://topratedpicks.cc.cd/assets/le-male-le-parfum.webp" alt="Jean Paul Gaultier Le Male Le Parfum Eau de Parfum Intense, 4.2 oz, for Men — best cologne for men" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/le-male-le-parfum.webp" alt="Jean Paul Gaultier Le Male Le Parfum Eau de Parfum Intense, 4.2 oz, for Men — best cologne for men" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/le-male-le-parfum.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="detail" src="https://topratedpicks.cc.cd/assets/le-male-le-parfum.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Jean Paul Gaultier Le Male Le Parfum Eau de Parfum Intense, 4.2 oz, for Men</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 6,929 ratings</p>
@@ -1765,7 +1823,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08FBQWRYC?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-versace-eros">
-<img src="https://topratedpicks.cc.cd/assets/versace-eros.webp" alt="Versace Eros Eau de Toilette, 3.4 oz, for Men — best cologne for men" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/versace-eros.webp" alt="Versace Eros Eau de Toilette, 3.4 oz, for Men — best cologne for men" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/versace-eros.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="detail" src="https://topratedpicks.cc.cd/assets/versace-eros.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested 8.5/10</span>
 <h2>Versace Eros Eau de Toilette, 3.4 oz, for Men</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 24,518 ratings</p>
@@ -1778,7 +1836,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00B4TR3KG?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-stronger-with-you-intensely">
-<img src="https://topratedpicks.cc.cd/assets/stronger-with-you-intensely.webp" alt="Emporio Armani Stronger With You Intensely Eau de Parfum, 3.3 oz, for Men — best winter cologne" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/stronger-with-you-intensely.webp" alt="Emporio Armani Stronger With You Intensely Eau de Parfum, 3.3 oz, for Men — best winter cologne" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/stronger-with-you-intensely.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/stronger-with-you-intensely-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Emporio Armani Stronger With You Intensely Eau de Parfum, 3.3 oz, for Men</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 2,864 ratings</p>
@@ -1791,7 +1849,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DBRSBNRZ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-la-vie-est-belle">
-<img src="https://topratedpicks.cc.cd/assets/la-vie-est-belle.webp" alt="Lancôme La Vie Est Belle Eau de Parfum, 1 fl oz, for Women — best perfume for women" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/la-vie-est-belle.webp" alt="Lancôme La Vie Est Belle Eau de Parfum, 1 fl oz, for Women — best perfume for women" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/la-vie-est-belle.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/la-vie-est-belle-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Lancôme La Vie Est Belle Eau de Parfum, 1 fl oz, for Women</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 27,457 ratings</p>
@@ -1804,7 +1862,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07NRB4NB6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-dior-sauvage-edp">
-<img src="https://topratedpicks.cc.cd/assets/dior-sauvage-edp.webp" alt="Christian Dior Sauvage Eau de Parfum, 3.4 oz, for Men — best cologne for men" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dior-sauvage-edp.webp" alt="Christian Dior Sauvage Eau de Parfum, 3.4 oz, for Men — best cologne for men" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dior-sauvage-edp.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dior-sauvage-edp-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Wear-Tested Review</span>
 <h2>Christian Dior Sauvage Eau de Parfum, 3.4 oz, for Men</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 29,163 ratings</p>
@@ -1817,7 +1875,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B079TQS99Q?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-acqua-di-gio">
-<img src="https://topratedpicks.cc.cd/assets/acqua-di-gio.webp" alt="Giorgio Armani Acqua di Gio eau de toilette 3.3 fl oz bottle — best fresh fragrance" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/acqua-di-gio.webp" alt="Giorgio Armani Acqua di Gio eau de toilette 3.3 fl oz bottle — best fresh fragrance" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/acqua-di-gio.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/acqua-di-gio-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Fresh Fragrance</span>
 <h2>Giorgio Armani Acqua di Giò Eau de Toilette, 3.3 fl oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 26,517 ratings</p>
@@ -1830,7 +1888,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$110.50</span> <s>$130</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B000E7YK5K?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-ysl-black-opium">
-<img src="https://topratedpicks.cc.cd/assets/ysl-black-opium.webp" alt="Yves Saint Laurent Black Opium eau de parfum 3 oz glitter bottle" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ysl-black-opium.webp" alt="Yves Saint Laurent Black Opium eau de parfum 3 oz glitter bottle" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ysl-black-opium.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ysl-black-opium-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Evening Fragrance</span>
 <h2>Yves Saint Laurent Black Opium Eau de Parfum, 3.0 oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 6,270 ratings</p>
@@ -1843,7 +1901,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$101.99</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00NBK5JHK?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-valentino-donna-born-in-roma">
-<img src="https://topratedpicks.cc.cd/assets/valentino-donna-born-in-roma.webp" alt="Valentino Donna Born in Roma eau de parfum pink studded bottle — trending vanilla perfume" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/valentino-donna-born-in-roma.webp" alt="Valentino Donna Born in Roma eau de parfum pink studded bottle — trending vanilla perfume" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/valentino-donna-born-in-roma.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/valentino-donna-born-in-roma-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Trending Vanilla Perfume</span>
 <h2>Valentino Donna Born in Roma Eau de Parfum, 3.4 oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 4,080 ratings</p>
@@ -1856,7 +1914,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$144</span> <s>$180</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07YCLHHB4?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-valentino-uomo-born-in-roma">
-<img src="https://topratedpicks.cc.cd/assets/valentino-uomo-born-in-roma.webp" alt="Valentino Uomo Born in Roma eau de toilette 3.4 oz black studded bottle" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/valentino-uomo-born-in-roma.webp" alt="Valentino Uomo Born in Roma eau de toilette 3.4 oz black studded bottle" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/valentino-uomo-born-in-roma.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/valentino-uomo-born-in-roma-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Designer EDT for Men</span>
 <h2>Valentino Uomo Born in Roma Eau de Toilette, 3.4 oz</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 4,521 ratings</p>
@@ -1869,7 +1927,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$110.40</span> <s>$138</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B07YDGWWPL?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-replica-jazz-club">
-<img src="https://topratedpicks.cc.cd/assets/replica-jazz-club.webp" alt="Maison Margiela Replica Jazz Club eau de toilette 30 ml bottle with box" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/replica-jazz-club.webp" alt="Maison Margiela Replica Jazz Club eau de toilette 30 ml bottle with box" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/replica-jazz-club.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/replica-jazz-club-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Winter Gift Scent</span>
 <h2>Maison Margiela Replica Jazz Club Eau de Toilette, 1 oz / 30 ml</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,615 ratings</p>
@@ -1882,7 +1940,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$89</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08R2CSXH1?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-glossier-you-edp">
-<img src="https://topratedpicks.cc.cd/assets/glossier-you-edp.webp" alt="Glossier You Eau de Parfum 50 ml thumbprint bottle — cult skin scent perfume" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/glossier-you-edp.webp" alt="Glossier You Eau de Parfum 50 ml thumbprint bottle — cult skin scent perfume" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/glossier-you-edp.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/glossier-you-edp-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Cult Skin Scent</span>
 <h2>Glossier You Eau de Parfum, 1.7 fl oz / 50 ml</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 669 ratings</p>
@@ -1895,7 +1953,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$82</span> <small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0GFGL26JD?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="fragrance" id="product-azzaro-most-wanted-parfum">
-<img src="https://topratedpicks.cc.cd/assets/azzaro-most-wanted-parfum.webp" alt="Azzaro The Most Wanted Parfum 100 ml matte black bottle — top-rated winter cologne for men" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/azzaro-most-wanted-parfum.webp" alt="Azzaro The Most Wanted Parfum 100 ml matte black bottle — top-rated winter cologne for men" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/azzaro-most-wanted-parfum.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/azzaro-most-wanted-parfum-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Winter Compliment Magnet</span>
 <h2>Azzaro The Most Wanted Parfum, 3.4 fl oz / 100 ml</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 12,022 ratings</p>
@@ -1908,7 +1966,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$116</span> <s>$145</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B09VN62HF3?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="home" id="product-dash">
-<img src="https://topratedpicks.cc.cd/assets/dash-waffle.webp" alt="DASH best mini waffle maker in white next to a stack of waffles" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dash-waffle.webp" alt="DASH best mini waffle maker in white next to a stack of waffles" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dash-waffle.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dash-waffle-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Viral Pick</span>
 <h2>DASH Mini Waffle Maker, White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 126,892 ratings</p>
@@ -1921,7 +1979,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$12.99</span> <small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B018QROXLK?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="home" id="product-scrubdaddy">
-<img src="https://topratedpicks.cc.cd/assets/scrub-daddy.webp" alt="Scrub Daddy Colors best kitchen scrub sponges, 3 pack" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/scrub-daddy.webp" alt="Scrub Daddy Colors best kitchen scrub sponges, 3 pack" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/scrub-daddy.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/scrub-daddy-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Overall Sponge</span>
 <h2>Scrub Daddy Colors Kitchen Sponges, 3 Count</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · ~71,900 ratings</p>
@@ -1934,7 +1992,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$13.99</span> <small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00PHH3HVK?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="home" id="product-oster">
-<img src="https://topratedpicks.cc.cd/assets/oster-wine.webp" alt="Oster best cordless electric wine opener in silver on its charging base" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/oster-wine.webp" alt="Oster best cordless electric wine opener in silver on its charging base" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/oster-wine.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/oster-wine-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">#1 Best Seller</span>
 <h2>Oster Cordless Electric Wine Opener, Silver</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.4</b> · ~50,700 ratings</p>
@@ -1947,7 +2005,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$17.99</span> <s>~$29.36</s><small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B003YFI0O6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="home" id="product-solo-stove-bonfire">
-<img src="https://topratedpicks.cc.cd/assets/solo-stove-bonfire.webp" alt="Solo Stove Bonfire 2.0 smokeless fire pit with stand in stainless steel" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/solo-stove-bonfire.webp" alt="Solo Stove Bonfire 2.0 smokeless fire pit with stand in stainless steel" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/solo-stove-bonfire.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/solo-stove-bonfire-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Smokeless Fire Pit</span>
 <h2>Solo Stove Bonfire 2.0 Smokeless Fire Pit with Stand, 19.5&quot;, Stainless</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 2,000+ ratings</p>
@@ -1960,7 +2018,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$249.99</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0B7BFJ5Y6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="home" id="product-yeti-tundra-45">
-<img src="https://topratedpicks.cc.cd/assets/yeti-tundra-45.webp" alt="YETI Tundra 45 hard cooler in Navy — best hard cooler pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/yeti-tundra-45.webp" alt="YETI Tundra 45 hard cooler in Navy — best hard cooler pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/yeti-tundra-45.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/yeti-tundra-45-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Hard Cooler</span>
 <h2>YETI Tundra 45 Hard Cooler, Navy</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 4,872 ratings</p>
@@ -1973,7 +2031,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$325</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0842CNQ94?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="home" id="product-coop-original-pillow">
-<img src="https://topratedpicks.cc.cd/assets/coop-original-pillow.webp" alt="Coop Home Goods Original adjustable pillow in Queen — Good Housekeeping best overall" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/coop-original-pillow.webp" alt="Coop Home Goods Original adjustable pillow in Queen — Good Housekeeping best overall" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/coop-original-pillow.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/coop-original-pillow-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Adjustable Pillow</span>
 <h2>Coop Home Goods Original Adjustable Pillow, Queen</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 64,239 ratings</p>
@@ -1986,7 +2044,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$89</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00EINBSEW?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="home" id="product-winix-5500-2">
-<img src="https://topratedpicks.cc.cd/assets/winix-5500-2.webp" alt="Winix 5500-2 True HEPA air purifier in black — independently tested by RTINGS" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/winix-5500-2.webp" alt="Winix 5500-2 True HEPA air purifier in black — independently tested by RTINGS" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/winix-5500-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/winix-5500-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Value Air Purifier</span>
 <h2>Winix 5500-2 Air Purifier with True HEPA and PlasmaWave</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 32,700 ratings</p>
@@ -1999,7 +2057,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$156</span> <s>$249.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B01D8DAYII?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="home" id="product-coway-airmega-mighty2">
-<img src="https://topratedpicks.cc.cd/assets/coway-airmega-mighty2.webp" alt="Coway Airmega Mighty2 AP-1512N white air purifier with round front grille — Wirecutter top pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/coway-airmega-mighty2.webp" alt="Coway Airmega Mighty2 AP-1512N white air purifier with round front grille — Wirecutter top pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/coway-airmega-mighty2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/coway-airmega-mighty2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Air Purifier</span>
 <h2>COWAY Airmega Mighty2 Air Purifier, Next Gen of AP-1512HH, for Large Room &amp; Home, HEPA and Active Carbon, AP-1512N(W), White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 28,939 ratings</p>
@@ -2012,7 +2070,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$269.99</span> <small>Checked 15 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0GS7FF1D6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="christmas" id="product-lego-poinsettia">
-<img src="https://topratedpicks.cc.cd/assets/lego-poinsettia.webp" alt="LEGO Icons Poinsettia 10370 Christmas table centerpiece decoration in woven basket pot" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/lego-poinsettia.webp" alt="LEGO Icons Poinsettia 10370 Christmas table centerpiece decoration in woven basket pot" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/lego-poinsettia.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/lego-poinsettia-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Christmas Decor</span>
 <h2>LEGO Icons Poinsettia Building Set 10370, Christmas Table Centerpiece</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.9</b> · 3,054 ratings</p>
@@ -2025,7 +2083,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$28.49</span> <s>$49.99</s><small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CYM2Y154?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="christmas" id="product-yankee">
-<img src="https://topratedpicks.cc.cd/assets/yankee-balsam-cedar.webp" alt="Yankee Candle Balsam and Cedar best Christmas tree scented candle 22 oz large jar" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/yankee-balsam-cedar.webp" alt="Yankee Candle Balsam and Cedar best Christmas tree scented candle 22 oz large jar" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/yankee-balsam-cedar.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/yankee-balsam-cedar-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Christmas Candle</span>
 <h2>Yankee Candle Balsam &amp; Cedar Scented Candle, 22oz Large Jar</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,892 ratings</p>
@@ -2038,7 +2096,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$14.99</span> <s>$24.99</s><small>Checked 3 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F3DPXQP1?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="christmas" id="product-burts-bees">
-<img src="https://topratedpicks.cc.cd/assets/burts-bees-classics.webp" alt="Burt&#x27;s Bees Classics gift set 6 products in giftable tin best stocking stuffer Christmas gift" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/burts-bees-classics.webp" alt="Burt&#x27;s Bees Classics gift set 6 products in giftable tin best stocking stuffer Christmas gift" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/burts-bees-classics.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/burts-bees-classics-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Stocking Stuffer</span>
 <h2>Burt&#x27;s Bees Classics Gift Set, 6 Products in Giftable Tin</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 19,000+ ratings</p>
@@ -2051,7 +2109,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$21.75</span> <s>$25</s><small>Checked 5 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B00VK5SG46?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="christmas" id="product-owala">
-<img src="https://topratedpicks.cc.cd/assets/owala-freesip.webp" alt="Owala FreeSip 24 oz Denim insulated water bottle best Christmas gift with straw" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/owala-freesip.webp" alt="Owala FreeSip 24 oz Denim insulated water bottle best Christmas gift with straw" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/owala-freesip.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/owala-freesip-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Trending Gift</span>
 <h2>Owala FreeSip Insulated Stainless Steel Water Bottle, 24 oz, Denim</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 145,758 ratings</p>
@@ -2064,7 +2122,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$29.99</span> <small>Checked 14 Nov 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BZYCJK89?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="christmas" id="product-twinkly-strings">
-<img src="https://topratedpicks.cc.cd/assets/twinkly-strings.webp" alt="Twinkly Strings 600 LED RGB smart Christmas lights with app controller" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/twinkly-strings.webp" alt="Twinkly Strings 600 LED RGB smart Christmas lights with app controller" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/twinkly-strings.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/twinkly-strings-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Smart Christmas Lights</span>
 <h2>Twinkly Strings 600 LED RGB Smart Christmas Lights, 157.5 ft, Green Wire</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 7,453 ratings</p>
@@ -2077,7 +2135,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B086XJ1RSY?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="christmas" id="product-magna-tiles-classic-100">
-<img src="https://topratedpicks.cc.cd/assets/magna-tiles-classic-100.webp" alt="MAGNA-TILES Classic 100-piece magnetic building set box — Wirecutter top pick Christmas gift" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/magna-tiles-classic-100.webp" alt="MAGNA-TILES Classic 100-piece magnetic building set box — Wirecutter top pick Christmas gift" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/magna-tiles-classic-100.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/magna-tiles-classic-100-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Magnetic Tiles Gift</span>
 <h2>MAGNA-TILES Classic 100-Piece Magnetic Building Set</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.9</b> · 11,392 ratings</p>
@@ -2090,7 +2148,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$119.99</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B000CBSNRY?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="christmas" id="product-micro-maxi-deluxe-foldable-led">
-<img src="https://topratedpicks.cc.cd/assets/micro-maxi-deluxe-foldable-led.webp" alt="Micro Kickboard Maxi Deluxe Foldable LED scooter in Purple — Wirecutter top kids scooter pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/micro-maxi-deluxe-foldable-led.webp" alt="Micro Kickboard Maxi Deluxe Foldable LED scooter in Purple — Wirecutter top kids scooter pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/micro-maxi-deluxe-foldable-led.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/micro-maxi-deluxe-foldable-led-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Kids Scooter</span>
 <h2>Micro Kickboard Maxi Deluxe Foldable LED Scooter, Purple</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 2,111 ratings</p>
@@ -2103,7 +2161,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$179.99</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B089DPYJJ8?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card hidden-card" data-cat="christmas" id="product-aura-carver-mat">
-<img src="https://topratedpicks.cc.cd/assets/aura-carver-mat.webp" alt="Aura Carver Mat 10.1 inch digital photo frame with black mat — Wirecutter top Christmas gift for parents" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/aura-carver-mat.webp" alt="Aura Carver Mat 10.1 inch digital photo frame with black mat — Wirecutter top Christmas gift for parents" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/aura-carver-mat.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/aura-carver-mat-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Christmas Gift for Parents</span>
 <h2>Aura Carver Mat 10.1&quot; Digital Photo Frame, Black Mat</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 14,319 ratings</p>
@@ -2227,4 +2285,13 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 let shown=12;const cards=[...document.querySelectorAll('#grid .card')];const btn=document.getElementById('seeMore');const left=document.getElementById('left');
 function upd(){left.textContent='('+(cards.length-shown)+' more)';if(shown>=cards.length)btn.style.display='none';}
 btn.onclick=()=>{cards.slice(shown,shown+24).forEach(c=>c.classList.remove('hidden-card'));shown=Math.min(cards.length,shown+24);upd();};upd();
-</script></body></html>
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.gthumbs button'); if(!b) return;
+ var g=b.closest('.gallery'), m=g.querySelector('.gmain'), im=b.querySelector('img');
+ m.src=im.src; m.classList.toggle('detail',im.classList.contains('detail'));
+ g.querySelectorAll('.gthumbs button').forEach(function(x){x.classList.toggle('on',x===b)});
+});
+</script>
+</body></html>

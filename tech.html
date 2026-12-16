@@ -326,13 +326,71 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
  .foot-in{grid-template-columns:1fr 1fr;padding:30px 16px 20px}
 }
 @media(max-width:420px){.hero h1{font-size:27px}.hero .whybuy{font-size:19px}.foot-in{grid-template-columns:1fr}}
+
+/* ===== compact cards + 2-image gallery (16 Dec, Salman) ===== */
+.grid{grid-template-columns:repeat(4,1fr)!important;gap:14px!important}
+.card{border-radius:18px!important}
+.card .pad{padding:12px!important;gap:6px!important}
+.card h2{font-size:15.5px!important;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .verdict{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13.5px}
+.card .best{font-size:13px}
+.card .pros{font-size:12.5px;line-height:1.45;padding-left:16px}
+.card .rate{font-size:13px}
+.card .badge{font-size:10.5px;padding:4px 8px}
+.card .price{font-size:18px!important}
+.card .buy{padding:10px 13px!important;font-size:13.5px}
+.gallery{position:relative;background:radial-gradient(120% 100% at 50% 0,#fff 55%,#fdf3e7 100%)}
+.gallery .gmain{width:100%;aspect-ratio:4/3;object-fit:contain;padding:10px;display:block;
+ filter:contrast(1.06) saturate(1.08);image-rendering:auto}
+.gallery .gmain.detail{object-fit:cover;padding:0;transform:scale(1.35)}
+.gthumbs{display:flex;gap:6px;padding:0 10px 10px}
+.gthumbs button{flex:0 0 52px;height:42px;padding:2px;border:2px solid #ead9c8;border-radius:10px;background:#fff;cursor:pointer;overflow:hidden}
+.gthumbs button.on{border-color:var(--accent,#d63384)}
+.gthumbs img{width:100%;height:100%;object-fit:contain;display:block;filter:contrast(1.05) saturate(1.06)}
+.gthumbs img.detail{object-fit:cover;transform:scale(1.5)}
+.avoid .gallery .gmain{aspect-ratio:4/3}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:640px){
+ .grid{grid-template-columns:repeat(2,1fr)!important;gap:10px!important}
+ .card .pad{padding:10px!important}
+ .card h2{font-size:13.5px!important}
+ .card .verdict{font-size:12px;-webkit-line-clamp:3}
+ .card .best{display:none}
+ .card .pros{display:none}
+ .card .buyrow{flex-direction:column;align-items:stretch!important;gap:8px}
+ .card .buy{width:100%}
+ .gthumbs button{flex-basis:44px;height:36px}
+}
+
+/* ===== banner like earlier beautiful: designed font IN banner, no glass cover ===== */
+.hero::after{display:none!important}
+.hero-text{background:none!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;
+ max-width:min(44%,520px)!important;padding:clamp(18px,3vw,38px)!important;margin:2% 0 2% 2%!important}
+.hero h1{font-family:Fraunces,Georgia,serif!important;font-style:italic;font-weight:640;
+ text-shadow:0 2px 18px rgba(255,251,247,.85),0 1px 3px rgba(255,251,247,.9)}
+.cat-fragrance .hero h1{text-shadow:0 2px 18px rgba(0,0,20,.7)}
+.hero .whybuy{font-family:Caveat,cursive!important;text-shadow:0 1px 10px rgba(255,251,247,.9)}
+.hero-eyebrow{font-family:Inter,sans-serif;letter-spacing:.24em}
+@media(max-width:700px){
+ .hero{aspect-ratio:auto!important;min-height:340px;background-position:72% center!important}
+ .hero-text{max-width:78%!important;padding:18px!important}
+ .hero h1{font-size:34px!important}
+ .hero .whybuy{font-size:24px!important}
+}
+/* home: earlier beautiful banner image with baked designed font, fully visible */
+.hero-home{background:#07332b!important}
+.hero-home img.bg{width:100%!important;height:auto!important;aspect-ratio:2000/1104;object-fit:cover;display:block}
+.hero-home .inner{position:static!important;background:linear-gradient(135deg,#07332b,#0a4a3a);padding:18px 22px 22px!important}
+.hero-home .eyebrow,.hero-home h1,.hero-home .hand{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hero-home .stats b{color:#fbbf24!important}
+.hero-home .stats span{color:#fff!important}
 </style></head><body class="cat-tech" style="--accent:#075985;--tint:#eaf6ff">
 <header><div class="nav"><a class="logo" href="index.html">Top Rated <span>Picks</span></a><nav><a href="index.html">Home</a><a class="" href="beauty.html">Beauty</a><a class="on" href="tech.html">Tech</a><a class="" href="kitchen.html">Kitchen</a><a class="" href="fitness.html">Fitness</a><a class="" href="smarthome.html">Smart Home</a><a class="" href="fragrance.html">Fragrance</a><a class="" href="home.html">Home & Health</a><a class="" href="christmas.html">Christmas</a><a href="dont-buy.html" style="color:#b91c1c">✕ Don't Buy</a></nav></div></header>
 <main class="wrap">
 <section class="hero" style="background-image:url('assets/banner-tech-bg.webp')" aria-label="TECH banner"><div class="hero-text" style="color:#075985"><div class="hero-eyebrow">TECH · TOP RATED PICKS</div><h1>Tech worth<br>upgrading for</h1><div class="whybuy"><span>why buy these?</span><ul><li>expert-curated, not just hyped</li><li>real buyer ratings checked</li><li>gear creators actually use</li></ul></div><div class="hero-cta"><a href="#picks">See the 34 picks ↓</a><span class="hero-chip">★ 34 checked picks</span></div></div></section>
 <p class="sub">34 tech picks only — every one checked against independent tests and real buyer ratings. No filler, no fake stars.</p><div class="trust"><div><b><i>✓</i>Expert-curated first</b><span>Curated from independent expert tests — we don’t test products ourselves.</span></div><div><b><i>★</i>Real buyer ratings</b><span>Printed exactly as checked — no borrowed stars.</span></div><div><b><i>⚖</i>Honest trade-offs</b><span>Every pick lists its cons, not just the hype.</span></div></div><div class="section-head" id="picks"><h2>The Tech picks</h2><span class="hand">ranked — start with #1 ↓</span></div>
 <section class="grid"><article class="card" id="product-sony">
-<img src="https://topratedpicks.cc.cd/assets/sony-xm6.webp" alt="Sony WH-1000XM6 best noise cancelling wireless headphones in black" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/sony-xm6.webp" alt="Sony WH-1000XM6 best noise cancelling wireless headphones in black" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/sony-xm6.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/sony-xm6-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Expert-Curated</span>
 <h2>Sony WH-1000XM6 Noise Cancelling Headphones, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.2</b> · 4,130 reviews</p>
@@ -345,7 +403,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$341</span> <s>$459.99</s><small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F3PQHWTZ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-dji">
-<img src="https://topratedpicks.cc.cd/assets/dji-pocket3.webp" alt="DJI Osmo Pocket 3 best 4K vlogging and travel gimbal camera" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dji-pocket3.webp" alt="DJI Osmo Pocket 3 best 4K vlogging and travel gimbal camera" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dji-pocket3.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dji-pocket3-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Creator Pick</span>
 <h2>DJI Osmo Pocket 3 Vlogging Camera (Standard)</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.4</b> · 4,100 reviews</p>
@@ -358,7 +416,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$373</span> <small>Checked 8 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CG19QXWD?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-airpods-max">
-<img src="https://topratedpicks.cc.cd/assets/airpods-max.webp" alt="Apple AirPods Max pink premium noise cancelling over-ear headphones" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/airpods-max.webp" alt="Apple AirPods Max pink premium noise cancelling over-ear headphones" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/airpods-max.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/airpods-max-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">RTINGS Tested</span>
 <h2>Apple AirPods Max Wireless Over-Ear Headphones, Pink</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 16,632 ratings</p>
@@ -371,7 +429,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$449.99</span> <s>$549</s><small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B08PZJ8FZ8?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-meta-quest-3">
-<img src="https://topratedpicks.cc.cd/assets/meta-quest-3.webp" alt="Meta Quest 3 512GB mixed reality VR headset best VR headset pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/meta-quest-3.webp" alt="Meta Quest 3 512GB mixed reality VR headset best VR headset pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/meta-quest-3.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/meta-quest-3-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">IGN 9/10</span>
 <h2>Meta Quest 3 512GB Mixed Reality VR Headset</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 5,593 ratings</p>
@@ -384,7 +442,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 9 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CD1JTBSC?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-airpods-pro-2">
-<img src="https://topratedpicks.cc.cd/assets/airpods-pro-2.webp" alt="Apple AirPods Pro 2 USB-C best noise cancelling earbuds in charging case" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/airpods-pro-2.webp" alt="Apple AirPods Pro 2 USB-C best noise cancelling earbuds in charging case" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/airpods-pro-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/airpods-pro-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">RTINGS Tested</span>
 <h2>Apple AirPods Pro (2nd Generation) with USB-C Charging Case</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 28,887 ratings</p>
@@ -397,7 +455,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 4 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CHWRXH8B?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-lg-c4-oled">
-<img src="https://topratedpicks.cc.cd/assets/lg-c4-oled.webp" alt="LG OLED evo C4 55&quot; 4K Smart TV (OLED55C4PUA) — best OLED TV" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/lg-c4-oled.webp" alt="LG OLED evo C4 55&quot; 4K Smart TV (OLED55C4PUA) — best OLED TV" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/lg-c4-oled.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/lg-c4-oled-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">TechRadar Tested</span>
 <h2>LG OLED evo C4 55&quot; 4K Smart TV (OLED55C4PUA)</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 1,600+ ratings</p>
@@ -410,7 +468,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$1,029</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CVRDK4P6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-macbook-air-m4">
-<img src="https://topratedpicks.cc.cd/assets/macbook-air-m4.webp" alt="Apple MacBook Air 13&quot; (M4, 2025) — 16GB / 256GB, Midnight — best laptop" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/macbook-air-m4.webp" alt="Apple MacBook Air 13&quot; (M4, 2025) — 16GB / 256GB, Midnight — best laptop" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/macbook-air-m4.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/macbook-air-m4-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Notebookcheck 91%</span>
 <h2>Apple MacBook Air 13&quot; (M4, 2025) — 16GB / 256GB, Midnight</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · ~5,800 ratings</p>
@@ -423,7 +481,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$999</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DZD91W4F?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-dji-mini-4-pro">
-<img src="https://topratedpicks.cc.cd/assets/dji-mini-4-pro.webp" alt="DJI Mini 4 Pro Drone with DJI RC 2 Controller — best drone" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dji-mini-4-pro.webp" alt="DJI Mini 4 Pro Drone with DJI RC 2 Controller — best drone" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dji-mini-4-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/dji-mini-4-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tested by TechGearLab</span>
 <h2>DJI Mini 4 Pro Drone with DJI RC 2 Controller</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 5,000+ ratings</p>
@@ -436,7 +494,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$759</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CFF1SJ3P?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-gopro-hero13">
-<img src="https://topratedpicks.cc.cd/assets/gopro-hero13.webp" alt="GoPro HERO13 Black Action Camera — best action camera" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/gopro-hero13.webp" alt="GoPro HERO13 Black Action Camera — best action camera" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/gopro-hero13.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/gopro-hero13-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Pick</span>
 <h2>GoPro HERO13 Black Action Camera</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,418 ratings</p>
@@ -449,7 +507,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$429</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DCQVQDQ7?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-switch-oled">
-<img src="https://topratedpicks.cc.cd/assets/switch-oled.webp" alt="Nintendo Switch (OLED Model) with White Joy-Con — Nintendo Switch OLED review" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/switch-oled.webp" alt="Nintendo Switch (OLED Model) with White Joy-Con — Nintendo Switch OLED review" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/switch-oled.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/switch-oled-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Trusted Reviews Tested</span>
 <h2>Nintendo Switch (OLED Model) with White Joy-Con</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.8</b> · 35,874 ratings</p>
@@ -462,7 +520,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$349</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B098RKWHHZ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-galaxy-watch-ultra">
-<img src="https://topratedpicks.cc.cd/assets/galaxy-watch-ultra.webp" alt="Samsung Galaxy Watch Ultra 47mm, Titanium White — best Android smartwatch" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/galaxy-watch-ultra.webp" alt="Samsung Galaxy Watch Ultra 47mm, Titanium White — best Android smartwatch" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/galaxy-watch-ultra.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/galaxy-watch-ultra-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Tested</span>
 <h2>Samsung Galaxy Watch Ultra 47mm, Titanium White</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 1,800+ ratings</p>
@@ -475,7 +533,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$400.66</span> <s>$649.99</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D1YKFV5D?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-apple-watch-series-10">
-<img src="https://topratedpicks.cc.cd/assets/apple-watch-series-10.webp" alt="Apple Watch Series 10 GPS 46mm, Jet Black Aluminium — best Apple Watch" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/apple-watch-series-10.webp" alt="Apple Watch Series 10 GPS 46mm, Jet Black Aluminium — best Apple Watch" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/apple-watch-series-10.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/apple-watch-series-10-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Pick</span>
 <h2>Apple Watch Series 10 GPS 46mm, Jet Black Aluminium</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 5,986 ratings</p>
@@ -488,7 +546,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$429</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DGHQ2QH6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-ps5-pro">
-<img src="https://topratedpicks.cc.cd/assets/ps5-pro.webp" alt="Sony PlayStation 5 Pro Console, 2TB Digital — PS5 Pro review" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ps5-pro.webp" alt="Sony PlayStation 5 Pro Console, 2TB Digital — PS5 Pro review" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ps5-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ps5-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Editor&#x27;s Choice</span>
 <h2>Sony PlayStation 5 Pro Console, 2TB Digital</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,570 ratings</p>
@@ -501,7 +559,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price muted">See price</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DGY63Z2H?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-dji-osmo-action-5-pro">
-<img src="https://topratedpicks.cc.cd/assets/dji-osmo-action-5-pro.webp" alt="DJI Osmo Action 5 Pro Essential Combo — best action camera" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/dji-osmo-action-5-pro.webp" alt="DJI Osmo Action 5 Pro Essential Combo — best action camera" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/dji-osmo-action-5-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="detail" src="https://topratedpicks.cc.cd/assets/dji-osmo-action-5-pro.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Hands-On Tested</span>
 <h2>DJI Osmo Action 5 Pro Essential Combo</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,062 ratings</p>
@@ -514,7 +572,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$309</span> <small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DS2DF5S5?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-ipad-a16">
-<img src="https://topratedpicks.cc.cd/assets/ipad-a16.webp" alt="Apple iPad 11-inch (A16, 2025), 128GB Wi-Fi — best iPad" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ipad-a16.webp" alt="Apple iPad 11-inch (A16, 2025), 128GB Wi-Fi — best iPad" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ipad-a16.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ipad-a16-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Tom&#x27;s Guide Best Budget iPad</span>
 <h2>Apple iPad 11-inch (A16, 2025), 128GB Wi-Fi</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 29,898 ratings</p>
@@ -527,7 +585,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$379</span> <s>$449</s><small>Checked 10 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DZ75TN5F?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-apple-watch-se-3">
-<img src="https://topratedpicks.cc.cd/assets/apple-watch-se-3.webp" alt="Apple Watch SE 3 GPS smartwatch in starlight — best value Apple Watch" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/apple-watch-se-3.webp" alt="Apple Watch SE 3 GPS smartwatch in starlight — best value Apple Watch" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/apple-watch-se-3.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/apple-watch-se-3-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Value</span>
 <h2>Apple Watch SE 3 GPS Smartwatch, 40mm, Starlight Aluminum with Sand Sport Band</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 5,000+ ratings</p>
@@ -540,7 +598,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$199</span> <s>$249</s><small>Checked 11 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0HJ9ZNRKT?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-apple-watch-series-12">
-<img src="https://topratedpicks.cc.cd/assets/apple-watch-series-12.webp" alt="Apple Watch Series 12 GPS smartwatch in black aluminum — Apple&#x27;s 2026 flagship watch" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/apple-watch-series-12.webp" alt="Apple Watch Series 12 GPS smartwatch in black aluminum — Apple&#x27;s 2026 flagship watch" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/apple-watch-series-12.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/apple-watch-series-12-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">New Flagship</span>
 <h2>Apple Watch Series 12 GPS Smartwatch, 46mm, Black Aluminum with Black Sport Band</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 578 ratings</p>
@@ -553,7 +611,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$349.99</span> <s>$449</s><small>Checked 11 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0HJBHHY99?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-shure-mv7-plus">
-<img src="https://topratedpicks.cc.cd/assets/shure-mv7-plus.webp" alt="Shure MV7+ podcast microphone in black — MusicRadar&#x27;s overall pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/shure-mv7-plus.webp" alt="Shure MV7+ podcast microphone in black — MusicRadar&#x27;s overall pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/shure-mv7-plus.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/shure-mv7-plus-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Podcast Mic</span>
 <h2>Shure MV7+ Podcast Microphone, USB-C + XLR, Dynamic, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 1,206 ratings</p>
@@ -566,7 +624,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$255</span> <s>$299</s><small>Checked 11 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CTJ7PVN1?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-insta360-x5">
-<img src="https://topratedpicks.cc.cd/assets/insta360-x5.webp" alt="Insta360 X5 8K 360 action camera in Midnight Black — TechRadar 5-star pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/insta360-x5.webp" alt="Insta360 X5 8K 360 action camera in Midnight Black — TechRadar 5-star pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/insta360-x5.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/insta360-x5-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best 360 Camera</span>
 <h2>Insta360 X5 360 Action Camera, 8K, Midnight Black (Standalone)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 2,609 ratings</p>
@@ -579,7 +637,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$464.99</span> <s>$549.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DZCBYCNY?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-ipad-mini-a17">
-<img src="https://topratedpicks.cc.cd/assets/ipad-mini-a17.webp" alt="Apple iPad mini with A17 Pro chip in Blue — best small tablet pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/ipad-mini-a17.webp" alt="Apple iPad mini with A17 Pro chip in Blue — best small tablet pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/ipad-mini-a17.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/ipad-mini-a17-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Small Tablet</span>
 <h2>Apple iPad mini (A17 Pro) 128GB Wi-Fi, Blue</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 3,482 ratings</p>
@@ -592,7 +650,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$499</span> <s>$599</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DK3YF38G?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-jbl-partybox-club-120">
-<img src="https://topratedpicks.cc.cd/assets/jbl-partybox-club-120.webp" alt="JBL PartyBox Club 120 portable party speaker in Black — independently tested by RTINGS" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/jbl-partybox-club-120.webp" alt="JBL PartyBox Club 120 portable party speaker in Black — independently tested by RTINGS" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/jbl-partybox-club-120.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/jbl-partybox-club-120-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Party Speaker</span>
 <h2>JBL PartyBox Club 120 Portable Party Speaker, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 2,277 ratings</p>
@@ -605,7 +663,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$299.95</span> <s>$449.95</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CTD6WMXT?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-playstation-portal">
-<img src="https://topratedpicks.cc.cd/assets/playstation-portal.webp" alt="PlayStation Portal remote player in white with 8-inch screen — IGN 8/10 pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/playstation-portal.webp" alt="PlayStation Portal remote player in white with 8-inch screen — IGN 8/10 pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/playstation-portal.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/playstation-portal-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best PS5 Remote Player</span>
 <h2>PlayStation Portal Remote Player, White</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 7,588 ratings</p>
@@ -618,7 +676,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$249</span> <small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CJT5DJ16?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-beats-studio-pro">
-<img src="https://topratedpicks.cc.cd/assets/beats-studio-pro.webp" alt="Beats Studio Pro wireless noise cancelling headphones in black — independently tested by RTINGS" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/beats-studio-pro.webp" alt="Beats Studio Pro wireless noise cancelling headphones in black — independently tested by RTINGS" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/beats-studio-pro.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/beats-studio-pro-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">ANC Headphones Pick</span>
 <h2>Beats Studio Pro Wireless Headphones, Black</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 29,739 ratings</p>
@@ -631,7 +689,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$199</span> <s>$299.99</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0C8PR4W22?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-airpods-4-anc">
-<img src="https://topratedpicks.cc.cd/assets/airpods-4-anc.webp" alt="Apple AirPods 4 with Active Noise Cancellation in open charging case — best open-ear ANC earbuds" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/airpods-4-anc.webp" alt="Apple AirPods 4 with Active Noise Cancellation in open charging case — best open-ear ANC earbuds" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/airpods-4-anc.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/airpods-4-anc-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Open-Ear ANC Earbuds</span>
 <h2>Apple AirPods 4 with Active Noise Cancellation</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 22,800 ratings</p>
@@ -644,7 +702,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$130.39</span> <s>$179</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DGJ7HYG1?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-bose-soundlink-flex-2">
-<img src="https://topratedpicks.cc.cd/assets/bose-soundlink-flex-2.webp" alt="Bose SoundLink Flex Bluetooth Speaker 2nd Gen in Black — TechGearLab best for most people" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/bose-soundlink-flex-2.webp" alt="Bose SoundLink Flex Bluetooth Speaker 2nd Gen in Black — TechGearLab best for most people" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/bose-soundlink-flex-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/bose-soundlink-flex-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Portable Speaker</span>
 <h2>Bose SoundLink Flex Bluetooth Speaker (2nd Gen), Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 14,000+ ratings</p>
@@ -657,7 +715,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$99</span> <s>$149</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D6WD2QSQ?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-jackery-explorer-1000-v2">
-<img src="https://topratedpicks.cc.cd/assets/jackery-explorer-1000-v2.webp" alt="Jackery Explorer 1000 v2 portable power station 1070Wh — measured 910Wh usable" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/jackery-explorer-1000-v2.webp" alt="Jackery Explorer 1000 v2 portable power station 1070Wh — measured 910Wh usable" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/jackery-explorer-1000-v2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/jackery-explorer-1000-v2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Fast-Charging Power Station</span>
 <h2>Jackery Explorer 1000 v2 Portable Power Station, 1070Wh</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 3,782 ratings</p>
@@ -670,7 +728,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$559</span> <s>$799</s><small>Checked 12 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0D7PPG25F?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-anker-prime-20k-220w">
-<img src="https://topratedpicks.cc.cd/assets/anker-prime-20k-220w.webp" alt="Anker Prime 20K 220W power bank in phantom gray with smart display — PopSci tested pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/anker-prime-20k-220w.webp" alt="Anker Prime 20K 220W power bank in phantom gray with smart display — PopSci tested pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/anker-prime-20k-220w.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/anker-prime-20k-220w-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Laptop Power Bank</span>
 <h2>Anker Prime Power Bank, 20,100mAh 3-Port Portable Charger, 220W Max Output, Phantom Gray (Base Not Included)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 906 ratings</p>
@@ -683,7 +741,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$119.99</span> <s>$179.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F66NH2ZX?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-jbl-charge-6">
-<img src="https://topratedpicks.cc.cd/assets/jbl-charge-6.webp" alt="JBL Charge 6 black waterproof Bluetooth speaker with carry strap — TechRadar five-star pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/jbl-charge-6.webp" alt="JBL Charge 6 black waterproof Bluetooth speaker with carry strap — TechRadar five-star pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/jbl-charge-6.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/jbl-charge-6-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Rugged Speaker</span>
 <h2>JBL Charge 6 Portable Waterproof Bluetooth Speaker, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 7,082 ratings</p>
@@ -696,7 +754,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$139.95</span> <s>$199.95</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0DN2ZCZX6?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-kindle-paperwhite-2024">
-<img src="https://topratedpicks.cc.cd/assets/kindle-paperwhite-2024.webp" alt="Amazon Kindle Paperwhite 2024 in black showing a book page — Wirecutter upgrade pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/kindle-paperwhite-2024.webp" alt="Amazon Kindle Paperwhite 2024 in black showing a book page — Wirecutter upgrade pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/kindle-paperwhite-2024.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/kindle-paperwhite-2024-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best E-Reader Gift</span>
 <h2>Amazon Kindle Paperwhite 16 GB (2024 Model), 7-inch Glare-Free Display, Black</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 23,908 ratings</p>
@@ -709,7 +767,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$129.99</span> <s>$199.99</s><small>Checked 13 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CFPJYX7P?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-jbl-go-4">
-<img src="https://topratedpicks.cc.cd/assets/jbl-go-4.webp" alt="JBL Go 4 black pocket Bluetooth speaker with orange JBL logo and carry loop — RTINGS tested pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/jbl-go-4.webp" alt="JBL Go 4 black pocket Bluetooth speaker with orange JBL logo and carry loop — RTINGS tested pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/jbl-go-4.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/jbl-go-4-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Pocket Speaker</span>
 <h2>JBL Go 4 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Big JBL Pro Sound with Punchy Bass, 7-Hour Built-in Battery, Made in Part with Recycled Materials (Black)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 21,094 ratings</p>
@@ -722,7 +780,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$34.95</span> <s>$49.95</s><small>Checked 15 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0CTNWBT1Z?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-apple-airtag-2-4pack">
-<img src="https://topratedpicks.cc.cd/assets/apple-airtag-2-4pack.webp" alt="Four Apple AirTag second generation trackers fanned out showing the Apple logo — best item tracker pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/apple-airtag-2-4pack.webp" alt="Four Apple AirTag second generation trackers fanned out showing the Apple logo — best item tracker pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/apple-airtag-2-4pack.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/apple-airtag-2-4pack-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Item Tracker</span>
 <h2>Apple AirTag (2nd Generation) - 4 Pack: Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.6</b> · 14,682 ratings</p>
@@ -735,7 +793,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$79.00</span> <s>$99.00</s><small>Checked 15 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0GJTXVN9Z?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-nintendo-switch-2">
-<img src="https://topratedpicks.cc.cd/assets/nintendo-switch-2.webp" alt="Nintendo Switch 2 console with Joy-Con 2 controllers and dock — best gaming console pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/nintendo-switch-2.webp" alt="Nintendo Switch 2 console with Joy-Con 2 controllers and dock — best gaming console pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/nintendo-switch-2.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/nintendo-switch-2-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Gaming Console</span>
 <h2>Nintendo Switch 2 Console with Joy-Con 2 Controllers</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 6,667 ratings</p>
@@ -748,7 +806,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$499.00</span> <small>Checked 16 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0F3GWXLTS?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-samsung-990-pro-2tb">
-<img src="https://topratedpicks.cc.cd/assets/samsung-990-pro-2tb.webp" alt="Samsung 990 PRO 2TB NVMe M.2 SSD — best internal SSD pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/samsung-990-pro-2tb.webp" alt="Samsung 990 PRO 2TB NVMe M.2 SSD — best internal SSD pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/samsung-990-pro-2tb.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/samsung-990-pro-2tb-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best NVMe SSD</span>
 <h2>Samsung SSD 990 PRO 2TB, PCIe 4.0 M.2 2280, Up to 7,450 MB/s NVMe Internal Solid State Drive (MZ-V9P2T0B/AM)</h2>
 <p class="rate"><span class="stars">★★★★★</span> <b>4.7</b> · 13,757 ratings</p>
@@ -761,7 +819,7 @@ small,.review-sum-text small,.video-meta span,.video-meta em,.sources li,.trust 
 <div class="buyrow"><div><span class="price">$379.74</span> <s>$639.99</s><small>Checked 16 Dec 2026</small></div>
 <a class="buy" href="https://www.amazon.com/dp/B0BHJJ9Y77?tag=kmsalman-20" target="_blank" rel="sponsored nofollow noopener">Check price on Amazon</a></div>
 </div></article><article class="card" id="product-bose-quietcomfort-twilight-blue">
-<img src="https://topratedpicks.cc.cd/assets/bose-quietcomfort-twilight-blue.webp" alt="Bose QuietComfort wireless noise cancelling headphones in Twilight Blue — best value ANC pick" loading="lazy">
+<div class="gallery"><img class="gmain" src="https://topratedpicks.cc.cd/assets/bose-quietcomfort-twilight-blue.webp" alt="Bose QuietComfort wireless noise cancelling headphones in Twilight Blue — best value ANC pick" loading="lazy" decoding="async"><div class="gthumbs"><button type="button" class="on" aria-label="Photo 1"><img src="https://topratedpicks.cc.cd/assets/bose-quietcomfort-twilight-blue.webp" alt="" loading="lazy"></button><button type="button" aria-label="Photo 2"><img class="" src="https://topratedpicks.cc.cd/assets/bose-quietcomfort-twilight-blue-2.webp" alt="" loading="lazy" onerror="this.closest('button').style.display='none'"></button></div></div>
 <div class="pad"><span class="badge">Best Value ANC Headphones</span>
 <h2>Bose QuietComfort Headphones, Wireless Bluetooth Over-Ear Noise Cancelling, Twilight Blue Limited Edition</h2>
 <p class="rate"><span class="stars">★★★★☆</span> <b>4.5</b> · 23,149 ratings</p>
@@ -796,4 +854,13 @@ document.documentElement.classList.add('js');
   if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.06,rootMargin:'0px 0px -4% 0px'});
  els.forEach(function(e){io.observe(e)});
  setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3500);})();
-</script></body></html>
+</script>
+<script>
+document.addEventListener('click',function(e){
+ var b=e.target.closest('.gthumbs button'); if(!b) return;
+ var g=b.closest('.gallery'), m=g.querySelector('.gmain'), im=b.querySelector('img');
+ m.src=im.src; m.classList.toggle('detail',im.classList.contains('detail'));
+ g.querySelectorAll('.gthumbs button').forEach(function(x){x.classList.toggle('on',x===b)});
+});
+</script>
+</body></html>
